@@ -247,7 +247,7 @@
     "stars": 5,
     "stars_provisional": true,
     "district": "西門・萬華",
-    "comment": "西門町の魯肉飯の名店。店先で焼いてる牡蠣オムレツと大根餅の匂いにやられる。魯肉飯も乾麺も美味しい",
+    "comment": "日本人に一番合う魯肉飯はここ。これだけは覚えておいてほしい。牡蠣オムレツも大根餅も美味しい",
     "kind": "台湾料理",
     "icon": "🥢",
     "fav": true,
@@ -269,7 +269,8 @@
     "district": "西門・萬華",
     "comment": "薄皮にスープたっぷりの小籠包。いつも並ぶけど、美味しいから外さない。ローカル感も楽しめる",
     "kind": "小籠包・点心",
-    "icon": "🥟"
+    "icon": "🥟",
+    "story": "昔は隠れた名店だったけど、今はすっかり有名になって並ぶ。それでも小籠包は美味しい"
   },
   {
     "id": "tw016",
@@ -5072,14 +5073,14 @@
     "lng": 121.507817,
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E4%B8%89%E5%85%84%E5%A6%B9%E9%9B%AA%E8%8A%B1%E6%B0%B7/data=!4m2!3m1!1s0x3442a90ead98d0c7:0x49bf4ad01932aa88",
-    "visited": false,
+    "visited": true,
     "id": "uv135",
-    "stars": 2,
-    "stars_provisional": true,
+    "stars": 4,
+    "stars_provisional": false,
     "district": "西門・萬華",
     "kind": "かき氷・豆花",
     "icon": "🍧",
-    "comment": "かき氷・豆花として気になってる。まだ行けてない（西門・萬華）"
+    "comment": "西門町のかき氷ならここ。名前のとおり兄妹のお店で、かなりいい"
   },
   {
     "name": "甜満",
@@ -6281,7 +6282,7 @@
     "lng": 121.8436634,
     "stars": 3,
     "stars_provisional": true,
-    "comment": "九份の石段沿いにある有名な茶藝館。景色を見ながらお茶を楽しめる。",
+    "comment": "九份の上の方にあるお茶屋さん。並べば景色を見ながらお茶できる",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E5%A6%B9%E8%8C%B6%E6%A8%93",
     "visited": false,
@@ -6376,7 +6377,7 @@
     "lng": 121.4377981,
     "stars": 3,
     "stars_provisional": true,
-    "comment": "川沿いの食べ歩きスポット。MRTで行けて、夕日の時間帯が人気。",
+    "comment": "夕日と洋風の古い建物、川沿いの食べ歩きが好きな人向け。時間の限られた旅なら無理に行かなくていい",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97",
     "visited": false,
@@ -6665,7 +6666,8 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A3%AB%E6%9E%97%E5%A4%9C%E5%B8%82",
     "visited": false,
-    "classic": true
+    "classic": true,
+    "story": "夜市のご飯は、個人的には士林が一番美味しいと思う。観光客向けに整っていて値段は高めだけど、初めての夜市にはいい"
   },
   {
     "id": "classic-ningxia",
