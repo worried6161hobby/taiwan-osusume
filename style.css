@@ -167,3 +167,24 @@ main,.list,.card,.filters,.row{min-width:0}
   .seg{flex:1 1 100%}
   .seg button{flex:1;padding:8px 4px}
 }
+
+/* 食べたいもので選ぶ・お墨付き・夏（2026-12-04） */
+.tag.visited{background:#dff3e4;color:#2e7d4f;font-weight:600}
+.tag.summer{background:#fff0c2}
+.season-note{font-size:10px;color:var(--sub)}
+.pin-ok{position:absolute;right:-6px;bottom:-6px;width:16px;height:16px;border-radius:50%;background:#2e9e5b;color:#fff;font-size:11px;font-weight:700;line-height:16px;text-align:center;box-shadow:0 0 0 1.5px #fff,0 1px 3px rgba(0,0,0,.3)}
+.eat{flex:1;overflow-y:auto;padding:10px 12px calc(24px + env(safe-area-inset-bottom));background:var(--cream)}
+.eat[hidden]{display:none}
+.e-lead{font-size:13px;color:var(--sub);margin:0 2px 4px}
+.e-group{font-size:13px;font-weight:700;color:var(--sub);margin:14px 2px 6px}
+.e-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.e-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:84px;padding:8px 4px;border:0;border-radius:16px;background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(255,143,171,.18);font-size:13px;font-weight:600}
+.e-tile:active{background:var(--pink)}
+.e-ic{font-size:28px;line-height:1}
+.e-nm{overflow-wrap:anywhere;text-align:center;line-height:1.25}
+.e-back{border:0;background:transparent;color:var(--pink-d);font-size:13px;padding:6px 2px;min-height:36px}
+.e-head{display:flex;align-items:center;gap:10px;margin:2px 0 6px}
+.e-head .e-ic{width:48px;height:48px;border-radius:50%;background:var(--pink);display:flex;align-items:center;justify-content:center;font-size:26px}
+.e-title{font-size:18px;font-weight:700}
+.e-sec{list-style:none;font-size:12px;font-weight:700;color:var(--sub);margin:4px 2px 8px}
+@media (max-width:460px){.seg button{font-size:12.5px;padding:8px 2px}}

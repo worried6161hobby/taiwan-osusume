@@ -1,0 +1,899 @@
+[
+  {
+    "id": "xiaolongbao",
+    "name": "小籠包",
+    "name_zh": "小笼包 / 小籠湯包",
+    "icon": "🥟",
+    "group": "点心・粉もの",
+    "aliases": [
+      "xiaolongbao",
+      "小籠湯包",
+      "湯包",
+      "しょうろんぽう",
+      "soup dumpling",
+      "xlb"
+    ],
+    "order": 1,
+    "top": [
+      "tw023",
+      "tw015",
+      "arc-003",
+      "uv546",
+      "uv183"
+    ]
+  },
+  {
+    "id": "shuijiao",
+    "name": "水餃子",
+    "name_zh": "水餃",
+    "icon": "🥟",
+    "group": "点心・粉もの",
+    "aliases": [
+      "水餃",
+      "すいぎょうざ",
+      "boiled dumpling",
+      "蒸餃",
+      "蒸し餃子"
+    ],
+    "order": 2,
+    "top": [
+      "tw005",
+      "tw020"
+    ]
+  },
+  {
+    "id": "guotie",
+    "name": "焼き餃子（鍋貼）",
+    "name_zh": "鍋貼",
+    "icon": "🥟",
+    "group": "点心・粉もの",
+    "aliases": [
+      "鍋貼",
+      "やきぎょうざ",
+      "pot sticker",
+      "gyoza"
+    ],
+    "order": 3,
+    "top": []
+  },
+  {
+    "id": "shuijianbao",
+    "name": "水煎包",
+    "name_zh": "水煎包",
+    "icon": "🥟",
+    "group": "点心・粉もの",
+    "aliases": [
+      "すいせんぱお",
+      "pan-fried bun",
+      "肉まん",
+      "包子"
+    ],
+    "order": 4,
+    "top": [
+      "tw035"
+    ]
+  },
+  {
+    "id": "luroufan",
+    "name": "魯肉飯",
+    "name_zh": "滷肉飯",
+    "icon": "🍚",
+    "group": "ごはん・麺",
+    "aliases": [
+      "ルーローハン",
+      "滷肉飯",
+      "魯肉飯",
+      "braised pork rice",
+      "lu rou fan",
+      "控肉飯"
+    ],
+    "order": 5,
+    "top": [
+      "tw014",
+      "tw208",
+      "tw010",
+      "tw016",
+      "tw033",
+      "uv586",
+      "tw202",
+      "tw3016"
+    ]
+  },
+  {
+    "id": "jirou",
+    "name": "鶏肉飯",
+    "name_zh": "雞肉飯",
+    "icon": "🍗",
+    "group": "ごはん・麺",
+    "aliases": [
+      "雞肉飯",
+      "ジーローファン",
+      "chicken rice",
+      "火雞肉飯",
+      "七面鳥"
+    ],
+    "order": 6,
+    "top": [
+      "tw011",
+      "tw006",
+      "tw038",
+      "tw3110"
+    ]
+  },
+  {
+    "id": "niurou",
+    "name": "牛肉麺",
+    "name_zh": "牛肉麵",
+    "icon": "🍜",
+    "group": "ごはん・麺",
+    "aliases": [
+      "牛肉麵",
+      "ぎゅうにくめん",
+      "beef noodle",
+      "niu rou mian"
+    ],
+    "order": 7,
+    "top": [
+      "tw019",
+      "tw003",
+      "uv030",
+      "uv032",
+      "uv055",
+      "uv353",
+      "tw004"
+    ]
+  },
+  {
+    "id": "mianxian",
+    "name": "麺線",
+    "name_zh": "麵線",
+    "icon": "🍜",
+    "group": "ごはん・麺",
+    "aliases": [
+      "麵線",
+      "めんせん",
+      "mee sua",
+      "oyster vermicelli",
+      "蚵仔麵線"
+    ],
+    "order": 8,
+    "top": [
+      "tw017"
+    ]
+  },
+  {
+    "id": "danzai",
+    "name": "担仔麺",
+    "name_zh": "擔仔麵",
+    "icon": "🍜",
+    "group": "ごはん・麺",
+    "aliases": [
+      "擔仔麵",
+      "ターミー",
+      "danzai noodle",
+      "dan zai mian"
+    ],
+    "order": 9,
+    "top": [
+      "tw204",
+      "tw3159"
+    ]
+  },
+  {
+    "id": "ganmian",
+    "name": "乾麺（汁なし麺）",
+    "name_zh": "乾麵",
+    "icon": "🍜",
+    "group": "ごはん・麺",
+    "aliases": [
+      "乾麵",
+      "かんめん",
+      "汁なし麺",
+      "dry noodle",
+      "乾拌麵"
+    ],
+    "order": 10,
+    "top": [
+      "tw106"
+    ]
+  },
+  {
+    "id": "lengmian",
+    "name": "冷麺（涼麵）",
+    "name_zh": "涼麵",
+    "icon": "🥢",
+    "group": "ごはん・麺",
+    "aliases": [
+      "涼麵",
+      "れいめん",
+      "ひやしめん",
+      "cold noodle",
+      "liangmian"
+    ],
+    "order": 11,
+    "top": [
+      "tw128"
+    ]
+  },
+  {
+    "id": "ramen",
+    "name": "ラーメン",
+    "name_zh": "拉麵",
+    "icon": "🍜",
+    "group": "ごはん・麺",
+    "aliases": [
+      "拉麵",
+      "らーめん",
+      "ramen",
+      "つけ麺",
+      "豚骨"
+    ],
+    "order": 12,
+    "top": [
+      "tw034",
+      "tw037",
+      "tw3067",
+      "tw3084",
+      "uv104"
+    ]
+  },
+  {
+    "id": "chaofan",
+    "name": "炒飯",
+    "name_zh": "炒飯",
+    "icon": "🍳",
+    "group": "ごはん・麺",
+    "aliases": [
+      "炒飯",
+      "チャーハン",
+      "fried rice"
+    ],
+    "order": 13,
+    "top": [
+      "tw004",
+      "uv094",
+      "uv276"
+    ]
+  },
+  {
+    "id": "curry",
+    "name": "カレー",
+    "name_zh": "咖哩",
+    "icon": "🍛",
+    "group": "ごはん・麺",
+    "aliases": [
+      "咖哩",
+      "かれー",
+      "curry",
+      "咖喱"
+    ],
+    "order": 14,
+    "top": [
+      "tw030",
+      "uv408",
+      "tw006"
+    ]
+  },
+  {
+    "id": "buffet",
+    "name": "台湾式ビュッフェ（自助餐）",
+    "name_zh": "自助餐",
+    "icon": "🍱",
+    "group": "ごはん・麺",
+    "aliases": [
+      "自助餐",
+      "じじょさん",
+      "台湾式ビュッフェ",
+      "滷味",
+      "buffet"
+    ],
+    "order": 15,
+    "top": [
+      "arc-007",
+      "arc-008"
+    ]
+  },
+  {
+    "id": "huoguo",
+    "name": "火鍋",
+    "name_zh": "火鍋",
+    "icon": "🍲",
+    "group": "ごはん・麺",
+    "aliases": [
+      "火鍋",
+      "ひなべ",
+      "鍋",
+      "hot pot",
+      "小火鍋",
+      "しゃぶしゃぶ"
+    ],
+    "order": 16,
+    "top": [
+      "tw029",
+      "tw3036",
+      "tw3065",
+      "uv086"
+    ]
+  },
+  {
+    "id": "choudoufu",
+    "name": "臭豆腐",
+    "name_zh": "臭豆腐",
+    "icon": "🧆",
+    "group": "屋台・夜市",
+    "aliases": [
+      "臭豆腐",
+      "しゅうどうふ",
+      "stinky tofu"
+    ],
+    "order": 17,
+    "top": []
+  },
+  {
+    "id": "hujiaobing",
+    "name": "胡椒餅",
+    "name_zh": "胡椒餅",
+    "icon": "🥟",
+    "group": "屋台・夜市",
+    "aliases": [
+      "胡椒餅",
+      "こしょうもち",
+      "pepper bun"
+    ],
+    "order": 18,
+    "top": []
+  },
+  {
+    "id": "dajipai",
+    "name": "大雞排",
+    "name_zh": "大雞排",
+    "icon": "🍗",
+    "group": "屋台・夜市",
+    "aliases": [
+      "大雞排",
+      "だーじーぱい",
+      "taiwanese fried chicken",
+      "フライドチキン",
+      "鶏排",
+      "揚げ鶏"
+    ],
+    "order": 19,
+    "top": [
+      "uv154",
+      "tw025",
+      "tw031"
+    ]
+  },
+  {
+    "id": "skewer",
+    "name": "串焼き",
+    "name_zh": "串燒",
+    "icon": "🍢",
+    "group": "屋台・夜市",
+    "aliases": [
+      "串燒",
+      "串焼",
+      "くしやき",
+      "skewer",
+      "烤串"
+    ],
+    "order": 20,
+    "top": [
+      "tw018",
+      "uv015",
+      "tw3046"
+    ]
+  },
+  {
+    "id": "guabao",
+    "name": "刈包",
+    "name_zh": "割包 / 刈包",
+    "icon": "🍔",
+    "group": "屋台・夜市",
+    "aliases": [
+      "割包",
+      "台湾バーガー",
+      "gua bao",
+      "pork belly bun"
+    ],
+    "order": 21,
+    "top": []
+  },
+  {
+    "id": "congzhua",
+    "name": "葱抓餅",
+    "name_zh": "蔥抓餅",
+    "icon": "🫓",
+    "group": "屋台・夜市",
+    "aliases": [
+      "蔥抓餅",
+      "ねぎもち",
+      "ネギパンケーキ",
+      "scallion pancake"
+    ],
+    "order": 22,
+    "top": [
+      "tw028"
+    ]
+  },
+  {
+    "id": "danbing",
+    "name": "蛋餅",
+    "name_zh": "蛋餅",
+    "icon": "🌯",
+    "group": "朝ごはん",
+    "aliases": [
+      "蛋餅",
+      "だんぴん",
+      "台湾風クレープ",
+      "egg crepe"
+    ],
+    "order": 23,
+    "top": [
+      "tw3058",
+      "tw3142"
+    ]
+  },
+  {
+    "id": "doujiang",
+    "name": "豆漿",
+    "name_zh": "豆漿",
+    "icon": "🥛",
+    "group": "朝ごはん",
+    "aliases": [
+      "豆漿",
+      "どうじゃん",
+      "豆乳",
+      "soy milk",
+      "燒餅油條"
+    ],
+    "order": 24,
+    "top": [
+      "uv058"
+    ]
+  },
+  {
+    "id": "fantuan",
+    "name": "飯糰",
+    "name_zh": "飯糰",
+    "icon": "🍙",
+    "group": "朝ごはん",
+    "aliases": [
+      "飯糰",
+      "はんたん",
+      "台湾おにぎり",
+      "rice roll"
+    ],
+    "order": 25,
+    "top": [
+      "tw102"
+    ]
+  },
+  {
+    "id": "sandwich",
+    "name": "朝サンド",
+    "name_zh": "早午餐 / 三明治",
+    "icon": "🥪",
+    "group": "朝ごはん",
+    "aliases": [
+      "サンドイッチ",
+      "sandwich",
+      "三明治",
+      "ブランチ",
+      "brunch"
+    ],
+    "order": 26,
+    "top": [
+      "tw009"
+    ]
+  },
+  {
+    "id": "oa",
+    "name": "牡蠣オムレツ（蚵仔煎）",
+    "name_zh": "蚵仔煎",
+    "icon": "🍳",
+    "group": "屋台・夜市",
+    "aliases": [
+      "蚵仔煎",
+      "おーあーじぇん",
+      "oyster omelet",
+      "牡蠣オムレツ"
+    ],
+    "order": 27,
+    "top": [
+      "tw014"
+    ]
+  },
+  {
+    "id": "luobogao",
+    "name": "大根餅",
+    "name_zh": "蘿蔔糕",
+    "icon": "🥮",
+    "group": "点心・粉もの",
+    "aliases": [
+      "蘿蔔糕",
+      "だいこんもち",
+      "turnip cake",
+      "菜頭粿"
+    ],
+    "order": 28,
+    "top": [
+      "tw014"
+    ]
+  },
+  {
+    "id": "goose",
+    "name": "ガチョウ",
+    "name_zh": "鵝肉",
+    "icon": "🪿",
+    "group": "ごはん・麺",
+    "aliases": [
+      "鵝肉",
+      "がちょう",
+      "鵞鳥",
+      "goose"
+    ],
+    "order": 29,
+    "top": [
+      "tw007"
+    ]
+  },
+  {
+    "id": "duck",
+    "name": "鴨",
+    "name_zh": "鴨肉",
+    "icon": "🦆",
+    "group": "ごはん・麺",
+    "aliases": [
+      "鴨肉",
+      "かも",
+      "鴨飯",
+      "duck",
+      "烤鴨"
+    ],
+    "order": 30,
+    "top": [
+      "uv548",
+      "tw3128"
+    ]
+  },
+  {
+    "id": "seafood",
+    "name": "海鮮",
+    "name_zh": "海鮮",
+    "icon": "🦐",
+    "group": "ごはん・麺",
+    "aliases": [
+      "海鮮",
+      "かいせん",
+      "熱炒",
+      "シーフード",
+      "seafood",
+      "蝦仁飯",
+      "虱目魚"
+    ],
+    "order": 31,
+    "top": [
+      "tw203",
+      "tw3016",
+      "tw3159"
+    ]
+  },
+  {
+    "id": "taiwanese",
+    "name": "台湾料理（合菜）",
+    "name_zh": "合菜 / 台菜",
+    "icon": "🥢",
+    "group": "ごはん・麺",
+    "aliases": [
+      "合菜",
+      "台菜",
+      "台湾料理",
+      "中華",
+      "taiwanese",
+      "熱炒",
+      "家庭料理"
+    ],
+    "order": 32,
+    "top": [
+      "tw008",
+      "tw026",
+      "tw032",
+      "line-shuangyue",
+      "tw210",
+      "arc-006",
+      "tw3127",
+      "tw3139",
+      "uv019",
+      "uv020"
+    ]
+  },
+  {
+    "id": "mango",
+    "name": "マンゴーかき氷",
+    "name_zh": "芒果冰",
+    "icon": "🥭",
+    "group": "スイーツ",
+    "aliases": [
+      "芒果冰",
+      "マンゴー",
+      "mango shaved ice",
+      "まんごーかきごおり"
+    ],
+    "order": 33,
+    "top": [
+      "tw013",
+      "uv531",
+      "uv135"
+    ]
+  },
+  {
+    "id": "xuehua",
+    "name": "雪花冰",
+    "name_zh": "雪花冰",
+    "icon": "🍧",
+    "group": "スイーツ",
+    "aliases": [
+      "雪花冰",
+      "雪花氷",
+      "せっかひょう",
+      "snow ice",
+      "綿綿冰"
+    ],
+    "order": 34,
+    "top": [
+      "uv135"
+    ]
+  },
+  {
+    "id": "douhua",
+    "name": "豆花",
+    "name_zh": "豆花",
+    "icon": "🍮",
+    "group": "スイーツ",
+    "aliases": [
+      "豆花",
+      "とうふぁ",
+      "douhua",
+      "tofu pudding",
+      "豆腐プリン"
+    ],
+    "order": 35,
+    "top": [
+      "tw3033",
+      "tw3078",
+      "uv171",
+      "uv353"
+    ]
+  },
+  {
+    "id": "yuyuan",
+    "name": "芋圓",
+    "name_zh": "芋圓",
+    "icon": "🍡",
+    "group": "スイーツ",
+    "aliases": [
+      "芋圓",
+      "芋圓",
+      "ういえん",
+      "taro ball",
+      "九份"
+    ],
+    "order": 36,
+    "top": [
+      "tw3086"
+    ]
+  },
+  {
+    "id": "tangyuan",
+    "name": "湯圓（円仔湯）",
+    "name_zh": "湯圓",
+    "icon": "🍡",
+    "group": "スイーツ",
+    "aliases": [
+      "湯圓",
+      "円仔湯",
+      "たんえん",
+      "tangyuan",
+      "ぜんざい"
+    ],
+    "order": 37,
+    "top": [
+      "tw3032",
+      "uv113",
+      "uv222",
+      "uv225"
+    ]
+  },
+  {
+    "id": "xiancao",
+    "name": "仙草",
+    "name_zh": "仙草",
+    "icon": "🍧",
+    "group": "スイーツ",
+    "aliases": [
+      "仙草",
+      "せんそう",
+      "grass jelly"
+    ],
+    "order": 38,
+    "top": [
+      "uv172"
+    ]
+  },
+  {
+    "id": "aiyu",
+    "name": "愛玉",
+    "name_zh": "愛玉",
+    "icon": "🍋",
+    "group": "スイーツ",
+    "aliases": [
+      "愛玉",
+      "あいぎょく",
+      "aiyu jelly"
+    ],
+    "order": 39,
+    "top": [
+      "uv172"
+    ]
+  },
+  {
+    "id": "castella",
+    "name": "台湾カステラ",
+    "name_zh": "古早味蛋糕",
+    "icon": "🍰",
+    "group": "スイーツ",
+    "aliases": [
+      "古早味蛋糕",
+      "古早味",
+      "かすてら",
+      "台湾カステラ",
+      "castella",
+      "現烤蛋糕"
+    ],
+    "order": 40,
+    "top": [
+      "uv110"
+    ]
+  },
+  {
+    "id": "pineapple",
+    "name": "パイナップルケーキ",
+    "name_zh": "鳳梨酥",
+    "icon": "🍍",
+    "group": "スイーツ",
+    "aliases": [
+      "鳳梨酥",
+      "ぱいなっぷるけーき",
+      "pineapple cake",
+      "お土産"
+    ],
+    "order": 41,
+    "top": []
+  },
+  {
+    "id": "tapioca",
+    "name": "タピオカミルクティー",
+    "name_zh": "珍珠奶茶",
+    "icon": "🧋",
+    "group": "ドリンク",
+    "aliases": [
+      "珍珠奶茶",
+      "珍奶",
+      "たぴおか",
+      "bubble tea",
+      "boba",
+      "タピオカ"
+    ],
+    "order": 42,
+    "top": [
+      "arc-009"
+    ]
+  },
+  {
+    "id": "oolong",
+    "name": "烏龍茶",
+    "name_zh": "烏龍茶",
+    "icon": "🍵",
+    "group": "ドリンク",
+    "aliases": [
+      "烏龍茶",
+      "うーろんちゃ",
+      "oolong",
+      "茶",
+      "焙烏龍奶茶"
+    ],
+    "order": 43,
+    "top": [
+      "uv331"
+    ]
+  },
+  {
+    "id": "milktea",
+    "name": "ミルクティー",
+    "name_zh": "奶茶",
+    "icon": "🥛",
+    "group": "ドリンク",
+    "aliases": [
+      "奶茶",
+      "みるくてぃー",
+      "milk tea",
+      "紅茶牛奶",
+      "鮮奶茶"
+    ],
+    "order": 44,
+    "top": [
+      "tw209",
+      "tw211",
+      "uv267",
+      "uv331",
+      "arc-009"
+    ]
+  },
+  {
+    "id": "fruittea",
+    "name": "フルーツティー",
+    "name_zh": "水果茶",
+    "icon": "🍹",
+    "group": "ドリンク",
+    "aliases": [
+      "水果茶",
+      "ふるーつてぃー",
+      "fruit tea",
+      "果汁",
+      "ジュース"
+    ],
+    "order": 45,
+    "top": [
+      "uv010"
+    ]
+  },
+  {
+    "id": "coffee",
+    "name": "コーヒー",
+    "name_zh": "咖啡",
+    "icon": "☕",
+    "group": "ドリンク",
+    "aliases": [
+      "咖啡",
+      "こーひー",
+      "cafe",
+      "カフェ",
+      "coffee"
+    ],
+    "order": 46,
+    "top": [
+      "tw027",
+      "tw3023",
+      "tw3024",
+      "tw3043",
+      "tw3051",
+      "tw3082",
+      "tw3094"
+    ]
+  },
+  {
+    "id": "beer",
+    "name": "ビール・お酒",
+    "name_zh": "啤酒 / 酒",
+    "icon": "🍺",
+    "group": "その他",
+    "aliases": [
+      "啤酒",
+      "ビール",
+      "お酒",
+      "酒",
+      "居酒屋",
+      "バー",
+      "bar",
+      "beer",
+      "pub"
+    ],
+    "order": 47,
+    "top": [
+      "tw3009",
+      "tw3046",
+      "tw3106"
+    ]
+  }
+]

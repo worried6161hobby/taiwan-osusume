@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
-<link rel="stylesheet" href="style.css?v=202612042330">
+<link rel="stylesheet" href="style.css?v=202612050130">
 </head>
 <body>
 <header class="top">
@@ -18,6 +18,7 @@
     <button id="btn-list" role="tab" aria-selected="true" class="on">一覧</button>
     <button id="btn-map" role="tab" aria-selected="false">地図</button>
     <button id="btn-search" role="tab" aria-selected="false">さがす</button>
+    <button id="btn-eat" role="tab" aria-selected="false" hidden>食べたい</button>
     <button id="btn-guide" role="tab" aria-selected="false" hidden>ガイド</button>
   </div>
 </header>
@@ -59,6 +60,7 @@
     <span id="pill-hint" class="pill-hint" hidden>★4以上だけ表示中（寄ると全部出ます）</span>
     <span id="pill-res" class="pill-res" hidden><span id="pill-res-t"></span><button id="pill-res-x" class="pill-x" aria-label="検索結果の絞り込みを解除">✕</button></span>
   </div>
+  <section id="eat" class="eat" hidden aria-label="食べたいもので選ぶ"></section>
   <div id="guide" class="guide" hidden></div>
 </main>
 
@@ -83,6 +85,6 @@
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"></script>
-<script src="app.js?v=202612042330"></script>
+<script src="app.js?v=202612050130"></script>
 </body>
 </html>
