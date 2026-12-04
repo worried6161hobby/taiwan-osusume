@@ -366,7 +366,8 @@
         mm.once('load', function () { ok = true; });
         mm.on('error', function (e) { console.warn('[basemap] err', e && e.error && e.error.message); if (!ok && e && e.error && /style|Failed|fetch/i.test(String(e.error.message || ''))) fallback(); });
       } catch (e) {}
-      setTimeout(fallback, 12000);
+      // 描画が始まらない時だけ旧地図へ（回線が遅いスマホで早まって切り替えないよう30秒待つ。?gl=1 で無効＝確認用）
+      if (!/[?&]gl=1/.test(location.search)) setTimeout(function () { if (!ok && !(mm && mm.loaded && mm.areTilesLoaded && mm.getStyle && mm.getStyle())) fallback(); }, 30000);
     }).catch(function (e) { console.warn('[basemap] style', e); addOsmBase(); });
   }
   function zoomClass() {
