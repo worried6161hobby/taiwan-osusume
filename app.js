@@ -17,7 +17,14 @@
   var TAIWAN = { c: [23.7, 121.0], z: 7 };
 
   var $ = function (id) { return document.getElementById(id); };
-  var state = { all: [], cat: 'すべて', kind: 'すべて', q: '', area: 'すべて', min: 0, view: 'list', metro: true };
+  var state = { all: [], cat: 'すべて', kind: 'すべて', q: '', area: 'すべて', min: 0, view: 'list', metro: true,
+    showAll: false, mapIds: null, sq: '', moods: [] };
+  var dict = { groups: [], moods: [], quick: [] };
+  var THIN_Z = 13, thinOn = null, baseKind = '';
+  var STYLE_URL = 'https://tiles.openfreemap.org/styles/positron';
+  var BASE_ATTR = '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> ' +
+    '<a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">&copy; OpenMapTiles</a> ' +
+    '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
   var map = null, layer = null, markers = {};
   var metroRenderer = null, metroData = null, spots = [], metroGroup = null, metroLayers = [];
   var spotStories = {}, guideData = null;
@@ -25,7 +32,9 @@
 
   function emoji(cat) { return EMOJI[cat] || '📍'; }
   function iconOf(p) { return p.icon || emoji(p.category); }
-  function norm(t) { return String(t == null ? '' : t).normalize('NFKC').toLowerCase(); }
+  function kata(s) { return s.replace(/[\u3041-\u3096]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) + 0x60); }); }
+  // 全角半角・大文字小文字・ひらがな/カタカナの違いを無視して比べる
+  function norm(t) { return kata(String(t == null ? '' : t).normalize('NFKC').toLowerCase()); }
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -66,10 +75,11 @@
     var c = fetchJson(BASE + 'spot_stories.json').then(function (d) {
       if (d && typeof d === 'object' && !Array.isArray(d)) spotStories = d;
     }).catch(function () {});
+    var dd = fetchJson('data/search_dict.json').then(prepDict).catch(function () {});
     var g = fetchJson(BASE + 'guide.json').then(function (d) {
       if (d && Array.isArray(d.sections) && d.sections.length) guideData = d;
     }).catch(function () {});
-    return Promise.all([a, b, c, g]);
+    return Promise.all([a, b, c, g, dd]);
   }
   function normalize(arr) {
     if (!Array.isArray(arr)) throw new Error('not array');
@@ -78,24 +88,108 @@
     });
   }
 
+  // ---------- 検索（辞書で言い換えを展開） ----------
+  function prepDict(d) {
+    if (!d || !Array.isArray(d.groups)) return;
+    d.groups.forEach(function (g) {
+      g._w = (g.words || []).map(norm);
+      g._t = (g.text || []).map(norm);
+    });
+    (d.moods || []).forEach(function (m) { m._t = (m.text || []).map(norm); });
+    dict = { groups: d.groups, moods: d.moods || [], quick: d.quick || [] };
+    buildSearchUI();
+  }
+  function hayOf(p) {
+    if (!p._h) p._h = norm([p.name, p.name_zh, p.category, p.kind, p.area, p.district, p.comment, p.memo, p.story].join('\n'));
+    return p._h;
+  }
+  function flagOn(p, f) {
+    if (f === 'fav') return !!p.fav;
+    if (f === 'classic') return !!p.classic;
+    if (f === 'visited') return !!p.visited;
+    if (f === 'star5') return (+p.stars || 0) >= 5;
+    return false;
+  }
+  function ruleMatch(p, r, h) {
+    if (r.min_stars && (+p.stars || 0) < r.min_stars) return false;
+    if (r.category && r.category.indexOf(p.category) >= 0) return true;
+    if (r.kind && r.kind.indexOf(p.kind) >= 0) return true;
+    var i;
+    if (r.flags) for (i = 0; i < r.flags.length; i++) if (flagOn(p, r.flags[i])) return true;
+    if (r._t) for (i = 0; i < r._t.length; i++) if (r._t[i] && h.indexOf(r._t[i]) >= 0) return true;
+    return false;
+  }
+  function groupsOf(tok) {
+    return dict.groups.filter(function (g) {
+      return g._w.some(function (w) { return w === tok || (tok.length >= 3 && w.indexOf(tok) === 0); });
+    });
+  }
+  // 「night market」「hot pot」のような辞書の中の複数語は、空白で割らず1語として扱う
+  function phrases() {
+    if (!dict._ph) {
+      var ph = [];
+      dict.groups.forEach(function (g) { g._w.forEach(function (w) { if (/\s/.test(w) && ph.indexOf(w) < 0) ph.push(w); }); });
+      dict._ph = ph.sort(function (x, y) { return y.length - x.length; });
+    }
+    return dict._ph;
+  }
+  function tokensOf(q) {
+    var t = ' ' + norm(q).trim().replace(/\s+/g, ' ') + ' ', out = [];
+    phrases().forEach(function (ph) {
+      var i = t.indexOf(' ' + ph + ' ');
+      if (i >= 0) { out.push(ph); t = t.slice(0, i) + ' ' + t.slice(i + ph.length + 2); }
+    });
+    return out.concat(t.trim().split(' ').filter(Boolean));
+  }
+  function tokenMatch(p, tok) {
+    var h = hayOf(p);
+    if (h.indexOf(tok) >= 0) return true;
+    return groupsOf(tok).some(function (g) { return ruleMatch(p, g, h); });
+  }
+  function moodById(id) { return dict.moods.filter(function (m) { return m.id === id; })[0]; }
+  function searchMatch(p, q, moodIds) {
+    var toks = tokensOf(q);
+    for (var i = 0; i < toks.length; i++) if (!tokenMatch(p, toks[i])) return false;
+    var h = hayOf(p);
+    for (var j = 0; j < (moodIds || []).length; j++) {
+      var m = moodById(moodIds[j]);
+      if (m && !ruleMatch(p, m, h)) return false;
+    }
+    return true;
+  }
+  function byStars(a, b) {
+    return (+b.stars || 0) - (+a.stars || 0) ||
+      (a.stars_provisional ? 1 : 0) - (b.stars_provisional ? 1 : 0);
+  }
+  // 例: 「sweets」→ 「スイーツ・かき氷・豆花…も含めて探しています」
+  function explain(q) {
+    var out = [];
+    tokensOf(q).forEach(function (t) {
+      var names = [];
+      groupsOf(t).forEach(function (g) {
+        (g.category || []).concat(g.kind || []).forEach(function (n) { if (names.indexOf(n) < 0) names.push(n); });
+      });
+      if (names.length) out.push('「' + t + '」→ ' + names.join('・'));
+    });
+    return out.join(' ／ ');
+  }
+
   // ---------- フィルタ ----------
   function matchQ(p) {
-    var q = norm(state.q).trim();
-    if (!q) return true;
-    var hay = norm([p.name, p.name_zh, p.kind, p.district, p.comment, p.story].join('\n'));
-    return q.split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; });
+    if (!state.q.trim()) return true;
+    return searchMatch(p, state.q, []);
   }
   function filtered() {
+    if (state.mapIds) {
+      return state.all.filter(function (p) { return state.mapIds[p.id]; }).sort(byStars);
+    }
     return state.all.filter(function (p) {
       return (state.cat === 'すべて' || p.category === state.cat) &&
         (state.kind === 'すべて' || p.kind === state.kind) &&
         matchQ(p) &&
         (state.area === 'すべて' || p.area === state.area) &&
         (+p.stars || 0) >= state.min;
-    }).sort(function (a, b) {
-      return (+b.stars || 0) - (+a.stars || 0) ||
-        (a.stars_provisional ? 1 : 0) - (b.stars_provisional ? 1 : 0);
-    });
+    }).sort(byStars);
   }
 
   function uniq(key) {
@@ -114,7 +208,7 @@
     });
     ['すべて'].concat(cats).forEach(function (c) {
       var b = el('button', 'chip' + (c === state.cat ? ' on' : ''), (c === 'すべて' ? '' : emoji(c) + ' ') + c);
-      b.onclick = function () { state.cat = c; state.kind = 'すべて'; buildFilters(); render(); };
+      b.onclick = function () { state.mapIds = null; state.cat = c; state.kind = 'すべて'; buildFilters(); render(); };
       chips.appendChild(b);
     });
     var kc = $('chips-kind');
@@ -129,7 +223,7 @@
     if (kinds.length) {
       ['すべて'].concat(kinds).forEach(function (k) {
         var b = el('button', 'chip sub' + (k === state.kind ? ' on' : ''), k);
-        b.onclick = function () { state.kind = k; buildFilters(); render(); };
+        b.onclick = function () { state.mapIds = null; state.kind = k; buildFilters(); render(); };
         kc.appendChild(b);
       });
     }
@@ -195,29 +289,112 @@
   }
 
   // ---------- 地図 ----------
+  function esc(t) { return String(t == null ? '' : t).replace(/[<>&"]/g, ''); }
   function pinIcon(p) {
     var s = Math.max(1, Math.min(5, Math.round(+p.stars || 1)));
-    var size = { 5: 42, 4: 34, 3: 28, 2: 21, 1: 21 }[s];
+    var size = { 5: 40, 4: 34, 3: 26, 2: 21, 1: 21 }[s];
     return L.divIcon({
       className: '',
-      html: '<div class="pin-w" style="font-size:' + (size * 0.55) + 'px"><div class="pin s' + s + (p.stars_provisional ? ' prov' : '') +
-        '">' + iconOf(p).replace(/[<>&]/g, '') + '</div>' +
-        (p.fav ? '<span class="pin-heart">♥</span>' : '') + '</div>',
+      html: '<div class="pin-w" style="font-size:' + Math.round(size * 0.55) + 'px"><div class="pin s' + s + (p.stars_provisional ? ' prov' : '') +
+        '">' + esc(iconOf(p)) + '</div>' +
+        (p.fav ? '<span class="pin-heart">♥</span>' : '') +
+        '<span class="pin-lb l' + s + '">' + esc(p.name) + '</span></div>',
       iconSize: [size, size],
       iconAnchor: [size / 2, size / 2]
     });
   }
-  function initMap() {
-    if (map || typeof L === 'undefined') return;
-    map = L.map('map', { zoomControl: true }).setView(TAIWAN.c, TAIWAN.z);
+  function clusterIcon(c) {
+    var n = c.getChildCount();
+    var size = n < 10 ? 30 : n < 50 ? 36 : 42;
+    return L.divIcon({ className: '', html: '<div class="cl">' + n + '</div>', iconSize: [size, size] });
+  }
+  function webglOk() {
+    try {
+      var c = document.createElement('canvas');
+      return !!(c.getContext('webgl2') || c.getContext('webgl'));
+    } catch (e) { return false; }
+  }
+  // OpenFreeMap の淡い地図。色だけ少し整える（道路・建物は薄く、水は淡い青）
+  function tweakStyle(st) {
+    var tf = ['coalesce', ['get', 'name:ja'], ['get', 'name:zh'], ['get', 'name']];
+    st.layers.forEach(function (l) {
+      var pt = l.paint = l.paint || {};
+      if (l.type === 'symbol') {
+        l.layout = l.layout || {};
+        if (l.layout['text-field'] && l.id.indexOf('shield') < 0) l.layout['text-field'] = tf;
+        if (l.id.indexOf('highway-name') === 0 || l.id.indexOf('waterway') === 0) pt['text-color'] = '#8a8a8a';
+        if (l.id.indexOf('water_name') === 0) pt['text-color'] = '#6f93b3';
+        pt['text-halo-color'] = '#ffffff'; pt['text-halo-width'] = 1.5;
+        return;
+      }
+      if (l.id === 'background') pt['background-color'] = '#f6f6f3';
+      else if (l.id === 'water') pt['fill-color'] = '#cfe3f3';
+      else if (l.id === 'waterway') pt['line-color'] = '#cfe3f3';
+      else if (l.id === 'park') pt['fill-color'] = '#e2eedb';
+      else if (l.id === 'landcover_wood') pt['fill-color'] = '#e6efe0';
+      else if (l.id === 'building') { pt['fill-color'] = '#efeeea'; pt['fill-outline-color'] = '#e9e8e4'; }
+      else if (l.id === 'highway_minor') pt['line-color'] = '#ffffff';
+      else if (l.id === 'highway_path') pt['line-color'] = '#ececea';
+      else if (l.id === 'highway_major_casing') pt['line-color'] = '#dcdcd8';
+      else if (l.id === 'highway_major_inner') pt['line-color'] = '#ffffff';
+    });
+    return st;
+  }
+  function addOsmBase() {
+    baseKind = 'osm';
+    map.getContainer().classList.add('osm');
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     }).addTo(map);
+  }
+  function addBase() {
+    if (!(window.maplibregl && L.maplibreGL && webglOk())) { console.warn('[basemap] gl unavailable', !!window.maplibregl, !!L.maplibreGL, webglOk()); addOsmBase(); return; }
+    baseKind = 'gl';
+    fetchJson(STYLE_URL).then(function (st) {
+      var gl = L.maplibreGL({ style: tweakStyle(st), attribution: BASE_ATTR });
+      gl.addTo(map);
+      var ok = false, failed = false;
+      function fallback() {
+        if (failed || ok) return;
+        failed = true; console.warn('[basemap] fallback');
+        try { map.removeLayer(gl); } catch (e) {}
+        addOsmBase();
+      }
+      try {
+        var mm = gl.getMaplibreMap();
+        mm.once('load', function () { ok = true; });
+        mm.on('error', function (e) { console.warn('[basemap] err', e && e.error && e.error.message); if (!ok && e && e.error && /style|Failed|fetch/i.test(String(e.error.message || ''))) fallback(); });
+      } catch (e) {}
+      setTimeout(fallback, 12000);
+    }).catch(function (e) { console.warn('[basemap] style', e); addOsmBase(); });
+  }
+  function zoomClass() {
+    var c = map.getContainer(), z = map.getZoom();
+    c.classList.toggle('zl', z >= 16);
+    c.classList.toggle('zl2', z >= 17);
+  }
+  function thinNow() { return !!map && !state.mapIds && !state.showAll && map.getZoom() < THIN_Z; }
+  function updatePill() {
+    var pill = $('map-pill');
+    pill.hidden = state.view !== 'map' || !map;
+    if (pill.hidden) return;
+    $('pill-all').classList.toggle('on', state.showAll);
+    $('pill-all').hidden = !!state.mapIds;
+    $('pill-hint').hidden = !thinNow();
+    var r = $('pill-res');
+    r.hidden = !state.mapIds;
+    if (state.mapIds) $('pill-res-t').textContent = 'さがす結果 ' + Object.keys(state.mapIds).length + '件';
+  }
+  function initMap() {
+    if (map || typeof L === 'undefined') return;
+    map = L.map('map', { zoomControl: true, minZoom: 5, maxZoom: 19 }).setView(TAIWAN.c, TAIWAN.z);
+    addBase();
     map.createPane('metro').style.zIndex = 450; // 店のピン(600)より下
     metroRenderer = L.svg({ pane: 'metro' });
     // ピンが重なる所はまとめる（markercluster が読めなければ普通のレイヤー）
-    layer = (L.markerClusterGroup ? L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 45, spiderfyOnMaxZoom: true }) : L.layerGroup()).addTo(map);
+    layer = (L.markerClusterGroup ? L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 32, disableClusteringAtZoom: 16, spiderfyOnMaxZoom: true, iconCreateFunction: clusterIcon }) : L.layerGroup()).addTo(map);
+    zoomClass();
     // 寄れるボタン
     var ctl = L.control({ position: 'topright' });
     ctl.onAdd = function () {
@@ -245,7 +422,13 @@
     };
     ctl.addTo(map);
     map.on('click', closeSheet);
-    map.on('zoomend', function () { applyMetro(); });
+    map.on('zoomend', function () {
+      applyMetro(); zoomClass();
+      if (thinNow() !== thinOn) renderMarkers(filtered());
+      updatePill();
+    });
+    $('pill-all').onclick = function () { state.showAll = !state.showAll; renderMarkers(filtered()); updatePill(); };
+    $('pill-res-x').onclick = function () { state.mapIds = null; render(true); };
     buildMetro();
   }
 
@@ -265,22 +448,22 @@
     var sts = feats.filter(function (f) { return f.properties.type === 'station' && f.geometry.type === 'Point'; });
     metroGroup = L.layerGroup();
     L.geoJSON(lines, { pane: 'metro', renderer: metroRenderer, interactive: false,
-      style: function () { return { color: '#fff', weight: 9, opacity: .95, lineCap: 'round', lineJoin: 'round' }; } }).addTo(metroGroup);
+      style: function () { return { color: '#fff', weight: 7, opacity: .9, lineCap: 'round', lineJoin: 'round' }; } }).addTo(metroGroup);
     L.geoJSON(lines, { pane: 'metro', renderer: metroRenderer, interactive: false,
-      style: function (f) { return { color: f.properties.color || '#888', weight: 5, opacity: 1, lineCap: 'round', lineJoin: 'round' }; } }).addTo(metroGroup);
+      style: function (f) { return { color: f.properties.color || '#888', weight: 4, opacity: .95, lineCap: 'round', lineJoin: 'round' }; } }).addTo(metroGroup);
     metroLayers = [];
     sts.forEach(function (f) {
       var pr = f.properties, c = f.geometry.coordinates;
       var lc = lineColor(pr.lines && pr.lines[0]);
       var big = !!pr.transfer;
       var m = L.circleMarker([c[1], c[0]], { pane: 'metro', renderer: metroRenderer,
-        radius: big ? 8 : 5, weight: big ? 4 : 3, color: lc, fillColor: '#fff', fillOpacity: 1 });
+        radius: big ? 7 : 4, weight: big ? 3 : 2.5, color: lc, fillColor: '#fff', fillOpacity: 1 });
       var box = el('div', 'st-pop');
       box.appendChild(el('b', null, pr.name_ja || pr.name_zh || ''));
       var ln = lineNames(pr.lines || []);
       if (ln.length) box.appendChild(el('div', 'st-lines', ln.join('・')));
       m.bindPopup(box, { closeButton: false, offset: [0, -4], className: 'st-popup' });
-      if (pr.name_ja) m.bindTooltip(pr.name_ja, { permanent: true, direction: 'right', offset: [big ? 8 : 5, 0], className: 'st-label', interactive: false });
+      if (pr.name_ja) m.bindTooltip(pr.name_ja, { permanent: true, direction: 'right', offset: [big ? 7 : 4, 0], className: 'st-label', interactive: false });
       metroLayers.push(m);
       m.addTo(metroGroup);
     });
@@ -355,6 +538,8 @@
     if (!map) return;
     layer.clearLayers();
     markers = {};
+    thinOn = thinNow();
+    if (thinOn) items = items.filter(function (p) { return (+p.stars || 0) >= 4; });
     items.forEach(function (p) {
       var m = L.marker([p.lat, p.lng], { icon: pinIcon(p), title: p.name, zIndexOffset: (+p.stars || 0) * 100 });
       m.on('click', function () { openSheet(p); });
@@ -389,20 +574,27 @@
   // ---------- 表示切替 ----------
   function setTab(v) {
     state.view = v;
-    ['list', 'map', 'guide'].forEach(function (k) {
+    ['list', 'map', 'search', 'guide'].forEach(function (k) {
       var on = k === v;
       $(k).hidden = !on;
       $('btn-' + k).classList.toggle('on', on);
       $('btn-' + k).setAttribute('aria-selected', on ? 'true' : 'false');
     });
-    $('filters').hidden = v === 'guide';
+    $('filters').hidden = v === 'guide' || v === 'search';
+    updatePill();
     if (v === 'guide') hideState();
     if (v !== 'map') closeSpotStory();
   }
   function showList() {
+    state.mapIds = null;
     setTab('list');
     closeSheet();
     render();
+  }
+  function showSearch() {
+    setTab('search');
+    closeSheet();
+    renderSearch();
   }
   function showMap(noFit) {
     setTab('map');
@@ -419,6 +611,122 @@
     setTab('guide');
     closeSheet();
     renderGuide();
+  }
+
+  // ---------- さがす画面 ----------
+  var SHOW_MAX = 60, searchLimit = SHOW_MAX;
+  function buildSearchUI() {
+    var m = $('s-moods');
+    if (!m) return;
+    m.textContent = '';
+    dict.moods.forEach(function (d) {
+      var b = el('button', 'chip mood' + (state.moods.indexOf(d.id) >= 0 ? ' on' : ''), (d.emoji ? d.emoji + ' ' : '') + d.label);
+      b.dataset.id = d.id;
+      b.onclick = function () {
+        var i = state.moods.indexOf(d.id);
+        if (i >= 0) state.moods.splice(i, 1); else state.moods.push(d.id);
+        b.classList.toggle('on', i < 0);
+        searchLimit = SHOW_MAX;
+        renderSearch();
+      };
+      m.appendChild(b);
+    });
+    var qk = $('s-quick');
+    qk.textContent = '';
+    (dict.quick || []).forEach(function (w) {
+      var b = el('button', 'chip sub', w);
+      b.onclick = function () { $('s-q').value = w; state.sq = w; searchLimit = SHOW_MAX; renderSearch(); };
+      qk.appendChild(b);
+    });
+  }
+  function syncMoodChips() {
+    [].forEach.call($('s-moods').querySelectorAll('.chip'), function (b) {
+      b.classList.toggle('on', state.moods.indexOf(b.dataset.id) >= 0);
+    });
+  }
+  function nearBy(q) {
+    var cats = [], kinds = [];
+    tokensOf(q).forEach(function (t) {
+      groupsOf(t).forEach(function (g) {
+        (g.category || []).forEach(function (c) { if (cats.indexOf(c) < 0) cats.push(c); });
+        (g.kind || []).forEach(function (k) { if (kinds.indexOf(k) < 0) kinds.push(k); });
+      });
+    });
+    var res = [], label = '';
+    if (cats.length || kinds.length) {
+      res = state.all.filter(function (p) { return cats.indexOf(p.category) >= 0 || kinds.indexOf(p.kind) >= 0; });
+      label = '同じジャンル（' + cats.concat(kinds).slice(0, 4).join('・') + '）';
+    }
+    if (!res.length && state.moods.length) {
+      res = state.all.filter(function (p) {
+        return state.moods.some(function (id) { var d = moodById(id); return d && ruleMatch(p, d, hayOf(p)); });
+      });
+      label = '選んだ「感じ」のどれかに合うもの';
+    }
+    if (!res.length) {
+      res = state.all.filter(function (p) { return (+p.stars || 0) >= 5; });
+      label = 'ムイの推し（★5）';
+    }
+    return { items: res.sort(byStars).slice(0, 12), label: label };
+  }
+  function runSearch() {
+    return state.all.filter(function (p) { return searchMatch(p, state.sq, state.moods); }).sort(byStars);
+  }
+  function renderSearch() {
+    var box = $('s-result');
+    if (!box) return;
+    box.textContent = '';
+    var q = state.sq.trim();
+    if (!state.all.length) return;
+    if (!q && !state.moods.length) {
+      var h = el('div', 's-hint');
+      h.appendChild(el('div', 'big', '🔍'));
+      h.appendChild(el('div', null, 'キーワードを入れるか、「感じ」を選んでね。'));
+      h.appendChild(el('div', 's-ex', '例: sweets ／ 夜景 ／ ムイの推し ／ 小籠包 ／ 雨の日OK'));
+      box.appendChild(h);
+      return;
+    }
+    var items = runSearch();
+    var head = el('div', 's-head');
+    head.appendChild(el('span', 's-count', items.length + ' 件'));
+    if (items.length) {
+      var mb = el('button', 'btn main s-map', '🗺️ 地図で見る');
+      mb.onclick = function () {
+        var ids = {};
+        items.forEach(function (p) { ids[p.id] = 1; });
+        state.mapIds = ids;
+        showMap();
+      };
+      head.appendChild(mb);
+    }
+    box.appendChild(head);
+    var ex = explain(q);
+    if (ex) box.appendChild(el('div', 's-explain', '言い換えも含めて探しました: ' + ex));
+    var ul = el('ul', 'list s-list');
+    if (items.length) {
+      items.slice(0, searchLimit).forEach(function (p) {
+        var li = el('li', 'card');
+        li.appendChild(el('div', 'emo', iconOf(p)));
+        li.appendChild(cardBody(p, true));
+        ul.appendChild(li);
+      });
+      box.appendChild(ul);
+      if (items.length > searchLimit) {
+        var more = el('button', 'btn s-more', 'もっと見る（残り ' + (items.length - searchLimit) + ' 件）');
+        more.onclick = function () { searchLimit += SHOW_MAX; renderSearch(); };
+        box.appendChild(more);
+      }
+      return;
+    }
+    var nb = nearBy(q);
+    box.appendChild(el('div', 's-none', 'ぴったりの場所は見つかりませんでした。近い候補: ' + nb.label));
+    nb.items.forEach(function (p) {
+      var li = el('li', 'card');
+      li.appendChild(el('div', 'emo', iconOf(p)));
+      li.appendChild(cardBody(p, true));
+      ul.appendChild(li);
+    });
+    box.appendChild(ul);
   }
 
   // ---------- ガイド ----------
@@ -523,6 +831,7 @@
     renderList(items);
     if (state.view === 'map' && map) {
       renderMarkers(items);
+      updatePill();
       if (fit !== false) {
         if (state.area !== 'すべて' && AREAS[state.area]) map.setView(AREAS[state.area].c, AREAS[state.area].z);
         else fitItems(items);
@@ -534,6 +843,16 @@
   // 共有用リンク: #at=西門町（ワープ先の名前）か #at=25.04,121.51,16（緯度,経度,ズーム）で、地図をその場所で開く
   function openFromHash() {
     if (location.hash === '#guide') { showGuide(); return; }
+    var sm = /^#search(?:=([^&]*))?(?:&m=(.*))?$/.exec(location.hash || '');
+    if (sm) {
+      state.sq = sm[1] ? decodeURIComponent(sm[1]) : '';
+      state.moods = sm[2] ? decodeURIComponent(sm[2]).split(',').filter(function (id) { return moodById(id); }) : [];
+      $('s-q').value = state.sq;
+      syncMoodChips();
+      searchLimit = SHOW_MAX;
+      showSearch();
+      return;
+    }
     var m = /^#at=(.+)$/.exec(location.hash || '');
     if (!m) return;
     var v = decodeURIComponent(m[1]);
@@ -552,14 +871,17 @@
     $('btn-list').onclick = showList;
     $('btn-map').onclick = showMap;
     $('btn-guide').onclick = showGuide;
+    $('btn-search').onclick = showSearch;
+    $('s-q').oninput = function () { state.sq = this.value; searchLimit = SHOW_MAX; renderSearch(); };
+    $('s-clear').onclick = function () { state.sq = ''; state.moods = []; $('s-q').value = ''; syncMoodChips(); searchLimit = SHOW_MAX; renderSearch(); };
     $('spot-story-close').onclick = closeSpotStory;
     $('sheet-close').onclick = closeSheet;
     $('btn-warp').onclick = openWarp;
     $('warp-close').onclick = closeWarp;
     $('warp-back').onclick = closeWarp;
-    $('q').oninput = function () { state.q = this.value; render(); };
-    $('sel-area').onchange = function () { state.area = this.value; render(); };
-    $('sel-stars').onchange = function () { state.min = +this.value; render(); };
+    $('q').oninput = function () { state.mapIds = null; state.q = this.value; render(); };
+    $('sel-area').onchange = function () { state.mapIds = null; state.area = this.value; render(); };
+    $('sel-stars').onchange = function () { state.mapIds = null; state.min = +this.value; render(); };
 
     showState('⏳', '読み込み中…');
     var extraReady = loadExtra().then(function () {

@@ -33,7 +33,6 @@ main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column}
 .btn.main{background:var(--pink-d);color:#fff;font-weight:600}
 .map{flex:1;min-height:300px;width:100%}
 .map[hidden],.list[hidden],.state[hidden],.sheet[hidden]{display:none}
-.leaflet-tile-pane{filter:saturate(1.3) sepia(.12) hue-rotate(-20deg) brightness(1.03)}
 .pin{display:flex;align-items:center;justify-content:center;border-radius:50%;background:#fff;border:3px solid var(--pink-d);box-shadow:0 2px 6px rgba(0,0,0,.25)}
 .pin.prov{border-style:dashed}
 .state{padding:40px 20px;text-align:center;color:var(--sub)}
@@ -53,10 +52,8 @@ main,.list,.card,.filters,.row{min-width:0}
 .count{flex:none}
 .top h1{white-space:nowrap}
 .actions{flex-wrap:wrap}
-/* 地図をパステル寄りに（OSM 標準タイルを淡く） */
-.leaflet-tile-pane{filter:saturate(.75) brightness(1.06) sepia(.15) hue-rotate(-12deg)}
-.marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{background:rgba(255,143,171,.35)}
-.marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{background:#ff8fab;color:#fff;font-weight:700}
+/* 地図は OpenFreeMap の淡い地図。読めない時だけ OSM タイルを淡くする */
+.map.osm .leaflet-tile-pane{filter:saturate(.6) brightness(1.08) contrast(.92)}
 
 /* 検索・種類チップ・ワープ・メトロ（2026-11-27） */
 .q{width:100%;font-size:16px;padding:9px 12px;border-radius:999px;border:1px solid #f0cfd7;background:#fff;color:var(--ink);margin-bottom:6px;min-height:40px;-webkit-appearance:none}
@@ -122,3 +119,51 @@ main,.list,.card,.filters,.row{min-width:0}
 .g-src{font-size:11px;margin-top:3px}
 .g-src a{color:var(--sub)}
 .g-tags{margin-top:3px}
+
+/* Google マップ風のピン・クラスター（2026-12-04） */
+.pin{background:#fff;border:3px solid var(--pink-d);box-shadow:0 1px 3px rgba(0,0,0,.35),0 3px 8px rgba(0,0,0,.18)}
+.pin.s5{border-color:#ff4f81;border-width:3px;box-shadow:0 0 0 2px #fff,0 2px 8px rgba(255,79,129,.5),0 3px 8px rgba(0,0,0,.25)}
+.pin.s4{border-color:#f5b301;border-width:3px;box-shadow:0 0 0 2px #fff,0 2px 6px rgba(0,0,0,.28)}
+.pin.s3{border-color:#e4d9b6;border-width:2px;opacity:.9;box-shadow:0 0 0 1.5px #fff,0 1px 3px rgba(0,0,0,.22)}
+.pin.s2,.pin.s1{border-color:#d6d6d6;border-width:2px;opacity:.8;background:#fff;filter:grayscale(.7);box-shadow:0 0 0 1.5px #fff,0 1px 2px rgba(0,0,0,.18)}
+.pin-heart{right:-7px;top:-8px;box-shadow:0 0 0 1.5px #fff,0 1px 3px rgba(0,0,0,.3)}
+.pin-lb{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:2px;max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px;line-height:1.2;font-weight:600;color:#333;pointer-events:none;text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff,0 0 3px #fff}
+.map.zl .pin-lb.l5,.map.zl .pin-lb.l4,.map.zl .pin-lb.l3,.map.zl2 .pin-lb{display:block}
+.cl{width:100%;height:100%;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#fff;color:#555;font-weight:700;font-size:13px;border:1.5px solid #e5c9d1;box-shadow:0 1px 4px rgba(0,0,0,.28)}
+.map-pill{position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:800;display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none;max-width:60%}
+.map-pill[hidden]{display:none}
+.map-pill>*{pointer-events:auto}
+.pill-btn,.pill-res{background:#fff;border:0;border-radius:999px;padding:0 12px;min-height:34px;font-size:13px;color:var(--ink);box-shadow:0 1px 5px rgba(0,0,0,.3);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.pill-btn.on{background:var(--pink-d);color:#fff;font-weight:700}
+.pill-hint{background:rgba(255,255,255,.92);border-radius:8px;padding:2px 8px;font-size:10px;color:var(--sub);text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.pill-hint[hidden],.pill-res[hidden],.pill-btn[hidden]{display:none}
+.pill-x{border:0;background:var(--pink);border-radius:50%;width:24px;height:24px;font-size:12px}
+.maplibregl-map{font:inherit}
+.leaflet-container .maplibregl-canvas{outline:0}
+.leaflet-container{background:#f6f6f3}
+.leaflet-control-attribution{font-size:9px;max-width:70vw}
+
+/* さがす画面 */
+.search{flex:1;overflow-y:auto;padding:10px 12px calc(24px + env(safe-area-inset-bottom));background:var(--cream)}
+.search[hidden]{display:none}
+.s-box{background:#fff;border-radius:16px;padding:10px 12px;box-shadow:0 2px 8px rgba(255,143,171,.15)}
+.s-sec{font-size:12px;font-weight:700;color:var(--sub);margin:8px 0 6px;display:flex;align-items:center}
+.s-clear{margin-left:auto;border:0;background:transparent;color:var(--pink-d);font-size:12px;padding:4px 6px}
+.chips.wrap{flex-wrap:wrap;overflow:visible;padding-bottom:0}
+.chip.mood.on{background:#ff4f81;border-color:#ff4f81}
+.s-result{margin-top:10px}
+.s-head{display:flex;align-items:center;justify-content:space-between;margin:4px 2px 8px}
+.s-count{font-weight:700;font-size:15px}
+.s-explain{font-size:11px;color:var(--sub);margin:0 2px 8px;overflow-wrap:anywhere}
+.s-none{font-size:13px;margin:6px 2px 10px;padding:10px 12px;background:#fff0c2;border-radius:12px;overflow-wrap:anywhere}
+.s-hint{text-align:center;color:var(--sub);padding:26px 10px;font-size:14px}
+.s-hint .big{font-size:40px}
+.s-ex{font-size:12px;margin-top:6px}
+.s-list{padding:0;overflow:visible;flex:none}
+.s-more{margin:4px auto 0;display:flex}
+@media (max-width:460px){
+  .top{flex-wrap:wrap;gap:6px;padding-bottom:6px}
+  .top h1{flex:1 1 100%;text-align:center;font-size:14px}
+  .seg{flex:1 1 100%}
+  .seg button{flex:1;padding:8px 4px}
+}

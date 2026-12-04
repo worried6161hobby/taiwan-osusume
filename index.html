@@ -8,7 +8,8 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
-<link rel="stylesheet" href="style.css?v=202611270830">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css?v=202612042200">
 </head>
 <body>
 <header class="top">
@@ -16,6 +17,7 @@
   <div class="seg" role="tablist" aria-label="表示切替">
     <button id="btn-list" role="tab" aria-selected="true" class="on">一覧</button>
     <button id="btn-map" role="tab" aria-selected="false">地図</button>
+    <button id="btn-search" role="tab" aria-selected="false">さがす</button>
     <button id="btn-guide" role="tab" aria-selected="false" hidden>ガイド</button>
   </div>
 </header>
@@ -42,6 +44,21 @@
   <div id="state" class="state" hidden></div>
   <ul id="list" class="list"></ul>
   <div id="map" class="map" hidden></div>
+  <section id="search" class="search" hidden aria-label="さがす">
+    <div class="s-box">
+      <input id="s-q" class="q" type="search" placeholder="🔍 sweets・かき氷・小籠包・夜市…" aria-label="さがす" autocomplete="off" enterkeyhint="search">
+      <div class="s-sec">感じで探す <button id="s-clear" class="s-clear">解除</button></div>
+      <div class="chips wrap" id="s-moods"></div>
+      <div class="s-sec">よく探すワード</div>
+      <div class="chips wrap" id="s-quick"></div>
+    </div>
+    <div id="s-result" class="s-result"></div>
+  </section>
+  <div id="map-pill" class="map-pill" hidden>
+    <button id="pill-all" class="pill-btn">全部表示</button>
+    <span id="pill-hint" class="pill-hint" hidden>★4以上だけ表示中（寄ると全部出ます）</span>
+    <span id="pill-res" class="pill-res" hidden><span id="pill-res-t"></span><button id="pill-res-x" class="pill-x" aria-label="検索結果の絞り込みを解除">✕</button></span>
+  </div>
   <div id="guide" class="guide" hidden></div>
 </main>
 
@@ -64,6 +81,8 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-<script src="app.js?v=202611270830"></script>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"></script>
+<script src="app.js?v=202612042200"></script>
 </body>
 </html>
