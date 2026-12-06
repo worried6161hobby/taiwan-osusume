@@ -1118,15 +1118,16 @@
       if (Array.isArray(d)) featIndex = d.filter(function (x) { return x && x.id && x.title; });
     }).catch(function () {});
   }
-  // 簡単な Markdown: 箇条書き（- ）・**太字**・[文字](https://…)・「> 」で始まる行は書き手の声（朱の縦罫の引用）。HTML は通さない
+  // 簡単な Markdown: 箇条書き（- ）・**太字**・[文字](https://… か #feature=…)・「> 」で始まる行は書き手の声（朱の縦罫の引用）。HTML は通さない
   function inlineMd(parent, text) {
-    var re = /\*\*([^*]+)\*\*|\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, last = 0, m;
+    var re = /\*\*([^*]+)\*\*|\[([^\]]+)\]\((https?:\/\/[^)\s]+|#[\w=-]+)\)/g, last = 0, m;
     while ((m = re.exec(text))) {
       if (m.index > last) parent.appendChild(document.createTextNode(text.slice(last, m.index)));
       if (m[1] != null) parent.appendChild(el('strong', null, m[1]));
       else {
         var a = el('a', null, m[2]);
-        a.href = m[3]; a.target = '_blank'; a.rel = 'noopener';
+        a.href = m[3];
+        if (m[3].charAt(0) !== '#') { a.target = '_blank'; a.rel = 'noopener'; }
         parent.appendChild(a);
       }
       last = re.lastIndex;
@@ -1239,6 +1240,11 @@
     if (f.updated) box.appendChild(el('div', 'f-upd', '更新: ' + f.updated));
     ttsInit();
   }
+  var LICENSE_URL = {
+    'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/', 'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/',
+    'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/',
+    'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/'
+  };
   function renderFeature(f) {
     var box = $('feature');
     box.textContent = '';
@@ -1262,6 +1268,8 @@
         .map(function (x) { var o = {}; for (var k in x.p) o[k] = x.p[k]; o._n = x.r; o.note = o.size_note || ''; return o; })
       : (f.pins || []).filter(function (p) { return p && p.name; });
     function numOf(p, i) { return ranking ? p._n : i + 1; }
+    function leadBox() { var lb = el('div', 'f-lead'); lb.appendChild(mdBlock(f.lead)); return lb; }
+    if (ranking && f.lead) box.appendChild(leadBox());
     var mapDiv = el('div', 'f-map');
     box.appendChild(mapDiv);
     var list = el('ol', 'f-pins');
@@ -1286,7 +1294,7 @@
     // 場所の一覧は地図のすぐ下に開いて置く（地図の番号と名前が離れないように）
     var pl = el('details', 'f-sec');
     pl.open = true;
-    pl.appendChild(el('summary', null, (ranking ? '大きい順（' : '場所の一覧（') + pins.length + '）'));
+    pl.appendChild(el('summary', null, (ranking ? '行く順のおすすめ（' : '場所の一覧（') + pins.length + '）'));
     pl.appendChild(list);
     box.appendChild(pl);
 
@@ -1304,6 +1312,8 @@
         if (hasSrc) { fm.href = x.source_url; fm.target = '_blank'; fm.rel = 'noopener'; }
         fm.appendChild(document.createTextNode((x.credit || '') + ' ／ ' + (x.license || '') + (hasSrc ? ' ／ 元ページ' : '')));
         fc.appendChild(fm);
+        var lu = LICENSE_URL[x.license];
+        if (lu) { var la = el('a', 'fc-l', '（' + x.license + ' の規約）'); la.href = lu; la.target = '_blank'; la.rel = 'noopener'; fc.appendChild(la); }
         fig.appendChild(fc);
         ph.appendChild(fig);
       });
@@ -1317,7 +1327,7 @@
       box.appendChild(d);
     });
     // 出典の断り書きは末尾（参考ページの上）
-    if (f.lead) box.appendChild(el('p', 'f-lead', f.lead));
+    if (!ranking && f.lead) box.appendChild(leadBox());
     if ((f.refs || []).length) {
       var r = el('div', 'f-refs');
       r.appendChild(el('div', 'e-group', '参考になるページ'));
