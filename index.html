@@ -6,37 +6,56 @@
 <meta name="theme-color" content="#f3eee3">
 <title>ムイムイタピオカマップ</title>
 <meta name="description" content="台湾へ行く友達のための、ムイのおすすめ店マップ。台北の食べ歩き・タピオカ・夜市・猫空まで、ムイが行った店に★を付けて並べた。">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ムイムイタピオカマップ">
+<meta property="og:title" content="ムイムイタピオカマップ — 台湾のおすすめ">
+<meta property="og:description" content="台北の食べ歩き・タピオカ・夜市・猫空まで。ムイが行った店に★を付けて並べた、友達向けの台湾マップ。">
+<meta property="og:url" content="https://worried6161hobby.github.io/taiwan-osusume/">
+<meta property="og:image" content="https://worried6161hobby.github.io/taiwan-osusume/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700;800&family=Noto+Serif+TC:wght@600;800&display=swap">
-<link rel="stylesheet" href="style.css?v=202612061600">
+<!-- Web フォントは題字・★の数字・特集の題字の決まった字だけ（&text=）。店名などは端末の明朝・PingFang TC。Noto Serif（OFL） -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;800&display=swap&text=%E3%83%A0%E3%82%A4%E3%82%BF%E3%83%94%E3%82%AA%E3%82%AB%E3%83%9E%E3%83%83%E3%83%970123456789%E2%88%92">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@800&display=swap&text=%E8%B2%93%E7%A9%BA%E4%B9%9D%E4%BB%BD%E5%8F%B0%E7%81%A3">
+<link rel="stylesheet" href="style.css?v=202612061700">
 </head>
 <body>
+<div class="chrome" id="chrome">
 <header class="top">
-  <h1><span class="brand-ja">ムイムイ</span><span class="brand-sub">タピオカマップ</span><span class="brand-zh" lang="zh-Hant">台灣・推薦</span></h1>
+  <h1><span class="brand-ja">ムイムイ</span><span class="brand-sub">タピオカマップ</span><span class="brand-info" id="brand-info"></span></h1>
 </header>
 
 <section class="filters" id="filters" aria-label="絞り込み">
-  <label class="qwrap"><i class="ic ic-search"></i><input id="q" class="q" type="search" placeholder="店名・料理・エリア・ひとことで探す" aria-label="キーワード検索" autocomplete="off" enterkeyhint="search"></label>
+  <div class="srow">
+    <label class="qwrap"><i class="ic ic-search"></i><input id="q" class="q" type="search" placeholder="店名・料理・エリア" aria-label="キーワード検索" autocomplete="off" enterkeyhint="search"></label>
+    <button id="btn-fopen" class="fbtn" aria-expanded="false" aria-controls="fmore"><i class="ic ic-sliders-horizontal"></i><span>絞り込み</span><span id="count" class="count"></span></button>
+  </div>
   <div class="chips" id="chips-cat" aria-label="カテゴリ"></div>
   <div class="chips kinds" id="chips-kind" aria-label="種類" hidden></div>
-  <div class="row">
-    <select id="sel-area" aria-label="エリア"></select>
-    <select id="sel-stars" aria-label="おすすめ度の下限">
-      <option value="0">★ すべて</option>
-      <option value="2">★2以上</option>
-      <option value="3">★3以上</option>
-      <option value="4">★4以上</option>
-      <option value="5">★5のみ</option>
-    </select>
-    <button id="btn-warp" class="btn warp" hidden><i class="ic ic-navigation"></i>ワープ</button>
-    <span id="count" class="count"></span>
+  <div class="fmore" id="fmore">
+    <div class="row">
+      <select id="sel-area" aria-label="エリア"></select>
+      <select id="sel-stars" aria-label="おすすめ度の下限">
+        <option value="0">★ すべて</option>
+        <option value="2">★2以上</option>
+        <option value="3">★3以上</option>
+        <option value="4">★4以上</option>
+        <option value="5">★5のみ</option>
+      </select>
+      <button id="btn-warp" class="btn warp" hidden><i class="ic ic-navigation"></i>ワープ</button>
+    </div>
   </div>
 </section>
+</div>
 
 <main>
   <div id="state" class="state" hidden></div>
@@ -45,7 +64,7 @@
   <div id="map" class="map" hidden></div>
   <section id="search" class="search" hidden aria-label="さがす">
     <div class="s-box">
-      <label class="qwrap"><i class="ic ic-search"></i><input id="s-q" class="q" type="search" placeholder="sweets・かき氷・小籠包・夜市…" aria-label="さがす" autocomplete="off" enterkeyhint="search"></label>
+      <label class="qwrap"><i class="ic ic-search"></i><input id="s-q" class="q" type="search" placeholder="小籠包・かき氷・夜市・sweets…" aria-label="さがす" autocomplete="off" enterkeyhint="search"></label>
       <div class="s-sec">感じで探す <button id="s-clear" class="s-clear">解除</button></div>
       <div class="chips wrap" id="s-moods"></div>
       <div class="s-sec">よく探すワード</div>
@@ -63,12 +82,12 @@
   <section id="feature" class="feature" hidden aria-label="特集"></section>
 </main>
 
-<nav class="tabbar" role="tablist" aria-label="表示切替">
-  <button id="btn-list" role="tab" aria-selected="true" class="on"><span class="ti"><i class="ic ic-list"></i></span><span class="tl">一覧</span></button>
-  <button id="btn-map" role="tab" aria-selected="false"><span class="ti"><i class="ic ic-map"></i></span><span class="tl">地図</span></button>
-  <button id="btn-search" role="tab" aria-selected="false"><span class="ti"><i class="ic ic-search"></i></span><span class="tl">さがす</span></button>
-  <button id="btn-eat" role="tab" aria-selected="false" hidden><span class="ti"><i class="ic ic-utensils"></i></span><span class="tl">食べたい</span></button>
-  <button id="btn-guide" role="tab" aria-selected="false" hidden><span class="ti"><i class="ic ic-book-open"></i></span><span class="tl">ガイド</span></button>
+<nav class="tabbar" aria-label="画面の切り替え">
+  <button id="btn-list" aria-current="page"><span class="ti"><i class="ic ic-list"></i></span><span class="tl">一覧</span></button>
+  <button id="btn-map"><span class="ti"><i class="ic ic-map"></i></span><span class="tl">地図</span></button>
+  <button id="btn-search"><span class="ti"><i class="ic ic-search"></i></span><span class="tl">さがす</span></button>
+  <button id="btn-eat" hidden><span class="ti"><i class="ic ic-utensils"></i></span><span class="tl">食べたい</span></button>
+  <button id="btn-guide" hidden><span class="ti"><i class="ic ic-book-open"></i></span><span class="tl">ガイド</span></button>
 </nav>
 
 <aside id="spot-story" class="spot-story" hidden aria-live="polite">
@@ -92,6 +111,6 @@
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"></script>
-<script src="app.js?v=202612061600"></script>
+<script src="app.js?v=202612061700"></script>
 </body>
 </html>
