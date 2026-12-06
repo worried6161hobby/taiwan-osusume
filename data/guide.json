@@ -121,7 +121,7 @@
    "id": "items",
    "title": "持ち物",
    "icon": "🎒",
-   "intro": "確認できた範囲のみ。",
+   "intro": "",
    "items": [
     {
      "text": "電圧は110V・60Hz（日本は100V）",
@@ -246,7 +246,7 @@
     },
     {
      "text": "空港MRT直達車は5駅のみ停車",
-     "detail": "直達車は台北駅(A1)・A3・A8・A12(第1)・A13(第2)に停車。所要時間・運賃は公式で要確認。",
+     "detail": "直達車は台北駅(A1)・A3・A8・A12(第1)・A13(第2)に停車。所要時間・運賃は公式サイトで見られる。",
      "source": "https://www.tymetro.com.tw/tymetro-new/en/_pages/travel-guide/timetable.php/1000",
      "source_title": "桃園捷運 Passenger Guide（台北駅）",
      "tags": [
@@ -407,7 +407,7 @@
    "id": "money",
    "title": "お金と支払い",
    "icon": "💴",
-   "intro": "支払い手段は確認できた範囲のみ。",
+   "intro": "主な支払い手段。",
    "items": [
     {
      "text": "通貨は台湾ドル。紙幣5種・硬貨5種",

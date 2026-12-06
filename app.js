@@ -304,7 +304,7 @@
     body.appendChild(meta);
     var marks = el('div', 'marks');
     if (p.visited) marks.appendChild(seal('ok', 'check', '行った'));
-    if ((+p.stars || 0) >= 5 || p.fav) marks.appendChild(seal('', 'stamp', 'ムイのお墨付き'));
+    if ((+p.stars || 0) >= 5 || p.fav) marks.appendChild(seal('', 'stamp', 'お墨付き'));
     if (detail && p.stars_provisional) marks.appendChild(seal('dim', null, '★は仮'));
     if (marks.childNodes.length) body.appendChild(marks);
     var note = p.comment || p.memo;
@@ -312,14 +312,12 @@
       var q = el('blockquote', 'voice' + (detail ? '' : ' clamp'));
       q.style.marginLeft = '0'; q.style.marginRight = '0';
       q.appendChild(document.createTextNode(note));
-      q.appendChild(el('span', 'sig', 'ムイ'));
       body.appendChild(q);
     }
     if (detail && p.story && !storyDup(p)) {
       var sb = el('aside', 'story');
-      sb.appendChild(el('h4', null, 'ムイの思い出'));
+      sb.appendChild(el('h4', null, '思い出'));
       sb.appendChild(el('p', null, String(p.story)));
-      sb.appendChild(el('span', 'sig', 'ムイ'));
       body.appendChild(sb);
     }
     var act = el('div', 'actions' + (detail ? '' : ' lite'));
@@ -631,9 +629,8 @@
     if (!Array.isArray(arr) || !arr.length) { closeSpotStory(); return; }
     var b = $('spot-story-body');
     b.textContent = '';
-    b.appendChild(el('h3', null, 'ムイの思い出 — ' + s.name));
+    b.appendChild(el('h3', null, '思い出 — ' + s.name));
     arr.forEach(function (t) { b.appendChild(el('p', null, String(t))); });
-    b.appendChild(el('span', 'sig', 'ムイ'));
     $('spot-story').hidden = false;
   }
   function closeSpotStory() { $('spot-story').hidden = true; }
@@ -728,7 +725,7 @@
   // ---------- 食べたい画面 ----------
   var EAT_GROUPS = ['ごはん・麺', '点心・粉もの', '屋台・夜市', '朝ごはん', 'スイーツ', 'ドリンク', 'その他'];
   function dishById(id) { return dishes.filter(function (d) { return d.id === id; })[0]; }
-  // 『ムイのおすすめ順』（top の順）→ 残りは★順
+  // 『おすすめ順』（top の順）→ 残りは★順
   function dishPlaces(d) {
     var mine = state.all.filter(function (p) { return Array.isArray(p.dishes) && p.dishes.indexOf(d.id) >= 0; });
     var top = [];
@@ -744,7 +741,7 @@
     box.textContent = '';
     var d = state.dish ? dishById(state.dish) : null;
     if (!d) {
-      box.appendChild(el('p', 'e-lead', '食べたいものをタップ。ムイのおすすめ順で店が出ます。'));
+      box.appendChild(el('p', 'e-lead', '食べたいものをタップ。おすすめ順で店が出ます。'));
       var groups = {};
       // 店が1件も無い料理のタイルは出さない
       var used = {};
@@ -797,7 +794,7 @@
     var ul = el('ul', 'list s-list');
     r.all.forEach(function (p, i) {
       if (i === 0 && r.top.length) {
-        var t = el('li', 'e-sec'); t.appendChild(ic('crown')); t.appendChild(document.createTextNode('ムイのおすすめ順'));
+        var t = el('li', 'e-sec'); t.appendChild(ic('crown')); t.appendChild(document.createTextNode('おすすめ順'));
         ul.appendChild(t);
       }
       if (i === r.top.length && i > 0) ul.appendChild(el('li', 'e-sec', 'そのほか（★の高い順）'));
@@ -859,7 +856,7 @@
     }
     if (!res.length) {
       res = state.all.filter(function (p) { return (+p.stars || 0) >= 5; });
-      label = 'ムイの推し（★5）';
+      label = '推し（★5）';
     }
     return { items: res.sort(byStars).slice(0, 12), label: label };
   }
@@ -876,7 +873,7 @@
       var h = el('div', 's-hint');
       var hb = el('div', 'big'); hb.appendChild(ic('search')); h.appendChild(hb);
       h.appendChild(el('div', null, 'キーワードを入れるか、「感じ」を選んでね。'));
-      h.appendChild(el('div', 's-ex', '例: 小籠包 ／ 夜景 ／ ムイの推し ／ 雨の日OK ／ sweets'));
+      h.appendChild(el('div', 's-ex', '例: 小籠包 ／ 夜景 ／ 推し ／ 雨の日OK ／ sweets'));
       box.appendChild(h);
       return;
     }
@@ -1063,15 +1060,12 @@
     box.appendChild(row);
     box.hidden = false;
   }
-  // 簡単な Markdown: 箇条書き（- ）・**太字**・[文字](https://…)。HTML は通さない。
-  // （るるぶ P128）は小さな注に。\u0001…\u0002 はムイの文（朱）
+  // 簡単な Markdown: 箇条書き（- ）・**太字**・[文字](https://…)・「> 」で始まる行は書き手の声（朱の縦罫の引用）。HTML は通さない
   function inlineMd(parent, text) {
-    var re = /\*\*([^*]+)\*\*|\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)|（(るるぶ[^）]*)）|\u0001([^\u0002]*)\u0002/g, last = 0, m;
+    var re = /\*\*([^*]+)\*\*|\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, last = 0, m;
     while ((m = re.exec(text))) {
       if (m.index > last) parent.appendChild(document.createTextNode(text.slice(last, m.index)));
       if (m[1] != null) parent.appendChild(el('strong', null, m[1]));
-      else if (m[4] != null) parent.appendChild(el('small', 'f-src', m[4]));
-      else if (m[5] != null) { var sp = el('span', 'f-mui'); inlineMd(sp, m[5]); parent.appendChild(sp); }
       else {
         var a = el('a', null, m[2]);
         a.href = m[3]; a.target = '_blank'; a.rel = 'noopener';
@@ -1081,32 +1075,25 @@
     }
     if (last < text.length) parent.appendChild(document.createTextNode(text.slice(last)));
   }
-  var MUI_MARK = /（(?:ムイ|MUI)[^）]*）/;
-  // ムイの体験の文は朱の引用＋署名で目立たせる（文言は変えず、表示だけ）
-  function mdLine(tag, text) {
-    var e;
-    if (MUI_MARK.test(text)) {
-      e = el(tag, 'f-voice');
-      var t = text.replace(/\s*（(?:ムイ|MUI)）/g, '').replace(/（((?:ムイ|MUI)[^）]*)）/g, '$1');
-      inlineMd(e, t);
-      e.appendChild(el('span', 'sig', 'ムイ'));
-      return e;
-    }
-    e = el(tag);
-    inlineMd(e, text.replace(/[^。\n]*ムイ[^。\n]*。?/g, function (x) { return '\u0001' + x + '\u0002'; }));
-    return e;
-  }
   function mdBlock(text) {
     var box = el('div', 'f-md'), ul = null;
     String(text || '').split('\n').forEach(function (ln) {
       if (!ln.trim()) { ul = null; return; }
+      var v = /^\s*>\s+(.*)$/.exec(ln);
+      if (v) {
+        ul = null;
+        var q = el('blockquote', 'f-voice');
+        inlineMd(q, v[1]);
+        box.appendChild(q);
+        return;
+      }
       var m = /^\s*[-・]\s+(.*)$/.exec(ln);
       if (m) {
         if (!ul) { ul = el('ul'); box.appendChild(ul); }
-        ul.appendChild(mdLine('li', m[1]));
+        var li = el('li'); inlineMd(li, m[1]); ul.appendChild(li);
       } else {
         ul = null;
-        box.appendChild(mdLine('p', ln));
+        var p = el('p'); inlineMd(p, ln); box.appendChild(p);
       }
     });
     return box;
