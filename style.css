@@ -28,6 +28,8 @@ button{font-family:inherit;color:inherit}
 /* Lucide アイコン（ISC）。currentColor で塗るマスク */
 .ic{display:inline-block;width:1.25em;height:1.25em;flex:none;vertical-align:-.2em;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
 .ic-arrow-left{--m:url(icons/arrow-left.svg)}
+.ic-bookmark{--m:url(icons/bookmark.svg)}
+.ic-image{--m:url(icons/image.svg)}
 .ic-arrow-right{--m:url(icons/arrow-right.svg)}
 .ic-book-open{--m:url(icons/book-open.svg)}
 .ic-cable-car{--m:url(icons/cable-car.svg)}
@@ -70,6 +72,8 @@ body.scrolled .chrome{margin-top:calc(-1 * var(--chrome-h,0px))}
 .top h1{margin:0;display:flex;align-items:baseline;gap:var(--s2);white-space:nowrap}
 .brand-ja{font-family:var(--display);font-weight:800;font-size:var(--t4);letter-spacing:.02em;color:var(--teaD)}
 .brand-sub{font-family:"Noto Serif TC","Hiragino Mincho ProN",serif;font-weight:800;font-size:var(--t2);letter-spacing:.08em}
+.home{display:flex;align-items:baseline;gap:var(--s2);color:inherit;text-decoration:none;min-height:36px;align-items:center}
+.home:active{opacity:.7}
 .brand-info{margin-left:auto;font-size:var(--t0);color:var(--sub);font-weight:400}
 
 /* ---------- 下のタブバー（Material 3 の Navigation bar 形式） ---------- */
@@ -89,6 +93,10 @@ body.scrolled .chrome{margin-top:calc(-1 * var(--chrome-h,0px))}
 .qwrap .ic{position:absolute;left:var(--s3);top:50%;margin-top:-10px;color:var(--sub);font-size:20px;pointer-events:none}
 .q{width:100%;font-family:inherit;font-size:var(--t2);padding:var(--s2) var(--s3) var(--s2) 40px;border-radius:var(--r);border:1px solid var(--edge);background:var(--surface);color:var(--ink);min-height:44px;-webkit-appearance:none;appearance:none}
 .q::placeholder{color:var(--sub);opacity:1}
+.seg{display:flex;margin-bottom:var(--s2);border:1px solid var(--edge);border-radius:var(--r);overflow:hidden;background:var(--surface)}
+.seg button{position:relative;flex:1;min-width:0;min-height:40px;border:0;border-left:1px solid var(--edge);background:transparent;font-size:var(--t1);font-weight:600;color:var(--ink);padding:0 var(--s2)}
+.seg button:first-child{border-left:0}
+.seg button.on{background:var(--tea);color:var(--white)}
 .fbtn{flex:none;display:flex;align-items:center;gap:var(--s1);min-height:44px;padding:0 var(--s3);border:1px solid var(--edge);border-radius:var(--r);background:var(--surface);font-size:var(--t1);font-weight:600}
 .fbtn .ic{font-size:18px}
 .fbtn .count{font-size:var(--t0);font-weight:400;color:var(--sub);margin-left:var(--s1)}
@@ -153,18 +161,6 @@ main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column;mi
 .actions{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s3)}
 .actions.lite{margin-top:0}
 .more-li{list-style:none;padding:var(--s4) 0;text-align:center}
-
-/* ---------- 特集の入口（一覧の最初に流れる） ---------- */
-.feat-strip{padding:var(--s4) 0 var(--s1)}
-.f-row{display:flex;gap:var(--s3);overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory}
-.f-row::-webkit-scrollbar{display:none}
-.f-card{flex:1 0 84%;scroll-snap-align:start;display:grid;grid-template-columns:1fr auto;grid-template-areas:"k a" "t a" "s a";align-items:center;column-gap:var(--s3);text-align:left;border:0;border-top:3px solid var(--tea);background:var(--teaT);padding:var(--s3) var(--s4);color:var(--teaD);min-height:44px}
-.f-row.one .f-card{flex-basis:100%}
-.f-k{grid-area:k;font-size:var(--t0);letter-spacing:.14em;font-weight:700;color:var(--tea)}
-.f-t{grid-area:t;font-family:var(--serif);font-weight:700;font-size:var(--t3);line-height:1.4}
-.f-t i{font-style:normal;font-weight:600;font-size:var(--t1);margin-left:var(--s2);color:var(--tea);letter-spacing:.1em}
-.f-s{grid-area:s;font-size:var(--t0);color:var(--teaD);margin-top:var(--s1)}
-.f-card .ic-arrow-right{grid-area:a;font-size:22px}
 
 /* ---------- 状態 ---------- */
 .state{padding:var(--s7) var(--s5);text-align:center;color:var(--sub)}
@@ -321,8 +317,8 @@ main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column;mi
 .f-md strong{color:var(--teaD)}
 .f-md .f-voice{margin:var(--s3) 0;padding:0 0 0 var(--s3);border-left:2px solid var(--shu)}
 .f-pins{list-style:none;margin:0;padding:0 0 var(--s2)}
-.f-pins li{display:flex;gap:var(--s3);padding:var(--s3) 0;border-top:1px solid var(--line)}
-.f-pins li:first-child{border-top:0}
+.f-pins>li{display:flex;gap:var(--s3);padding:var(--s3) 0;border-top:1px solid var(--line)}
+.f-pins>li:first-child{border-top:0}
 .f-num{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--tea);color:var(--tea);font-family:var(--display);font-weight:800;font-size:var(--t1);display:flex;align-items:center;justify-content:center;margin-top:2px}
 .f-pbody{min-width:0;flex:1}
 .f-pbody .name{font-size:var(--t2)}
@@ -332,7 +328,6 @@ main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column;mi
 .f-refs{margin-top:var(--s4)}
 .f-ref{display:flex;align-items:center;min-height:44px;font-size:var(--t1);border-top:1px solid var(--line);overflow-wrap:anywhere}
 .f-upd{font-size:var(--t0);color:var(--sub);margin-top:var(--s4);text-align:right}
-.f-head{display:none}
 .fh-s,.f-s{word-break:auto-phrase;text-wrap:balance}
 
 /* ---------- 特集: phrases（旅行中国語。指さしで見せる） ---------- */
@@ -351,3 +346,56 @@ main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column;mi
 .intro-li{list-style:none}
 .intro{margin:var(--s4) 0 0;font-family:var(--serif);font-size:var(--t1);line-height:1.8;color:var(--sub)}
 .f-photos a.fc-m{display:flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px;color:var(--tea)}
+
+/* ---------- ★の無い店（行った／気になる）・写真ボタン ---------- */
+.rate.none{padding-top:var(--s1)}
+.rate.none .ic{font-size:24px;margin-top:0}
+.rate.none.v{color:var(--tea)}
+.rate.none.w{color:var(--edge)}
+.btn.photo{flex:1 1 100%;min-height:52px;font-size:var(--t1);white-space:nowrap}
+.btn.photo .ic{font-size:22px}
+.pin.sv{border-color:var(--tea);border-width:2px;box-shadow:0 0 0 1.5px var(--white),0 1px 3px var(--shadow)}
+.pin.sw{border-color:var(--edge);border-style:dashed;border-width:2px;box-shadow:0 0 0 1.5px var(--white)}
+
+/* ---------- ガイドの特集欄 ---------- */
+.gf{margin-bottom:var(--s5)}
+.gf-h{font-family:var(--serif);font-weight:700;font-size:var(--t1);letter-spacing:.06em;color:var(--sub);margin:0 0 var(--s2);padding-bottom:var(--s1);border-bottom:1px solid var(--ink)}
+.gf-h2{margin-top:var(--s2)}
+.gf-card{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:var(--s3);width:100%;text-align:left;border:0;border-top:3px solid var(--tea);background:var(--teaT);color:var(--teaD);padding:var(--s3) var(--s4);margin-bottom:var(--s3);min-height:56px}
+.gf-card:active{opacity:.85}
+.gf-tx{display:flex;flex-direction:column;min-width:0}
+.gf-zh{font-family:var(--display);font-weight:800;font-size:var(--t5);line-height:1.15;letter-spacing:.04em}
+.gf-t{font-family:var(--serif);font-weight:700;font-size:var(--t2);line-height:1.4;margin-top:var(--s1)}
+.gf-s{font-size:var(--t0);margin-top:var(--s1);color:var(--sub);word-break:auto-phrase;text-wrap:balance}
+.gf-card .ic-arrow-right{font-size:22px}
+
+/* ---------- 特集: ranking（番号は大きい順） ---------- */
+.f-num.rk{width:32px;height:32px;background:var(--tea);color:var(--white);border-color:var(--tea)}
+.f-rmeta{font-size:var(--t0);color:var(--sub);margin-top:var(--s1)}
+.f-pbody .f-md{font-size:var(--t1);line-height:1.8;padding-bottom:0;margin-top:var(--s1)}
+
+/* ---------- PC（幅900px以上）: 左に一覧・右に地図。タブは左の縦レール ---------- */
+@media (min-width:900px){
+  body{max-width:none;display:grid;grid-template-columns:96px 440px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);box-shadow:none;position:relative;overflow:hidden}
+  .tabbar{grid-column:1;grid-row:1 / 3;flex-direction:column;align-items:center;gap:var(--s2);border-top:0;border-right:1px solid var(--line);padding:var(--s4) var(--s1)}
+  .tabbar button{flex:none;width:100%;min-height:72px}
+  .tabbar #btn-map{display:none}
+  .chrome{grid-column:2;grid-row:1;border-right:1px solid var(--line)}
+  body[data-view="feature"] .chrome{grid-column:2 / 4;border-right:0}
+  body.scrolled .chrome{margin-top:0}
+  main{display:contents}
+  .state,.list,.search,.eat,.guide{grid-column:2;grid-row:2;min-height:0;border-right:1px solid var(--line)}
+  .state{overflow-y:auto}
+  .feature{grid-column:2 / 4;grid-row:2;min-height:0}
+  .map{grid-column:3;grid-row:1 / 3;min-height:0;height:100%}
+  .map-pill{grid-column:3;grid-row:1 / 3;max-width:60%}
+  body[data-view="map"] .chips{display:flex}
+  .feature>*{max-width:720px;margin-left:auto;margin-right:auto}
+  .f-photos{padding:0}
+  .f-photos figure{width:46%}
+  .sheet,.warp-panel{left:calc(96px + 440px + var(--s4));right:auto;bottom:var(--s4);width:400px;max-width:calc(100vw - 96px - 440px - 32px);max-height:calc(100vh - 32px);margin:0;border-radius:var(--s3)}
+  .sheet:before,.warp-panel:before{display:none}
+  .spot-story{left:calc(96px + 440px + var(--s4));right:auto;bottom:var(--s4);width:400px;margin:0}
+  .sheet .card{padding-right:40px}
+}
+@media (min-width:900px){.feature>.e-back{display:flex;width:100%}}

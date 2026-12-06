@@ -26,16 +26,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- Web フォントは題字・★の数字・特集の題字の決まった字だけ（&text=）。店名などは端末の明朝・PingFang TC。Noto Serif（OFL） -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;800&display=swap&text=Muimui0123456789%E2%88%92%E4%BD%8D">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@800&display=swap&text=%E6%84%9B%E7%9A%84%E5%8F%B0%E7%81%A3%E5%9C%B0%E5%9C%96%E8%B2%93%E7%A9%BA%E4%B9%9D%E4%BB%BD%E6%97%85%E9%81%8A%E4%B8%AD%E6%96%87">
-<link rel="stylesheet" href="style.css?v=202612062300">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@800&display=swap&text=%E6%84%9B%E7%9A%84%E5%8F%B0%E7%81%A3%E5%9C%B0%E5%9C%96%E8%B2%93%E7%A9%BA%E4%B9%9D%E4%BB%BD%E5%8D%81%E5%88%86%E5%A4%9C%E5%B8%82%E6%97%85%E9%81%8A%E4%B8%AD%E6%96%87">
+<link rel="stylesheet" href="style.css?v=202612070100">
 </head>
 <body>
 <div class="chrome" id="chrome">
 <header class="top">
-  <h1><span class="brand-ja">Muimui</span><span class="brand-sub" lang="zh-Hant">愛的台灣地圖</span><span class="brand-info" id="brand-info"></span></h1>
+  <h1><a href="#" id="home" class="home" aria-label="ホームへ戻る"><span class="brand-ja">Muimui</span><span class="brand-sub" lang="zh-Hant">愛的台灣地圖</span></a><span class="brand-info" id="brand-info"></span></h1>
 </header>
 
 <section class="filters" id="filters" aria-label="絞り込み">
+  <div class="seg" id="seg" role="group" aria-label="行った・気になる">
+    <button data-seen="all" class="on" aria-pressed="true">すべて</button>
+    <button data-seen="visited" aria-pressed="false">行った</button>
+    <button data-seen="want" aria-pressed="false">気になる</button>
+  </div>
   <div class="srow">
     <label class="qwrap"><i class="ic ic-search"></i><input id="q" class="q" type="search" placeholder="店名・料理" aria-label="キーワード検索" autocomplete="off" enterkeyhint="search"></label>
     <button id="btn-fopen" class="fbtn" aria-expanded="false" aria-controls="fmore"><i class="ic ic-sliders-horizontal"></i><span>絞り込み</span><span id="count" class="count"></span></button>
@@ -47,9 +52,7 @@
       <select id="sel-area" aria-label="エリア"></select>
       <select id="sel-stars" aria-label="おすすめ度の下限">
         <option value="0">★ すべて</option>
-        <option value="2">★2以上</option>
-        <option value="3">★3以上</option>
-        <option value="4">★4以上</option>
+        <option value="4">★4以上（★の付いた店だけ）</option>
         <option value="5">★5のみ</option>
       </select>
       <button id="btn-warp" class="btn warp" hidden><i class="ic ic-navigation"></i>ワープ</button>
@@ -60,7 +63,6 @@
 
 <main>
   <div id="state" class="state" hidden></div>
-  <div id="feat-strip" class="feat-strip" hidden></div>
   <ul id="list" class="list"></ul>
   <div id="map" class="map" hidden></div>
   <section id="search" class="search" hidden aria-label="さがす">
@@ -112,6 +114,6 @@
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"></script>
-<script src="app.js?v=202612062300"></script>
+<script src="app.js?v=202612070100"></script>
 </body>
 </html>
