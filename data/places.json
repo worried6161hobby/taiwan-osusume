@@ -1804,13 +1804,14 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=瑞豐夜市+高雄",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "台南スタイルの四角い夜市。ご飯が美味しい。麻油雞飯は特に絶品だった",
     "kind": "夜市",
     "icon": "🌃",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 4
   },
   {
     "id": "tw202",
@@ -1823,7 +1824,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=阿財牛肉湯+台南",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "牛肉スープと魯肉飯を食べた店。すごく並んでたから、時間に余裕を持って行こう",
@@ -1831,7 +1832,8 @@
     "icon": "🥢",
     "dishes": [
       "luroufan"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "id": "tw203",
@@ -1844,7 +1846,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=集品蝦仁飯+台南",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "出汁のしみたご飯とぷりぷりのエビが最高。食べないと損なレベルだよ",
@@ -1852,7 +1854,8 @@
     "icon": "🦐",
     "dishes": [
       "seafood"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "id": "tw204",
@@ -1865,7 +1868,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=度小月擔仔麵+台南",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "エビ出汁のスープに肉そぼろの擔仔麵。牛肉麺より美味しいと思った。苦手なものは抜いてもらおう",
@@ -1873,7 +1876,8 @@
     "icon": "🍜",
     "dishes": [
       "danzai"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "id": "tw205",
@@ -1886,13 +1890,14 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=赤崁樓+台南",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "夜の雰囲気もいい、歴史的建造物",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 4
   },
   {
     "id": "tw206",
@@ -1905,13 +1910,14 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=林百貨+台南",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "歴史的な建物で、ご飯も買い物も楽しめる素敵なデパート",
     "kind": "市場・問屋",
     "icon": "🛍️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 4
   },
   {
     "id": "tw207",
@@ -1924,13 +1930,14 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=安平老街+台南",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "安平",
     "comment": "台南の必須観光地。買い物もご飯も楽しめる。豆花アイスは、ここまで来た価値があった",
     "kind": "老街・街歩き",
     "icon": "🏮",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 4
   },
   {
     "id": "tw208",
@@ -1964,7 +1971,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=一沐日+台北永康店",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "永康街",
     "comment": "もちもちのわらび餅入りの奶茶。日本人にも受ける美味しさ",
@@ -1972,7 +1979,8 @@
     "icon": "🧋",
     "dishes": [
       "milktea"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "id": "tw210",
@@ -1985,7 +1993,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=春水堂+公益店+台中",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "何度食べても美味しい春水堂。上品な台湾料理が楽しめる",
@@ -1993,7 +2001,8 @@
     "icon": "🍵",
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "id": "tw211",
@@ -2006,7 +2015,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=大茗本位製茶堂+台北站前店",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "忠孝新生",
     "comment": "アボカドフォームミルクティーが、チーズフォームに似た味でとても美味しかった",
@@ -2014,7 +2023,8 @@
     "icon": "🍵",
     "dishes": [
       "milktea"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "name": "Simple Kaffa Huashan Flagship Store",
@@ -2027,7 +2037,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Simple+Kaffa+Huashan+Flagship+Store/data=!4m2!3m1!1s0x3442a99acedd2139:0x399d47f8bf77d87a",
     "visited": false,
     "id": "tw3001",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "超映えると有名なカフェ。近くにあるから、いつか行こうと思ってる。まだ行けてない",
@@ -2035,7 +2045,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Sugar man cafe",
@@ -2048,7 +2059,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Sugar+man+cafe/data=!4m2!3m1!1s0x3442a9852ca1bb09:0x45c6707d91e04e42",
     "visited": false,
     "id": "tw3002",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "現地の友達のおすすめのカフェ。きれいで美味しそうで、勉強もできるのが強み。まだ行けてない",
@@ -2056,7 +2067,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "YABOO Cafe",
@@ -2069,7 +2081,7 @@
     "gmaps_url": "https://www.google.com/maps/place/YABOO+Cafe/data=!4m2!3m1!1s0x3442a983dd35659f:0xfb86e58c60cd763c",
     "visited": false,
     "id": "tw3003",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "作業できるカフェで、ティラミスとか美味しそう。気になってるけど、まだ行けてない",
@@ -2077,7 +2089,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "森高砂咖啡館",
@@ -2090,7 +2103,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%A3%AE%E9%AB%98%E7%A0%82%E5%92%96%E5%95%A1%E9%A4%A8/data=!4m2!3m1!1s0x3442a9137b041449:0xb141caa701a23d75",
     "visited": false,
     "id": "tw3004",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "台湾産コーヒー豆の手淹れが楽しめる、歴史ある建物のカフェ。気になってるけど、まだ行けてない",
@@ -2098,7 +2111,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "羊毛與花 ‧ 永康 youmoutoohana Coffee",
@@ -2111,7 +2125,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%BE%8A%E6%AF%9B%E8%88%87%E8%8A%B1+%E2%80%A7+%E6%B0%B8%E5%BA%B7+youmoutoohana+Coffee/data=!4m2!3m1!1s0x3442a983c0edb8ff:0x5f4a25137fec69e7",
     "visited": false,
     "id": "tw3005",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "日本のカレーが食べられるカフェ。評価が高くて気になってる。まだ行けてない",
@@ -2119,7 +2133,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "達文西咖啡 - 台大旗艦店（温州店）",
@@ -2132,7 +2147,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%81%94%E6%96%87%E8%A5%BF%E5%92%96%E5%95%A1+-+%E5%8F%B0%E5%A4%A7%E6%97%97%E8%89%A6%E5%BA%97%EF%BC%88%E6%B8%A9%E5%B7%9E%E5%BA%97%EF%BC%89/data=!4m2!3m1!1s0x3442a999e09d1709:0x5c3756bc930e1a4",
     "visited": false,
     "id": "tw3006",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "現地の友達が「めちゃくちゃいい」って教えてくれたカフェ。気になってるけど、まだ行けてない",
@@ -2140,7 +2155,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "閙咖啡 NOW coffee",
@@ -2153,7 +2169,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%96%99%E5%92%96%E5%95%A1+NOW+coffee/data=!4m2!3m1!1s0x3442a90c690228a3:0xe26b3b15c380fb6e",
     "visited": false,
     "id": "tw3007",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "通称「カメラ町」にあるカフェ。1階がカウンター、2階がカフェ、3階はギャラリー。気になってるけど、まだ行けてない",
@@ -2161,7 +2177,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "宜龍茶器",
@@ -2174,13 +2191,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%AE%9C%E9%BE%8D%E8%8C%B6%E5%99%A8/data=!4m2!3m1!1s0x3442a983c951c9b1:0x17dcb93d22f7f7cf",
     "visited": true,
     "id": "tw3008",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "鶯歌の店と同じブランドが入ってるお茶器の店",
     "kind": "お土産",
     "icon": "🎁",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "O BAR",
@@ -2193,7 +2211,7 @@
     "gmaps_url": "https://www.google.com/maps/place/O+BAR/data=!4m2!3m1!1s0x3442a98494bc3343:0xaef1d314ffff968c",
     "visited": true,
     "id": "tw3009",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "",
@@ -2201,7 +2219,8 @@
     "icon": "🍺",
     "dishes": [
       "beer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "10/10 HOPE Taipei Yongkang Store",
@@ -2214,13 +2233,14 @@
     "gmaps_url": "https://www.google.com/maps/place/10%2F10+HOPE+Taipei+Yongkang+Store/data=!4m2!3m1!1s0x3442a983b798c843:0x31bee012a30bad6d",
     "visited": true,
     "id": "tw3011",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "雑貨が見たいと言われて、一緒に行った雑貨屋さん",
     "kind": "お土産",
     "icon": "🎁",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "秋紅肚房（無提供訂位）",
@@ -2233,7 +2253,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%A7%8B%E7%B4%85%E8%82%9A%E6%88%BF%EF%BC%88%E7%84%A1%E6%8F%90%E4%BE%9B%E8%A8%82%E4%BD%8D%EF%BC%89/data=!4m2!3m1!1s0x3442a99a5360479b:0x9c27952ff26496b6",
     "visited": false,
     "id": "tw3012",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "気になってるけど、まだ行けてない店",
@@ -2241,7 +2261,8 @@
     "icon": "🥢",
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "迪化街",
@@ -2254,13 +2275,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%BF%AA%E5%8C%96%E8%A1%97/data=!4m2!3m1!1s0x3442a913890b7179:0x7af18ed3310911d5",
     "visited": false,
     "id": "tw3013",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "夜に行くとオシャレで、デートにも使えそうな通り。気になってるけど、まだ行けてない",
     "kind": "市場・問屋",
     "icon": "🛍️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "KiOSK",
@@ -2273,7 +2295,7 @@
     "gmaps_url": "https://www.google.com/maps/place/KiOSK/data=!4m2!3m1!1s0x3442a96361734799:0xb2f516b0b8a95c9b",
     "visited": false,
     "id": "tw3014",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "忠孝新生",
     "comment": "ブルーの扉が目を引く、モノトーンの内装がシックなカフェ。気になってるけど、まだ行けてない",
@@ -2281,7 +2303,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "芋芋甜点舗",
@@ -2294,13 +2317,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%8A%8B%E8%8A%8B%E7%94%9C%E7%82%B9%E8%88%97/data=!4m2!3m1!1s0x3442a97be312444d:0x209c637cc088225b",
     "visited": true,
     "id": "tw3015",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "忠孝新生",
     "comment": "友達と行ってきた、可愛くて美味しいスイーツ屋さん。個人的にいちばん美味しいと思った",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "享之饌光華店 台南虱目魚",
@@ -2313,7 +2337,7 @@
     "gmaps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x782bcf2f16c0556b",
     "visited": true,
     "id": "tw3016",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "忠孝新生",
     "comment": "牡蠣魯肉飯がコスパ最高でまた食べたい。炸豆腐も外はカリカリ中はふわっで絶品。ただ魚スープは味が薄めだった",
@@ -2322,7 +2346,8 @@
     "dishes": [
       "luroufan",
       "seafood"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "鮮定味生猛活海鮮",
@@ -2335,7 +2360,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%AE%AE%E5%AE%9A%E5%91%B3%E7%94%9F%E7%8C%9B%E6%B4%BB%E6%B5%B7%E9%AE%AE/data=!4m2!3m1!1s0x3442a965a6207b45:0x6cff8cc66a0a011",
     "visited": false,
     "id": "tw3017",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "忠孝新生",
     "comment": "いつも満席の台湾居酒屋。現地の友達が三ツ星にしてた。気になってるけど、まだ行けてない",
@@ -2343,7 +2368,8 @@
     "icon": "🦐",
     "dishes": [
       "seafood"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "33区熱炒生猛海鮮",
@@ -2356,7 +2382,7 @@
     "gmaps_url": "https://www.google.com/maps/place/33%E5%8C%BA%E7%86%B1%E7%82%92%E7%94%9F%E7%8C%9B%E6%B5%B7%E9%AE%AE/data=!4m2!3m1!1s0x3442a965a15047b3:0xd83d7b8a36320d52",
     "visited": false,
     "id": "tw3018",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "忠孝新生",
     "comment": "ご飯が食べ放題の台湾の居酒屋。現地の友達が通ってて気になってる。まだ行けてない",
@@ -2364,7 +2390,8 @@
     "icon": "🦐",
     "dishes": [
       "seafood"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "阿準越南料理",
@@ -2377,13 +2404,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%98%BF%E6%BA%96%E8%B6%8A%E5%8D%97%E6%96%99%E7%90%86/data=!4m2!3m1!1s0x3442a95aa2f7b6dd:0x69dda364fe4bc33f",
     "visited": true,
     "id": "tw3019",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "ベトナムで食べたフォーより好き。肉追加でお肉が切れないし、辛味とレモンで味変もできる",
     "kind": "アジア料理",
     "icon": "🍛",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Fika Fika Cafe",
@@ -2396,7 +2424,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Fika+Fika+Cafe/data=!4m2!3m1!1s0x3442a961961efb11:0x9e0483daf98a26ef",
     "visited": false,
     "id": "tw3020",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "作業できるカフェ。現地で教えてもらって気になってる。まだ行けてない",
@@ -2404,7 +2432,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "LOUISA COFFEE Jiancheng Circle Shop",
@@ -2417,7 +2446,7 @@
     "gmaps_url": "https://www.google.com/maps/place/LOUISA+COFFEE+Jiancheng+Circle+Shop/data=!4m2!3m1!1s0x3442a9679e223159:0x15353edbb4fb3835",
     "visited": false,
     "id": "tw3021",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "3階まであって広くて、台北の景色を眺めながら作業できそうなルイサ。まだ行けてない",
@@ -2425,7 +2454,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "咖啡学人 The Cafeist",
@@ -2438,7 +2468,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%92%96%E5%95%A1%E5%AD%A6%E4%BA%BA+The+Cafeist/data=!4m2!3m1!1s0x3442a960434ade1d:0x2108bcc7f0c02d17",
     "visited": false,
     "id": "tw3022",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "現地の友達が御用達のカフェ。気になってるけど、まだ行けてない",
@@ -2446,7 +2476,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "羊毛与花東門 youmoutoohana Coffee",
@@ -2459,7 +2490,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%BE%8A%E6%AF%9B%E4%B8%8E%E8%8A%B1%E6%9D%B1%E9%96%80+youmoutoohana+Coffee/data=!4m2!3m1!1s0x3442a94c315f5dbb:0x4c221f1356a4745f",
     "visited": true,
     "id": "tw3023",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "暑い日にゆっくり休憩できたカフェ。雰囲気がよくて、勉強もできそう",
@@ -2467,7 +2498,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "花意空間+ 京站門市",
@@ -2480,7 +2512,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%8A%B1%E6%84%8F%E7%A9%BA%E9%96%93%2B+%E4%BA%AC%E7%AB%99%E9%96%80%E5%B8%82/data=!4m2!3m1!1s0x3442a95e947a14d3:0x1905d127766dbd40",
     "visited": true,
     "id": "tw3024",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "友達に勧められて一緒に行った、お花屋さんのカフェ。静かで作業にちょうどよく、値段も高くない",
@@ -2488,7 +2520,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Old Major Coffee (深夜咖啡), I'M Dessert",
@@ -2501,7 +2534,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Old+Major+Coffee+(%E6%B7%B1%E5%A4%9C%E5%92%96%E5%95%A1),+I'M+Dessert/data=!4m2!3m1!1s0x3442a95a8b603a35:0x590db4ab4ba42ea7",
     "visited": false,
     "id": "tw3025",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "深夜0時まで開いてる、ありがたい作業カフェ。気になってるけど、まだ行けてない",
@@ -2509,7 +2542,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "The Pub",
@@ -2522,7 +2556,7 @@
     "gmaps_url": "https://www.google.com/maps/place/The+Pub/data=!4m2!3m1!1s0x3442a963af49414f:0x36ac5da99e30cadc",
     "visited": false,
     "id": "tw3026",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "二次会にちょうどいいって聞いたお酒の店。気になってるけど、まだ行けてない",
@@ -2530,7 +2564,8 @@
     "icon": "🍺",
     "dishes": [
       "beer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "一隅 -ichi guu-| 居酒屋 日本料理 松江南京 隱の店/外帶/外送",
@@ -2543,7 +2578,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E4%B8%80%E9%9A%85+-ichi+guu-%7C+%E5%B1%85%E9%85%92%E5%B1%8B+%E6%97%A5%E6%9C%AC%E6%96%99%E7%90%86+%E6%9D%BE%E6%B1%9F%E5%8D%97%E4%BA%AC+%E9%9A%B1%E3%81%AE%E5%BA%97%2F%E5%A4%96%E5%B8%B6%2F%E5%A4%96%E9%80%81/data=!4m2!3m1!1s0x3442a9673191f8b7:0x778c0a1abe38f956",
     "visited": false,
     "id": "tw3027",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "日本式居酒屋。美味しそうだけど、自分は行かないかな。まだ行けてない",
@@ -2551,7 +2586,8 @@
     "icon": "🍺",
     "dishes": [
       "beer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "千里行足体養生会館",
@@ -2564,13 +2600,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8D%83%E9%87%8C%E8%A1%8C%E8%B6%B3%E4%BD%93%E9%A4%8A%E7%94%9F%E4%BC%9A%E9%A4%A8/data=!4m2!3m1!1s0x3442a966c1369fef:0xdbace25ba93ad81f",
     "visited": true,
     "id": "tw3028",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "母と体験してきた養生の店",
     "kind": "その他",
     "icon": "📍",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "臨洋港生猛活海鮮長安店",
@@ -2583,7 +2620,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%87%A8%E6%B4%8B%E6%B8%AF%E7%94%9F%E7%8C%9B%E6%B4%BB%E6%B5%B7%E9%AE%AE%E9%95%B7%E5%AE%89%E5%BA%97/data=!4m2!3m1!1s0x3442a9645728da09:0x5896596f1f813150",
     "visited": false,
     "id": "tw3029",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "現地の友達がおすすめしてくれた、評価の良い熱炒。気になってるけど、まだ行けてない",
@@ -2591,7 +2628,8 @@
     "icon": "🦐",
     "dishes": [
       "seafood"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "スターバックス(保安店)",
@@ -2604,7 +2642,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9(%E4%BF%9D%E5%AE%89%E5%BA%97)/data=!4m2!3m1!1s0x3442a9155bdb3bab:0xc93b2e1a0d6e1e7a",
     "visited": false,
     "id": "tw3030",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大同",
     "comment": "外装が超オシャレで有名なスタバ。気になってるけど、まだ行けてない",
@@ -2612,7 +2650,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "咖啡優先Koffie First ️18:00最後点餐/収客時間 ️",
@@ -2625,7 +2664,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%92%96%E5%95%A1%E5%84%AA%E5%85%88Koffie+First+%EF%B8%8F18:00%E6%9C%80%E5%BE%8C%E7%82%B9%E9%A4%90%2F%E5%8F%8E%E5%AE%A2%E6%99%82%E9%96%93+%EF%B8%8F/data=!4m2!3m1!1s0x3442a91436ed6775:0x97eaec04b53766f2",
     "visited": false,
     "id": "tw3031",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大同",
     "comment": "駅から近くて作業できるカフェ。18時閉店なのだけ注意。気になってるけど、まだ行けてない",
@@ -2633,7 +2672,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "双連円仔湯",
@@ -2646,7 +2686,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8F%8C%E9%80%A3%E5%86%86%E4%BB%94%E6%B9%AF/data=!4m2!3m1!1s0x3442a96a11391b2b:0xf14198f38b3a86e5",
     "visited": false,
     "id": "tw3032",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大同",
     "comment": "ぜんざいや豆花が、いいとこ取りで楽しめそうな店。気になってるけど、まだ行けてない",
@@ -2655,7 +2695,8 @@
     "dishes": [
       "tangyuan",
       "douhua"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "導演的豆花店",
@@ -2691,13 +2732,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%A4%A7%E9%BE%8D%E5%B3%92%E4%BF%9D%E5%AE%89%E5%AE%AE/data=!4m2!3m1!1s0x3442a96a2f4261a1:0x85dd5571ee13ea3c",
     "visited": true,
     "id": "tw3034",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大同",
     "comment": "",
     "kind": "お寺・廟",
     "icon": "🛕",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "臺北孔子廟",
@@ -2710,13 +2752,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%87%BA%E5%8C%97%E5%AD%94%E5%AD%90%E5%BB%9F/data=!4m2!3m1!1s0x3442a96a2f4261a1:0x64e39f190506b4b3",
     "visited": true,
     "id": "tw3035",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大同",
     "comment": "",
     "kind": "お寺・廟",
     "icon": "🛕",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "新千葉火鍋西門町店",
@@ -2729,7 +2772,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%96%B0%E5%8D%83%E8%91%89%E7%81%AB%E9%8D%8B%E8%A5%BF%E9%96%80%E7%94%BA%E5%BA%97/data=!4m2!3m1!1s0x3442a94146a530bb:0x3a3e13a3a2302519",
     "visited": true,
     "id": "tw3036",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大同",
     "comment": "現地の友達が絶賛してた食べ放題の火鍋。品ぞろえがすごいから、お腹を空かせて行こう",
@@ -2737,7 +2780,8 @@
     "icon": "🍲",
     "dishes": [
       "huoguo"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Cho Café",
@@ -2750,7 +2794,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Cho+Caf%C3%A9/data=!4m2!3m1!1s0x3442a908464be217:0x2fd2ae16dea0082c",
     "visited": false,
     "id": "tw3037",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "西門・萬華",
     "comment": "レトロな雰囲気のカフェ。コーヒーに香りのサンプルが付いて、夏のマンゴーワッフルが人気。気になってるけど、まだ行けてない",
@@ -2758,7 +2802,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "La Grotta",
@@ -2771,7 +2816,7 @@
     "gmaps_url": "https://www.google.com/maps/place/La+Grotta/data=!4m2!3m1!1s0x3442a90c1a5d1d07:0x89c65fa35ab2bb1a",
     "visited": false,
     "id": "tw3038",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "西門・萬華",
     "comment": "インスタで見つけたカフェ。気になってるけど、まだ行けてない",
@@ -2779,7 +2824,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "瑶池堕宮 YCDG",
@@ -2792,7 +2838,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%91%B6%E6%B1%A0%E5%A0%95%E5%AE%AE+YCDG/data=!4m2!3m1!1s0x3442a907dc85a649:0x7dabf8c298236135",
     "visited": false,
     "id": "tw3039",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "西門・萬華",
     "comment": "リラックスできて、人と話すのにも作業にも使えるカフェ。現地の友達のおすすめ。まだ行けてない",
@@ -2800,7 +2846,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Zhen Guo the Yummy Fruit",
@@ -2813,13 +2860,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Zhen+Guo+the+Yummy+Fruit/data=!4m2!3m1!1s0x3442a9a947d828a5:0x381b89d65748e210",
     "visited": false,
     "id": "tw3040",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "西門・萬華",
     "comment": "気になってるけど、まだ行けてない店",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "草山夜未眠景観餐庁",
@@ -2832,13 +2880,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%8D%89%E5%B1%B1%E5%A4%9C%E6%9C%AA%E7%9C%A0%E6%99%AF%E8%A6%B3%E9%A4%90%E5%BA%81/data=!4m2!3m1!1s0x3442add387fbdc27:0xab90e1b30319fcf2",
     "visited": true,
     "id": "tw3041",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "士林",
     "comment": "",
     "kind": "デートスポット",
     "icon": "💕",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Congrats Café",
@@ -2851,7 +2900,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Congrats+Caf%C3%A9/data=!4m2!3m1!1s0x3442abcda5572b7b:0x34c1cf42f30f9caf",
     "visited": false,
     "id": "tw3042",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "comment": "駅からすぐの路地裏にあって、コンセントがあるから作業する人が多いカフェ。まだ行けてない",
@@ -2859,7 +2908,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Stoppage Time",
@@ -2872,7 +2922,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Stoppage+Time/data=!4m2!3m1!1s0x3442aa28d6a48c6f:0x849d7dd65a0bca9a",
     "visited": true,
     "id": "tw3043",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "comment": "ご飯を食べに行った、おしゃれすぎるカフェ。一軍カフェにしたいくらい",
@@ -2880,7 +2930,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "This Cafe",
@@ -2893,7 +2944,7 @@
     "gmaps_url": "https://www.google.com/maps/place/This+Cafe/data=!4m2!3m1!1s0x3442abd33b214b87:0x56fd9ae113171a64",
     "visited": false,
     "id": "tw3044",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "comment": "座席の時間制限がなくて24時まで開いてる、PC作業向きのカフェ。まだ行けてない",
@@ -2901,7 +2952,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "YOLO's Cafe",
@@ -2914,7 +2966,7 @@
     "gmaps_url": "https://www.google.com/maps/place/YOLO's+Cafe/data=!4m2!3m1!1s0x3442abcc8863bb67:0xe799c57fa7139ac2",
     "visited": false,
     "id": "tw3045",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "comment": "コーヒーがリーズナブルで、サンドイッチやベーグルもあるレトロなカフェ。Wi-Fiもコンセントもあるけど、店は小さめ。まだ行けてない",
@@ -2922,7 +2974,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "大村武串焼居酒屋大安店",
@@ -2935,7 +2988,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%A4%A7%E6%9D%91%E6%AD%A6%E4%B8%B2%E7%84%BC%E5%B1%85%E9%85%92%E5%B1%8B%E5%A4%A7%E5%AE%89%E5%BA%97/data=!4m2!3m1!1s0x3442abdb25e72a47:0x5e413e923a5a4b50",
     "visited": true,
     "id": "tw3046",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "comment": "友達みんなで飲みに行った串焼きの居酒屋",
@@ -2944,7 +2997,8 @@
     "dishes": [
       "beer",
       "skewer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Chán Shífān",
@@ -2957,7 +3011,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Ch%C3%A1n+Sh%C3%ADf%C4%81n/data=!4m2!3m1!1s0x3442abd36b6ed8a5:0x949c1c8516d02a15",
     "visited": false,
     "id": "tw3048",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "comment": "現地の友達のおすすめの店。気になってるけど、まだ行けてない",
@@ -2965,7 +3019,8 @@
     "icon": "🥢",
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Draft Land",
@@ -2978,7 +3033,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Draft+Land/data=!4m2!3m1!1s0x3442abc5df1d0ba5:0xf89017c20c5d3c86",
     "visited": false,
     "id": "tw3049",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "comment": "気になってるけど、まだ行けてない店",
@@ -2986,7 +3041,8 @@
     "icon": "🍺",
     "dishes": [
       "beer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "391tpe",
@@ -2999,7 +3055,7 @@
     "gmaps_url": "https://www.google.com/maps/place/391tpe/data=!4m2!3m1!1s0x3442abb37fb49195:0xd44e10bf1af519f7",
     "visited": false,
     "id": "tw3050",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "信義",
     "comment": "毎日12時から深夜1時まで営業してて、Wi-Fiもあるから長時間作業も気まずくない。まだ行けてない",
@@ -3007,7 +3063,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "CAFE ACME mini｜Taipei 101",
@@ -3020,7 +3077,7 @@
     "gmaps_url": "https://www.google.com/maps/place/CAFE+ACME+mini%EF%BD%9CTaipei+101/data=!4m2!3m1!1s0x3442abae2251b74f:0x175fd06ffac8def7",
     "visited": true,
     "id": "tw3051",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "信義",
     "comment": "友達と行った、めちゃくちゃおしゃれなカフェ",
@@ -3028,7 +3085,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "窩客101館",
@@ -3041,13 +3099,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%AA%A9%E5%AE%A2101%E9%A4%A8/data=!4m2!3m1!1s0x3442abca6ae05d7f:0x1b6c69a0950f8a26",
     "visited": true,
     "id": "tw3052",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "信義",
     "comment": "",
     "kind": "デートスポット",
     "icon": "💕",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "台湾淳久堂 明曜店",
@@ -3060,13 +3119,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8F%B0%E6%B9%BE%E6%B7%B3%E4%B9%85%E5%A0%82+%E6%98%8E%E6%9B%9C%E5%BA%97/data=!4m2!3m1!1s0x3442abc6d21f4345:0x641b0133302df370",
     "visited": true,
     "id": "tw3053",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "信義",
     "comment": "",
     "kind": "お土産",
     "icon": "🎁",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "大湾碼頭市府店",
@@ -3079,7 +3139,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%A4%A7%E6%B9%BE%E7%A2%BC%E9%A0%AD%E5%B8%82%E5%BA%9C%E5%BA%97/data=!4m2!3m1!1s0x3442abaebc3a48e9:0xf2197470a3a440b6",
     "visited": false,
     "id": "tw3054",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "信義",
     "comment": "現地の友達が候補に挙げてくれた熱炒の店。めっちゃ美味しそうだけど、結局行けてない",
@@ -3087,7 +3147,8 @@
     "icon": "🦐",
     "dishes": [
       "seafood"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "NTU Farm cafe bakery and drinks",
@@ -3100,7 +3161,7 @@
     "gmaps_url": "https://www.google.com/maps/place/NTU+Farm+cafe+bakery+and+drinks/data=!4m2!3m1!1s0x3442ab92fe458851:0xed79dea5f48ee73a",
     "visited": false,
     "id": "tw3055",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "松山",
     "comment": "現地の友達がおすすめしてくれたカフェ。気になってるけど、まだ行けてない",
@@ -3108,7 +3169,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Ai Nightclub",
@@ -3121,13 +3183,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Ai+Nightclub/data=!4m2!3m1!1s0x3442ab97b7a86ecb:0xc8da31d5684b0c0a",
     "visited": true,
     "id": "tw3056",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "松山",
     "comment": "HIPHOP多めのクラブ。木曜は外国人が無料だから狙い目",
     "kind": "バー・お酒",
     "icon": "🍺",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "遼寧街夜市",
@@ -3140,13 +3203,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%81%BC%E5%AF%A7%E8%A1%97%E5%A4%9C%E5%B8%82/data=!4m2!3m1!1s0x3442abde9afe3eb5:0xa04067fe7c8d611a",
     "visited": true,
     "id": "tw3057",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "松山",
     "comment": "通路の中に突然現れる、あまり大きくない面白い形の夜市",
     "kind": "夜市",
     "icon": "🌃",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "白暮蛋餅先生",
@@ -3159,7 +3223,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%99%BD%E6%9A%AE%E8%9B%8B%E9%A4%85%E5%85%88%E7%94%9F/data=!4m2!3m1!1s0x3442abe543ac39b9:0xe55e5e79527c2865",
     "visited": true,
     "id": "tw3058",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "松山",
     "comment": "Uberの買一送一がお得すぎる店",
@@ -3167,7 +3231,8 @@
     "icon": "🍳",
     "dishes": [
       "danbing"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Fake Sober Taipei 通常に比べて混んでいます",
@@ -3180,7 +3245,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Fake+Sober+Taipei+%E9%80%9A%E5%B8%B8%E3%81%AB%E6%AF%94%E3%81%B9%E3%81%A6%E6%B7%B7%E3%82%93%E3%81%A7%E3%81%84%E3%81%BE%E3%81%99/data=!4m2!3m1!1s0x3442ab839713726d:0x830df9a4a46a72dd",
     "visited": false,
     "id": "tw3059",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "松山",
     "comment": "気になってるけど、まだ行けてない店",
@@ -3188,7 +3253,8 @@
     "icon": "🍺",
     "dishes": [
       "beer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "有有1969",
@@ -3201,7 +3267,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9C%89%E6%9C%891969/data=!4m2!3m1!1s0x3442ab8e93d25751:0xc45b8a397504268d",
     "visited": false,
     "id": "tw3060",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "松山",
     "comment": "ずっと行ってみたかった熱炒。現地の友達のおすすめ。まだ行けてない",
@@ -3209,7 +3275,8 @@
     "icon": "🥢",
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Moonshine Coffee Roasters | 私醸咖啡商行",
@@ -3222,7 +3289,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Moonshine+Coffee+Roasters+%7C+%E7%A7%81%E9%86%B8%E5%92%96%E5%95%A1%E5%95%86%E8%A1%8C/data=!4m2!3m1!1s0x3442ab0b2f8a5463:0xcb2bed0dbbbdb65a",
     "visited": false,
     "id": "tw3061",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "comment": "朝8時半から開いてて、スパイスティーもあるからコーヒーが苦手でも使える。まだ行けてない",
@@ -3230,7 +3297,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "yet coffee x deep work（不能説話的咖啡庁）",
@@ -3243,7 +3311,7 @@
     "gmaps_url": "https://www.google.com/maps/place/yet+coffee+x+deep+work%EF%BC%88%E4%B8%8D%E8%83%BD%E8%AA%AC%E8%A9%B1%E7%9A%84%E5%92%96%E5%95%A1%E5%BA%81%EF%BC%89/data=!4m2!3m1!1s0x3442ab557fd9d905:0x630b13ce828557e4",
     "visited": false,
     "id": "tw3062",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "comment": "「おしゃべり禁止」のワーキングカフェ。象山に登るついでにどうかなと思ってる。まだ行けてない",
@@ -3251,7 +3319,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "放感情童裏心柑仔店 | 餐酒館 童趣酒吧推薦 調酒BAR 網美餐酒館 寵物友善 約会景点餐庁 深夜美食 熱門約会餐庁",
@@ -3264,13 +3333,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%94%BE%E6%84%9F%E6%83%85%E7%AB%A5%E8%A3%8F%E5%BF%83%E6%9F%91%E4%BB%94%E5%BA%97+%7C+%E9%A4%90%E9%85%92%E9%A4%A8+%E7%AB%A5%E8%B6%A3%E9%85%92%E5%90%A7%E6%8E%A8%E8%96%A6+%E8%AA%BF%E9%85%92BAR+%E7%B6%B2%E7%BE%8E%E9%A4%90%E9%85%92%E9%A4%A8+%E5%AF%B5%E7%89%A9%E5%8F%8B%E5%96%84+%E7%B4%84%E4%BC%9A%E6%99%AF%E7%82%B9%E9%A4%90%E5%BA%81+%E6%B7%B1%E5%A4%9C%E7%BE%8E%E9%A3%9F+%E7%86%B1%E9%96%80%E7%B4%84%E4%BC%9A%E9%A4%90%E5%BA%81/data=!4m2!3m1!1s0x3442ab447f173937:0xfa81bcc7827dd912",
     "visited": true,
     "id": "tw3063",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "comment": "友達と一緒に回った、子どもがテーマのお店屋さん。雰囲気が最高だった",
     "kind": "デートスポット",
     "icon": "💕",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "三希堂人文空間",
@@ -3283,13 +3353,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E4%B8%89%E5%B8%8C%E5%A0%82%E4%BA%BA%E6%96%87%E7%A9%BA%E9%96%93/data=!4m2!3m1!1s0x3442ac3acd404a7d:0xdf16506b56a461dc",
     "visited": true,
     "id": "tw3064",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "comment": "",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Syabu-yo Nangang CTBC Financial Park",
@@ -3302,7 +3373,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Syabu-yo+Nangang+CTBC+Financial+Park/data=!4m2!3m1!1s0x3442ad51a2aa61c9:0x5c58cf361eb123fd",
     "visited": true,
     "id": "tw3065",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "comment": "日本のしゃぶ葉が台湾にある。友達と行ってきた",
@@ -3310,7 +3381,8 @@
     "icon": "🍣",
     "dishes": [
       "huoguo"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "南港軟体園区",
@@ -3323,13 +3395,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8D%97%E6%B8%AF%E8%BB%9F%E4%BD%93%E5%9C%92%E5%8C%BA/data=!4m2!3m1!1s0x3442aca63a7570dd:0x2028a34234206e15",
     "visited": true,
     "id": "tw3066",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "comment": "",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "拉麵 博多幸龍總本店 松山區 南京復興站",
@@ -3342,7 +3415,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%8B%89%E9%BA%B5+%E5%8D%9A%E5%A4%9A%E5%B9%B8%E9%BE%8D%E7%B8%BD%E6%9C%AC%E5%BA%97+%E6%9D%BE%E5%B1%B1%E5%8D%80+%E5%8D%97%E4%BA%AC%E5%BE%A9%E8%88%88%E7%AB%99/data=!4m2!3m1!1s0x3442ab468f5e63cf:0xd0ecfe9698a226cf",
     "visited": true,
     "id": "tw3067",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "comment": "しっかりした博多ラーメンで、200元以下とリーズナブル。小さめの餃子とポテトサラダも美味しいよ",
@@ -3350,7 +3423,8 @@
     "icon": "🍜",
     "dishes": [
       "ramen"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "AGCT apartment",
@@ -3363,7 +3437,7 @@
     "gmaps_url": "https://www.google.com/maps/place/AGCT+apartment/data=!4m2!3m1!1s0x3442a988eec88801:0x950d136235ada19a",
     "visited": false,
     "id": "tw3068",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "オシャレ系のカフェ。気になってるけど、まだ行けてない",
@@ -3371,7 +3445,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Pica Pica Café",
@@ -3384,7 +3459,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Pica+Pica+Caf%C3%A9/data=!4m2!3m1!1s0x3442a988d65f0633:0x11b4143c1b91dfff",
     "visited": false,
     "id": "tw3069",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "勉強できるって確約されたカフェ。疲れた時に足を運ぼうと思ってる。まだ行けてない",
@@ -3392,7 +3467,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "picnic café",
@@ -3405,7 +3481,7 @@
     "gmaps_url": "https://www.google.com/maps/place/picnic+caf%C3%A9/data=!4m2!3m1!1s0x3442a988e18c15f5:0x8dfa76855bd30b8e",
     "visited": false,
     "id": "tw3070",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "Wi-Fiもコンセントも多くて、居心地のいいカフェ。まだ行けてない",
@@ -3413,7 +3489,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "秋吧 Chill Vibes Shisha Bar",
@@ -3426,7 +3503,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%A7%8B%E5%90%A7+Chill+Vibes+Shisha+Bar/data=!4m2!3m1!1s0x3442a98b578b468d:0xe127aeac150c5c66",
     "visited": false,
     "id": "tw3071",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "現地の友達たちが御用達のバー。気になってるけど、まだ行けてない",
@@ -3434,7 +3511,8 @@
     "icon": "🍺",
     "dishes": [
       "beer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "An Hao Shih brunch",
@@ -3447,13 +3525,14 @@
     "gmaps_url": "https://www.google.com/maps/place/An+Hao+Shih+brunch/data=!4m2!3m1!1s0x3442a989425ec86b:0xbfc46cd0d00ba3ef",
     "visited": true,
     "id": "tw3074",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "友達と何度かお昼ご飯を食べた店。狭いけど、朝ごはんが美味しい",
     "kind": "朝ごはん",
     "icon": "🍳",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Another Brick",
@@ -3466,7 +3545,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Another+Brick/data=!4m2!3m1!1s0x3442a98e7da16639:0xdf712be17d248f1a",
     "visited": false,
     "id": "tw3075",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "みんなでお酒を飲むならここ、という店。気になってるけど、まだ行けてない",
@@ -3474,7 +3553,8 @@
     "icon": "🥢",
     "dishes": [
       "beer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "台北市立動物園",
@@ -3487,13 +3567,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E5%8B%95%E7%89%A9%E5%9C%92/data=!4m2!3m1!1s0x3442aa604a32818f:0xaafe06fd09b4d766",
     "visited": true,
     "id": "tw3076",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "文山・木柵",
     "comment": "",
     "kind": "博物館・美術館",
     "icon": "🖼️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "沁実咖啡 Whole Beans Roasters",
@@ -3506,7 +3587,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%B2%81%E5%AE%9F%E5%92%96%E5%95%A1+Whole+Beans+Roasters/data=!4m2!3m1!1s0x3442a7c01e098d4f:0x998dd55b2ba8be0d",
     "visited": false,
     "id": "tw3077",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "三重・蘆洲・新莊",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -3514,7 +3595,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "榕美樹館",
@@ -3550,7 +3632,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Just+Amazing+Inside/data=!4m2!3m1!1s0x3442a9ea08ba76d9:0x775f72fb82f18508",
     "visited": false,
     "id": "tw3079",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中和・永和",
     "comment": "西門にあるカフェで、ご飯も美味しいって噂。タピオカシフォンケーキが気になってる。まだ行けてない",
@@ -3558,7 +3640,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "亜舎咖啡",
@@ -3571,7 +3654,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E4%BA%9C%E8%88%8E%E5%92%96%E5%95%A1/data=!4m2!3m1!1s0x3442a9dd3e964eb9:0x559b19f79a120668",
     "visited": false,
     "id": "tw3080",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中和・永和",
     "comment": "この周辺はカフェだらけらしい。教えてもらったカフェで、気になってるけど、まだ行けてない",
@@ -3579,7 +3662,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "路易莎 忠孝善導寺門市",
@@ -3592,7 +3676,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%B7%AF%E6%98%93%E8%8E%8E+%E5%BF%A0%E5%AD%9D%E5%96%84%E5%B0%8E%E5%AF%BA%E9%96%80%E5%B8%82/data=!4m2!3m1!1s0x3442a9c30ab70e6b:0x98f34bac66cb9876",
     "visited": false,
     "id": "tw3081",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中和・永和",
     "comment": "気になってるけど、まだ行けてない店",
@@ -3600,7 +3684,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "路易莎咖啡 南勢角店",
@@ -3613,7 +3698,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%B7%AF%E6%98%93%E8%8E%8E%E5%92%96%E5%95%A1+%E5%8D%97%E5%8B%A2%E8%A7%92%E5%BA%97/data=!4m2!3m1!1s0x34680273da2c6361:0xb7109e138f527f53",
     "visited": true,
     "id": "tw3082",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中和・永和",
     "comment": "何度もお世話になった勉強カフェ。地下でこんなに落ち着いて勉強できる場所は他にない",
@@ -3621,7 +3706,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "得正#台北公館計劃",
@@ -3634,7 +3720,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%BE%97%E6%AD%A3%23%E5%8F%B0%E5%8C%97%E5%85%AC%E9%A4%A8%E8%A8%88%E5%8A%83/data=!4m2!3m1!1s0x3442a9b87894a51b:0xf257457cfc526282",
     "visited": false,
     "id": "tw3083",
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "district": "中和・永和",
     "comment": "みんなが絶賛するタピオカミルクティーの店。烏龍茶系が美味しいって聞いた。まだ行けてない",
@@ -3645,7 +3731,8 @@
     "dishes": [
       "tapioca",
       "oolong"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "name": "麺屋 千雲 -Chikumo- 光華店",
@@ -3658,7 +3745,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%BA%BA%E5%B1%8B+%E5%8D%83%E9%9B%B2+-Chikumo-+%E5%85%89%E8%8F%AF%E5%BA%97/data=!4m2!3m1!1s0x3442a9c2cf96bbf9:0xfb4d765a274a7fda",
     "visited": true,
     "id": "tw3084",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中和・永和",
     "comment": "鶏白湯が美味しいって教えてもらった店。雰囲気は最高でデート向き。ただ期待しすぎたせいか、味は期待を超えなかった",
@@ -3666,7 +3753,8 @@
     "icon": "🍜",
     "dishes": [
       "ramen"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "米詩堤甜点王国九彬門市",
@@ -3679,13 +3767,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%B1%B3%E8%A9%A9%E5%A0%A4%E7%94%9C%E7%82%B9%E7%8E%8B%E5%9B%BD%E4%B9%9D%E5%BD%AC%E9%96%80%E5%B8%82/data=!4m2!3m1!1s0x345d45181997f81d:0x7edaedf7f93983d1",
     "visited": false,
     "id": "tw3085",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "九份・瑞芳",
     "comment": "九份で一番有名な甜點店。シュークリームやタロイモも試したい。まだ行けてない",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "阿柑姨芋円",
@@ -3698,7 +3787,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%98%BF%E6%9F%91%E5%A7%A8%E8%8A%8B%E5%86%86/data=!4m2!3m1!1s0x345d457dceb05b61:0xeb811525d65c479",
     "visited": false,
     "id": "tw3086",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "九份・瑞芳",
     "comment": "九份のトップに君臨する芋円の店。おしるこが美味しいらしくて、高台で景色もいい。まだ行けてない",
@@ -3706,7 +3795,8 @@
     "icon": "🍰",
     "dishes": [
       "yuyuan"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Chaojing Park",
@@ -3719,13 +3809,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Chaojing+Park/data=!4m2!3m1!1s0x345d4f796bf63419:0x933818b7df70488e",
     "visited": true,
     "id": "tw3087",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "九份・瑞芳",
     "comment": "巨大なほうきが並ぶ、SNS映えする基隆の公園",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "i OCEAN",
@@ -3738,13 +3829,14 @@
     "gmaps_url": "https://www.google.com/maps/place/i+OCEAN/data=!4m2!3m1!1s0x345d4fde3b63fa2f:0x39a10e8576b909bc",
     "visited": true,
     "id": "tw3088",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "猴硐",
     "comment": "",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "阿霞龍鳳腿",
@@ -3757,13 +3849,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%98%BF%E9%9C%9E%E9%BE%8D%E9%B3%B3%E8%85%BF(%E8%A9%95%E5%83%B9%E5%89%8D%EF%BC%8C%E5%B8%8C%E6%9C%9B%E8%83%BD%E7%A2%BA%E8%AA%8D%E5%BA%97%E5%AE%B660%E5%B9%B4%E8%80%81%E5%BA%97)/data=!4m2!3m1!1s0x345d4ff75a6e4a39:0xb5b9bd74a78a41f5",
     "visited": true,
     "id": "tw3089",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "猴硐",
     "comment": "キャベツ・人参・玉ねぎ・豚肉入りの魚つみれを、網脂で包んで揚げたもの。珍しいから話のネタに",
     "kind": "屋台・小吃",
     "icon": "🍢",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "老梅迷宮",
@@ -3776,13 +3869,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%80%81%E6%A2%85%E8%BF%B7%E5%AE%AE/data=!4m2!3m1!1s0x3442b5d67a0a3159:0x57dbf4a062d2c6cf",
     "visited": true,
     "id": "tw3090",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "北海岸",
     "comment": "北端の地にあるラビリンス。言うほど大きくはないから、気軽に寄る感じで",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "富貴角灯塔",
@@ -3795,13 +3889,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%AF%8C%E8%B2%B4%E8%A7%92%E7%81%AF%E5%A1%94/data=!4m2!3m1!1s0x3442b70032ddefe5:0x7614402e7a892539",
     "visited": true,
     "id": "tw3091",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "北海岸",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "老梅沙灘",
@@ -3814,13 +3909,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%80%81%E6%A2%85%E6%B2%99%E7%81%98/data=!4m2!3m1!1s0x3442b5d24b9341ed:0x28a58d2f492330b2",
     "visited": true,
     "id": "tw3092",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "北海岸",
     "comment": "5月は苔がきれいになる。夕方に行くのがおすすめ",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Dreamers Coffee Roasters 林口扶輪公園店",
@@ -3833,7 +3929,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Dreamers+Coffee+Roasters+%E6%9E%97%E5%8F%A3%E6%89%B6%E8%BC%AA%E5%85%AC%E5%9C%92%E5%BA%97/data=!4m2!3m1!1s0x3442a70054f35ba1:0xc26877f6bd81315f",
     "visited": false,
     "id": "tw3093",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "林口・八里",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -3841,7 +3937,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "時晴咖啡 STAYSUNNYCAFÉ",
@@ -3854,7 +3951,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%99%82%E6%99%B4%E5%92%96%E5%95%A1+STAYSUNNYCAF%C3%89/data=!4m2!3m1!1s0x346803e3645ba931:0x674ce04f7354f41f",
     "visited": true,
     "id": "tw3094",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "烏來",
     "comment": "南勢角の夜市近くの隠れ家カフェ。ティラミスココアが値段納得の美味しさ。ただ1杯の値段は高めで、朝は開いてない",
@@ -3862,7 +3959,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "烏来瀑布",
@@ -3875,13 +3973,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%83%8F%E6%9D%A5%E7%80%91%E5%B8%83/data=!4m2!3m1!1s0x3468066fa745fad9:0xef2707fed49edfdc",
     "visited": true,
     "id": "tw3095",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "烏來",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "スターバックス",
@@ -3894,7 +3993,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9/data=!4m2!3m1!1s0x34681eac8bebec83:0x831652639dfa912e",
     "visited": false,
     "id": "tw3096",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "鶯歌・三峽",
     "comment": "街に溶け込むレンガ造りのスタバ。気になってるけど、まだ行けてない",
@@ -3902,7 +4001,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "新北市立鴬歌陶磁博物館",
@@ -3915,13 +4015,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E9%B4%AC%E6%AD%8C%E9%99%B6%E7%A3%81%E5%8D%9A%E7%89%A9%E9%A4%A8/data=!4m2!3m1!1s0x34681eaac568b9a7:0x474147635fdec155",
     "visited": true,
     "id": "tw3097",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "鶯歌・三峽",
     "comment": "時間があったら行ってみてもいい陶磁器の博物館",
     "kind": "博物館・美術館",
     "icon": "🖼️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Houdao",
@@ -3934,13 +4035,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Houdao/data=!4m2!3m1!1s0x34681eac9021a51b:0x12648f80eda1d592",
     "visited": true,
     "id": "tw3098",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "鶯歌・三峽",
     "comment": "排骨飯が有名なお店",
     "kind": "魯肉飯・ご飯もの",
     "icon": "🍚",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Candy's Cheesecake & Coffee",
@@ -3953,7 +4055,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Candy's+Cheesecake+%26+Coffee/data=!4m2!3m1!1s0x34693da1ebdeb6df:0xb97ecfce5f1fccba",
     "visited": false,
     "id": "tw3099",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "雰囲気が素敵で作業しやすいカフェ。建物も可愛くて、ぼーっとするだけでも楽しそう。まだ行けてない",
@@ -3961,7 +4063,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Retro Mojo Coffee",
@@ -3974,7 +4077,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Retro+Mojo+Coffee/data=!4m2!3m1!1s0x34693da6b20b1de3:0x8503ceefabfeeea",
     "visited": false,
     "id": "tw3100",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -3982,7 +4085,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "jt coffee階梯咖啡崇徳店",
@@ -3995,7 +4099,7 @@
     "gmaps_url": "https://www.google.com/maps/place/jt+coffee%E9%9A%8E%E6%A2%AF%E5%92%96%E5%95%A1%E5%B4%87%E5%BE%B3%E5%BA%97/data=!4m2!3m1!1s0x346917be770fad01:0x21c22e654d97702c",
     "visited": false,
     "id": "tw3101",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4003,7 +4107,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "偸偸",
@@ -4016,7 +4121,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%81%B8%E5%81%B8/data=!4m2!3m1!1s0x34693d9b2bd5503d:0x721496f772a033dc",
     "visited": false,
     "id": "tw3102",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4024,7 +4129,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "晨酔咖啡 MorningShot Cafe",
@@ -4037,7 +4143,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%99%A8%E9%85%94%E5%92%96%E5%95%A1+MorningShot+Cafe/data=!4m2!3m1!1s0x34693d889707f5c7:0x4c284c83e784683e",
     "visited": false,
     "id": "tw3103",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4045,7 +4151,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "桜桃計画咖啡館｜逢甲門市",
@@ -4058,7 +4165,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%A1%9C%E6%A1%83%E8%A8%88%E7%94%BB%E5%92%96%E5%95%A1%E9%A4%A8%EF%BD%9C%E9%80%A2%E7%94%B2%E9%96%80%E5%B8%82/data=!4m2!3m1!1s0x34691621b0cb717f:0xfe148e19c251945a",
     "visited": false,
     "id": "tw3104",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "大学に近くて、作業にも友達とのおしゃべりにも使える最強っぽいカフェ。まだ行けてない",
@@ -4066,7 +4173,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "舟倉 Cabin Cafe （住宅区 深夜請勿在外大声）",
@@ -4079,7 +4187,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%88%9F%E5%80%89+Cabin+Cafe+%EF%BC%88%E4%BD%8F%E5%AE%85%E5%8C%BA+%E6%B7%B1%E5%A4%9C%E8%AB%8B%E5%8B%BF%E5%9C%A8%E5%A4%96%E5%A4%A7%E5%A3%B0%EF%BC%89/data=!4m2!3m1!1s0x34693d6cf0ea1acd:0xf45e1f936c698d6f",
     "visited": false,
     "id": "tw3105",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4087,7 +4195,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "OutCha Shishabar",
@@ -4100,7 +4209,7 @@
     "gmaps_url": "https://www.google.com/maps/place/OutCha+Shishabar/data=!4m2!3m1!1s0x34693d88c8e7b81d:0xbe93270416b59a87",
     "visited": true,
     "id": "tw3106",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "二次会で行ったバー。高いけど、近くにクラブがある",
@@ -4108,7 +4217,8 @@
     "icon": "🍺",
     "dishes": [
       "beer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "禾楽精醸新光遠百門市天台｜精醸｜啤酒吧西屯包場餐庁|台湾大道戸外餐庁|人気酒吧|聚餐餐庁|精醸啤酒|網美打卡餐酒館|brewery taproom",
@@ -4121,7 +4231,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%A6%BE%E6%A5%BD%E7%B2%BE%E9%86%B8%E6%96%B0%E5%85%89%E9%81%A0%E7%99%BE%E9%96%80%E5%B8%82%E5%A4%A9%E5%8F%B0%EF%BD%9C%E7%B2%BE%E9%86%B8%EF%BD%9C%E5%95%A4%E9%85%92%E5%90%A7%E8%A5%BF%E5%B1%AF%E5%8C%85%E5%A0%B4%E9%A4%90%E5%BA%81%7C%E5%8F%B0%E6%B9%BE%E5%A4%A7%E9%81%93%E6%88%B8%E5%A4%96%E9%A4%90%E5%BA%81%7C%E4%BA%BA%E6%B0%97%E9%85%92%E5%90%A7%7C%E8%81%9A%E9%A4%90%E9%A4%90%E5%BA%81%7C%E7%B2%BE%E9%86%B8%E5%95%A4%E9%85%92%7C%E7%B6%B2%E7%BE%8E%E6%89%93%E5%8D%A1%E9%A4%90%E9%85%92%E9%A4%A8%7Cbrewery+taproom/data=!4m2!3m1!1s0x34693dba321876ab:0x92bff10911dba40c",
     "visited": false,
     "id": "tw3107",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "お酒がメインで、貸切もできる店。現地の友達のおすすめ。気になってるけど、まだ行けてない",
@@ -4129,7 +4239,8 @@
     "icon": "🍺",
     "dishes": [
       "beer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "GuangFu New Village",
@@ -4142,13 +4253,14 @@
     "gmaps_url": "https://www.google.com/maps/place/GuangFu+New+Village/data=!4m2!3m1!1s0x34693b3c83371dd1:0xa724022538ad26b9",
     "visited": true,
     "id": "tw3108",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "老街・街歩き",
     "icon": "🏮",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "彩虹眷村(レインボー ビラージュ)",
@@ -4161,13 +4273,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%BD%A9%E8%99%B9%E7%9C%B7%E6%9D%91(%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%9C%E3%83%BC+%E3%83%93%E3%83%A9%E3%83%BC%E3%82%B8%E3%83%A5)/data=!4m2!3m1!1s0x34693e87f82595db:0x9a8836cb8c007336",
     "visited": true,
     "id": "tw3109",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "レインボーな家が並ぶ街。台日の旅行で行ったけど、写真映えする",
     "kind": "老街・街歩き",
     "icon": "🏮",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "宏佳火雞肉飯",
@@ -4180,7 +4293,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%AE%8F%E4%BD%B3%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF/data=!4m2!3m1!1s0x34693df6066f7547:0x2ffa858043b388bc",
     "visited": true,
     "id": "tw3110",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "夜まで開いてる火雞肉飯の店。友達と行った",
@@ -4188,7 +4301,8 @@
     "icon": "🍚",
     "dishes": [
       "jirou"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "A Room of One's Own",
@@ -4201,7 +4315,7 @@
     "gmaps_url": "https://www.google.com/maps/place/A+Room+of+One's+Own/data=!4m2!3m1!1s0x346e76616ea6f447:0x9ac0e69ff7231754",
     "visited": false,
     "id": "tw3111",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4209,7 +4323,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Mairudokōhī",
@@ -4222,7 +4337,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Mairudok%C5%8Dh%C4%AB/data=!4m2!3m1!1s0x346e77006a051119:0x3d70be417622d90f",
     "visited": false,
     "id": "tw3112",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらったカフェ。気になってるけど、まだ行けてない",
@@ -4230,7 +4345,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "SASADRA",
@@ -4243,7 +4359,7 @@
     "gmaps_url": "https://www.google.com/maps/place/SASADRA/data=!4m2!3m1!1s0x346e77e5c6252a6b:0x7df4477e660127ce",
     "visited": false,
     "id": "tw3113",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4251,7 +4367,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "光洞咖啡|看見你的可能性（2月店休：2/6、2/16-2/20）",
@@ -4264,7 +4381,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%85%89%E6%B4%9E%E5%92%96%E5%95%A1%7C%E7%9C%8B%E8%A6%8B%E4%BD%A0%E7%9A%84%E5%8F%AF%E8%83%BD%E6%80%A7%EF%BC%882%E6%9C%88%E5%BA%97%E4%BC%91%EF%BC%9A2%2F6%E3%80%812%2F16-2%2F20%EF%BC%89/data=!4m2!3m1!1s0x346e775c4e807e47:0xa46c8803a873700",
     "visited": false,
     "id": "tw3114",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4272,7 +4389,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "果咖_Goca Tainan",
@@ -4285,7 +4403,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9E%9C%E5%92%96_Goca+Tainan/data=!4m2!3m1!1s0x346e77e7f0b447af:0x6777f0eef25a467c",
     "visited": false,
     "id": "tw3115",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらったカフェ。気になってるけど、まだ行けてない",
@@ -4293,7 +4411,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "Quiet Hostel - Minquan Inn",
@@ -4306,13 +4425,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Quiet+Hostel+-+Minquan+Inn/data=!4m2!3m1!1s0x346e7689ae1ae661:0x1f68bb1dd9efc898",
     "visited": true,
     "id": "tw3116",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "宿",
     "icon": "🛏️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "老曼船長鉄道HOSTEL",
@@ -4325,13 +4445,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%80%81%E6%9B%BC%E8%88%B9%E9%95%B7%E9%89%84%E9%81%93HOSTEL/data=!4m2!3m1!1s0x346e768cf2b74503:0x8633b17aefa9f867",
     "visited": true,
     "id": "tw3117",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "宿",
     "icon": "🛏️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "果珍濃台東水果珍奶（現場点餐、售完休息）",
@@ -4344,7 +4465,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9E%9C%E7%8F%8D%E6%BF%83%E5%8F%B0%E6%9D%B1%E6%B0%B4%E6%9E%9C%E7%8F%8D%E5%A5%B6%EF%BC%88%E7%8F%BE%E5%A0%B4%E7%82%B9%E9%A4%90%E3%80%81%E5%94%AE%E5%AE%8C%E4%BC%91%E6%81%AF%EF%BC%89/data=!4m2!3m1!1s0x346fb91245fc2c8b:0xc8d438d4d7d1cf04",
     "visited": false,
     "id": "tw3118",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "気になってるけど、まだ行けてない店",
@@ -4352,7 +4473,8 @@
     "icon": "🧋",
     "dishes": [
       "tapioca"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "台東森林公園",
@@ -4365,13 +4487,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8F%B0%E6%9D%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92/data=!4m2!3m1!1s0x346fb95e1f09dac7:0x2acb2f480635d31e",
     "visited": true,
     "id": "tw3119",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "鐵花村",
@@ -4384,13 +4507,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%90%B5%E8%8A%B1%E6%9D%91/data=!4m2!3m1!1s0x346fb915da873203:0xa5e40dbe58caba0f",
     "visited": true,
     "id": "tw3120",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "老街・街歩き",
     "icon": "🏮",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "基隆慶安宮",
@@ -4403,13 +4527,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%9F%BA%E9%9A%86%E6%85%B6%E5%AE%89%E5%AE%AE/data=!4m2!3m1!1s0x345d4e15bc90a399:0xef19b9b43f41e523",
     "visited": true,
     "id": "tw3121",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "お寺・廟",
     "icon": "🛕",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "仙洞巌最勝寺",
@@ -4422,13 +4547,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E4%BB%99%E6%B4%9E%E5%B7%8C%E6%9C%80%E5%8B%9D%E5%AF%BA/data=!4m2!3m1!1s0x345d4e5c12c73a15:0xb458c968fe381596",
     "visited": true,
     "id": "tw3122",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "自然が楽しめる宗教チックな場所。激狭の洞窟があるよ",
     "kind": "お寺・廟",
     "icon": "🛕",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Keelung Tower",
@@ -4441,13 +4567,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Keelung+Tower/data=!4m2!3m1!1s0x345d4fad79c6359b:0x9fb98b8b821613d",
     "visited": true,
     "id": "tw3123",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "鵝鑾鼻灯塔",
@@ -4460,13 +4587,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%B5%9D%E9%91%BE%E9%BC%BB%E7%81%AF%E5%A1%94/data=!4m2!3m1!1s0x3471b1150ebf5f65:0x5757d23a8bc2a410",
     "visited": true,
     "id": "tw3124",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "墾丁",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "枋寮機車出租 旻ㄚㄟ（枋寮最大機車出租）",
@@ -4479,13 +4607,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9E%8B%E5%AF%AE%E6%A9%9F%E8%BB%8A%E5%87%BA%E7%A7%9F+%E6%97%BB%E3%84%9A%E3%84%9F%EF%BC%88%E6%9E%8B%E5%AF%AE%E6%9C%80%E5%A4%A7%E6%A9%9F%E8%BB%8A%E5%87%BA%E7%A7%9F%EF%BC%89/data=!4m2!3m1!1s0x3471dd2961202cd7:0x787aef95e816aa6a",
     "visited": true,
     "id": "tw3125",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "墾丁",
     "comment": "",
     "kind": "レンタルバイク",
     "icon": "🛵",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "MIKI日本商品専売",
@@ -4498,13 +4627,14 @@
     "gmaps_url": "https://www.google.com/maps/place/MIKI%E6%97%A5%E6%9C%AC%E5%95%86%E5%93%81%E5%B0%82%E5%A3%B2/data=!4m2!3m1!1s0x346835ea3d625f19:0xb8b8d01fdecb0c",
     "visited": true,
     "id": "tw3126",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "市場・問屋",
     "icon": "🛍️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "半吊子厨房",
@@ -4517,7 +4647,7 @@
     "gmaps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xbf1acbe417520e6f",
     "visited": true,
     "id": "tw3127",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "竹北",
     "comment": "",
@@ -4525,7 +4655,8 @@
     "icon": "🥢",
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "廟口鴨香飯",
@@ -4538,7 +4669,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%BB%9F%E5%8F%A3%E9%B4%A8%E9%A6%99%E9%A3%AF/data=!4m2!3m1!1s0x346835bfff04720d:0xc5a29b83d3ff67aa",
     "visited": true,
     "id": "tw3128",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
@@ -4546,7 +4677,8 @@
     "icon": "🍚",
     "dishes": [
       "duck"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "BAMBOOtique - 班布滑板店",
@@ -4559,13 +4691,14 @@
     "gmaps_url": "https://www.google.com/maps/place/BAMBOOtique+-+%E7%8F%AD%E5%B8%83%E6%BB%91%E6%9D%BF%E5%BA%97/data=!4m2!3m1!1s0x346835ea3f1cf419:0xcbd12ce935aaa4e8",
     "visited": true,
     "id": "tw3129",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "お土産",
     "icon": "🎁",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "六福村テーマパーク",
@@ -4578,13 +4711,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%85%AD%E7%A6%8F%E6%9D%91%E3%83%86%E3%83%BC%E3%83%9E%E3%83%91%E3%83%BC%E3%82%AF/data=!4m2!3m1!1s0x34683c04ec22e057:0x41817b418be9e053",
     "visited": true,
     "id": "tw3130",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "竹北",
     "comment": "",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "怡美書店",
@@ -4597,7 +4731,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%80%A1%E7%BE%8E%E6%9B%B8%E5%BA%97/data=!4m2!3m1!1s0x34681f3b6e15093f:0xfb567c7c4c1451fe",
     "visited": false,
     "id": "tw3131",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4605,7 +4739,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "拾四蒔雨See You Pastry",
@@ -4618,7 +4753,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%8B%BE%E5%9B%9B%E8%92%94%E9%9B%A8See+You+Pastry/data=!4m2!3m1!1s0x34681f007b0263c3:0x91676d0cd8e1cdb4",
     "visited": false,
     "id": "tw3132",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4626,7 +4761,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "散歩咖啡",
@@ -4639,7 +4775,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%95%A3%E6%AD%A9%E5%92%96%E5%95%A1/data=!4m2!3m1!1s0x346822154476addd:0xe2855c0b2326a259",
     "visited": false,
     "id": "tw3133",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4647,7 +4783,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "木棹子咖啡",
@@ -4660,7 +4797,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9C%A8%E6%A3%B9%E5%AD%90%E5%92%96%E5%95%A1/data=!4m2!3m1!1s0x34681f14ee3633eb:0x38dc17fa78864ef",
     "visited": false,
     "id": "tw3134",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4668,7 +4805,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "猫流咖啡",
@@ -4681,7 +4819,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%8C%AB%E6%B5%81%E5%92%96%E5%95%A1/data=!4m2!3m1!1s0x34681f5b3d5f7f47:0x2eeb56865393c555",
     "visited": false,
     "id": "tw3135",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4689,7 +4827,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "瑯嬛書屋",
@@ -4702,7 +4841,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%91%AF%E5%AC%9B%E6%9B%B8%E5%B1%8B/data=!4m2!3m1!1s0x34682200808e6efd:0x4ab568807086e805",
     "visited": false,
     "id": "tw3136",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "猫がいる癒し系の作業向きカフェ。気になってるけど、まだ行けてない",
@@ -4710,7 +4849,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "艾提カフェ",
@@ -4723,7 +4863,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%89%BE%E6%8F%90%E3%82%AB%E3%83%95%E3%82%A7/data=!4m2!3m1!1s0x34681efd307ea975:0xe5f7400dfcb272cd",
     "visited": false,
     "id": "tw3137",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4731,7 +4871,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "麦宅 咖啡/調酒/飲品/鶏蛋糕 Mike’s Home（鶏蛋糕至20:00/店休日請見IG/FB）",
@@ -4744,7 +4885,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%BA%A6%E5%AE%85+%E5%92%96%E5%95%A1%2F%E8%AA%BF%E9%85%92%2F%E9%A3%B2%E5%93%81%2F%E9%B6%8F%E8%9B%8B%E7%B3%95+Mike%E2%80%99s+Home%EF%BC%88%E9%B6%8F%E8%9B%8B%E7%B3%95%E8%87%B320:00%2F%E5%BA%97%E4%BC%91%E6%97%A5%E8%AB%8B%E8%A6%8BIG%2FFB%EF%BC%89/data=!4m2!3m1!1s0x346823c7abd0b7bf:0xd64e0a18de7364b3",
     "visited": false,
     "id": "tw3138",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -4752,7 +4893,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "文康滷菜",
@@ -4765,7 +4907,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%96%87%E5%BA%B7%E6%BB%B7%E8%8F%9C/data=!4m2!3m1!1s0x346c5ae5de333253:0x7f72d54278dabea5",
     "visited": true,
     "id": "tw3139",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
@@ -4773,7 +4915,8 @@
     "icon": "🥢",
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "文澳祖師廟觀光夜市",
@@ -4786,13 +4929,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%96%87%E6%BE%B3%E7%A5%96%E5%B8%AB%E5%BB%9F%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82/data=!4m2!3m1!1s0x346c5ac1cce7d4ad:0xd36c9f3d94cc9721",
     "visited": true,
     "id": "tw3140",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "夜市",
     "icon": "🌃",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "月光客桟民宿",
@@ -4805,13 +4949,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9C%88%E5%85%89%E5%AE%A2%E6%A1%9F%E6%B0%91%E5%AE%BF/data=!4m2!3m1!1s0x346c5b455a7dd3af:0x45e718e7e6c35b13",
     "visited": true,
     "id": "tw3141",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "宿",
     "icon": "🛏️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "尚青蛋餅",
@@ -4824,7 +4969,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%B0%9A%E9%9D%92%E8%9B%8B%E9%A4%85/data=!4m2!3m1!1s0x346c51ba44623b51:0xb992440eae25e537",
     "visited": true,
     "id": "tw3142",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
@@ -4832,7 +4977,8 @@
     "icon": "🍳",
     "dishes": [
       "danbing"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "啓発租車行",
@@ -4845,13 +4991,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%95%93%E7%99%BA%E7%A7%9F%E8%BB%8A%E8%A1%8C/data=!4m2!3m1!1s0x346c451a87402079:0xb9415d81e0fb0f4b",
     "visited": true,
     "id": "tw3144",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "レンタルバイク",
     "icon": "🛵",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "日昇租車",
@@ -4864,13 +5011,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%97%A5%E6%98%87%E7%A7%9F%E8%BB%8A/data=!4m2!3m1!1s0x346c45112bc9b767:0x4b06b92ed667ed46",
     "visited": true,
     "id": "tw3145",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "レンタルバイク",
     "icon": "🛵",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Chixi Rock Waterfall",
@@ -4883,13 +5031,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Chixi+Rock+Waterfall/data=!4m2!3m1!1s0x346c5984bfffffff:0xb508c584f138ef41",
     "visited": true,
     "id": "tw3146",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Fongguei Cave",
@@ -4902,13 +5051,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Fongguei+Cave/data=!4m2!3m1!1s0x346c509a992083e3:0x3caaf76cd84d41e6",
     "visited": true,
     "id": "tw3147",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Xiying Rainbow Bridge",
@@ -4921,13 +5071,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Xiying+Rainbow+Bridge/data=!4m2!3m1!1s0x346c5af49434b541:0x3eccbad9b7c209a3",
     "visited": true,
     "id": "tw3148",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "奎壁山摩西分海",
@@ -4940,13 +5091,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%A5%8E%E5%A3%81%E5%B1%B1%E6%91%A9%E8%A5%BF%E5%88%86%E6%B5%B7/data=!4m2!3m1!1s0x346c4472b6326885:0xcc789c9da7006de3",
     "visited": true,
     "id": "tw3149",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "小池角雙曲橋",
@@ -4959,13 +5111,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%B0%8F%E6%B1%A0%E8%A7%92%E9%9B%99%E6%9B%B2%E6%A9%8B/data=!4m2!3m1!1s0x346c59820538d5f9:0xe313ac3a4fc0266b",
     "visited": true,
     "id": "tw3150",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "方思温紀念公園",
@@ -4978,13 +5131,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%96%B9%E6%80%9D%E6%B8%A9%E7%B4%80%E5%BF%B5%E5%85%AC%E5%9C%92/data=!4m2!3m1!1s0x346c5d0e9bdf08fd:0x6ce9c42541972fdc",
     "visited": true,
     "id": "tw3151",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "南寮風車有機農場休息站",
@@ -4997,13 +5151,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8D%97%E5%AF%AE%E9%A2%A8%E8%BB%8A%E6%9C%89%E6%A9%9F%E8%BE%B2%E5%A0%B4%E4%BC%91%E6%81%AF%E7%AB%99/data=!4m2!3m1!1s0x346c446a750c8629:0xc7ad55b8831af418",
     "visited": true,
     "id": "tw3152",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "南寮古厝",
@@ -5016,13 +5171,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8D%97%E5%AF%AE%E5%8F%A4%E5%8E%9D/data=!4m2!3m1!1s0x346c444044b551cd:0xa7a40b4ed219cef",
     "visited": true,
     "id": "tw3153",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "老街・街歩き",
     "icon": "🏮",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Penghu Houliao Paradise Road",
@@ -5035,13 +5191,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Penghu+Houliao+Paradise+Road/data=!4m2!3m1!1s0x346c5d18d7b413db:0x9493dfe1de91db75",
     "visited": true,
     "id": "tw3154",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Penghu Visitor Information Center",
@@ -5054,13 +5211,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Penghu+Visitor+Information+Center/data=!4m2!3m1!1s0x346c5af33b2cae41:0x4f2c5b06812ac45b",
     "visited": true,
     "id": "tw3155",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "その他",
     "icon": "📍",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "セブン-イレブン",
@@ -5073,13 +5231,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E3%82%BB%E3%83%96%E3%83%B3-%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3/data=!4m2!3m1!1s0x346c501b5e513e19:0xe9c18b9b0d9ae73a",
     "visited": true,
     "id": "tw3156",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "サンリオ仕様のセブンイレブン",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "三仙塔",
@@ -5092,13 +5251,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E4%B8%89%E4%BB%99%E5%A1%94/data=!4m2!3m1!1s0x346c59d80cf8502b:0x77e20d478410d776",
     "visited": true,
     "id": "tw3157",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "南寮浮球秘境",
@@ -5111,13 +5271,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8D%97%E5%AF%AE%E6%B5%AE%E7%90%83%E7%A7%98%E5%A2%83/data=!4m2!3m1!1s0x346c45e782d09b39:0x9934609d4cdec0d1",
     "visited": true,
     "id": "tw3158",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "湖西台南虱目魚， 擔仔麵",
@@ -5130,7 +5291,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%B9%96%E8%A5%BF%E5%8F%B0%E5%8D%97%E8%99%B1%E7%9B%AE%E9%AD%9A%EF%BC%8C+%E6%93%94%E4%BB%94%E9%BA%B5/data=!4m2!3m1!1s0x346c445ceead94dd:0xe2ebe610f2171769",
     "visited": true,
     "id": "tw3159",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
@@ -5139,7 +5300,8 @@
     "dishes": [
       "danzai",
       "seafood"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "スターバックス",
@@ -5152,7 +5314,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9/data=!4m2!3m1!1s0x3468a15fcbe30287:0xcd50aa981c63e4f1",
     "visited": false,
     "id": "tw3160",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "台湾一オシャレって言われるスタバ。気になってるけど、まだ行けてない",
@@ -5160,7 +5322,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "義来芸去Eagle -裕誠店",
@@ -5173,7 +5336,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%BE%A9%E6%9D%A5%E8%8A%B8%E5%8E%BBEagle+-%E8%A3%95%E8%AA%A0%E5%BA%97/data=!4m2!3m1!1s0x346e0454d3eece17:0x974c7ab96d6193ee",
     "visited": false,
     "id": "tw3161",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -5181,7 +5344,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "隅.光",
@@ -5194,7 +5358,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%9A%85.%E5%85%89/data=!4m2!3m1!1s0x346e0536dc9f2565:0xb9c16a675f3c5b60",
     "visited": false,
     "id": "tw3162",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -5202,7 +5366,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "二月晴 | 甜点｜可頌松餅 | 可朗芙| 午餐 | 下午茶",
@@ -5215,7 +5380,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E4%BA%8C%E6%9C%88%E6%99%B4+%7C+%E7%94%9C%E7%82%B9%EF%BD%9C%E5%8F%AF%E9%A0%8C%E6%9D%BE%E9%A4%85+%7C+%E5%8F%AF%E6%9C%97%E8%8A%99%7C+%E5%8D%88%E9%A4%90+%7C+%E4%B8%8B%E5%8D%88%E8%8C%B6/data=!4m2!3m1!1s0x346e03cca9bf910d:0xd57c61c4fb2b9eff",
     "visited": false,
     "id": "tw3163",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
@@ -5223,7 +5388,8 @@
     "icon": "☕",
     "dishes": [
       "coffee"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "ThisBALL手焼松餅球/下午茶外送/不限時咖啡庁",
@@ -5236,13 +5402,14 @@
     "gmaps_url": "https://www.google.com/maps/place/ThisBALL%E6%89%8B%E7%84%BC%E6%9D%BE%E9%A4%85%E7%90%83%2F%E4%B8%8B%E5%8D%88%E8%8C%B6%E5%A4%96%E9%80%81%2F%E4%B8%8D%E9%99%90%E6%99%82%E5%92%96%E5%95%A1%E5%BA%81/data=!4m2!3m1!1s0x346e05ceea01149f:0xf451550e9f85d6db",
     "visited": false,
     "id": "tw3164",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "現地で教えてもらった作業向きのカフェ。気になってるけど、まだ行けてない",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "御典茶",
@@ -5255,13 +5422,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%BE%A1%E5%85%B8%E8%8C%B6/data=!4m2!3m1!1s0x346e03f566f07ef1:0xbed951b60286348a",
     "visited": false,
     "id": "tw3165",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "高雄で評価の高いお店。気になってるけど、まだ行けてない",
     "kind": "コーヒー",
     "icon": "☕",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "佑煦行旅 Hotel Yoshi Kaohsiung",
@@ -5274,13 +5442,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E4%BD%91%E7%85%A6%E8%A1%8C%E6%97%85+Hotel+Yoshi+Kaohsiung/data=!4m2!3m1!1s0x346e0547c569be1b:0x16ed4f98a170405c",
     "visited": true,
     "id": "tw3166",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "宿",
     "icon": "🛏️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Three Pavilions at Crystal Lake",
@@ -5293,13 +5462,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Three+Pavilions+at+Crystal+Lake/data=!4m2!3m1!1s0x346e1acf2c6d1db1:0x5344976dae4f3901",
     "visited": true,
     "id": "tw3167",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "白沙尾観光港",
@@ -5312,13 +5482,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%99%BD%E6%B2%99%E5%B0%BE%E8%A6%B3%E5%85%89%E6%B8%AF/data=!4m2!3m1!1s0x3471e5774f8d1e3f:0x5e562f37345dd7ca",
     "visited": true,
     "id": "tw3168",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Zhongxing Tower",
@@ -5331,13 +5502,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Zhongxing+Tower/data=!4m2!3m1!1s0x346e0534b152dc33:0x76b44130b755e105",
     "visited": true,
     "id": "tw3169",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "traveler station",
@@ -5350,13 +5522,14 @@
     "gmaps_url": "https://www.google.com/maps/place/traveler+station/data=!4m2!3m1!1s0x346e054028b6c195:0x452112cfde367a4c",
     "visited": true,
     "id": "tw3170",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "宿",
     "icon": "🛏️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "天芸商旅",
@@ -5369,13 +5542,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%A4%A9%E8%8A%B8%E5%95%86%E6%97%85/data=!4m2!3m1!1s0x346e046259ce180b:0xdb664182670b3b41",
     "visited": true,
     "id": "tw3171",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "",
     "kind": "宿",
     "icon": "🛏️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "龍虎塔",
@@ -5388,13 +5562,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%BE%8D%E8%99%8E%E5%A1%94/data=!4m2!3m1!1s0x346e05a18d40c025:0x526d3613753c80c7",
     "visited": true,
     "id": "tw3172",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "高雄屈指のパワースポット。龍から入って、虎から出よう",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "丸浜霜淇淋",
@@ -5407,13 +5582,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E4%B8%B8%E6%B5%9C%E9%9C%9C%E6%B7%87%E6%B7%8B/data=!4m2!3m1!1s0x346e03f56e5905af:0xe4c495f3f7fd9366",
     "visited": false,
     "id": "tw3173",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "日本式の美味しいアイス屋。いつもめっちゃ並んでるから注意。まだ行けてない",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "Zenique Yongkang Flagship Store",
@@ -5426,13 +5602,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Zenique+Yongkang+Flagship+Store/data=!4m2!3m1!1s0x3442a9823fe32979:0x5b009e887c43dadc",
     "visited": false,
     "id": "uv005",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（台北駅・中正）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "思慕昔（スムージー）本館",
@@ -5445,13 +5622,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%80%9D%E6%85%95%E6%98%94%EF%BC%88%E3%82%B9%E3%83%A0%E3%83%BC%E3%82%B8%E3%83%BC%EF%BC%89%E6%9C%AC%E9%A4%A8/data=!4m2!3m1!1s0x3442a98248480381:0x3d73a36c99133097",
     "visited": false,
     "id": "uv006",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない（台北駅・中正）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "来呷甜甜品",
@@ -5464,13 +5642,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9D%A5%E5%91%B7%E7%94%9C%E7%94%9C%E5%93%81/data=!4m2!3m1!1s0x3442a90c5a0f5db3:0x6ff37f52b22544d5",
     "visited": false,
     "id": "uv007",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない（台北駅・中正）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "台湾吉美現烤古早味蛋糕",
@@ -5483,7 +5662,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8F%B0%E6%B9%BE%E5%90%89%E7%BE%8E%E7%8F%BE%E7%83%A4%E5%8F%A4%E6%97%A9%E5%91%B3%E8%9B%8B%E7%B3%95/data=!4m2!3m1!1s0x3442a9994e9f0a83:0x405b74dfa57f0433",
     "visited": false,
     "id": "uv008",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "kind": "ケーキ・甘いもの",
@@ -5491,7 +5670,8 @@
     "comment": "甘いものとして気になってる。まだ行けてない（台北駅・中正）",
     "dishes": [
       "castella"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "Bao maison 宝物 \\ A gift store in Taipei /",
@@ -5504,13 +5684,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Bao+maison+%E5%AE%9D%E7%89%A9+%5C+A+gift+store+in+Taipei+%2F/data=!4m2!3m1!1s0x3442a9825a929f31:0xc99f3f3459ea2a76",
     "visited": false,
     "id": "uv045",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "kind": "お土産",
     "icon": "🎁",
     "comment": "お土産が買えるお店として気になってる。まだ行けてない（台北駅・中正）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "来好 永康本店",
@@ -5523,13 +5704,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9D%A5%E5%A5%BD+%E6%B0%B8%E5%BA%B7%E6%9C%AC%E5%BA%97/data=!4m2!3m1!1s0x3442a982453c0b71:0x8526aa25a20032f5",
     "visited": false,
     "id": "uv046",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "kind": "お土産",
     "icon": "🎁",
     "comment": "お土産が買えるお店として気になってる。まだ行けてない（台北駅・中正）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "茗香園氷室 - 中山店",
@@ -5542,13 +5724,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%8C%97%E9%A6%99%E5%9C%92%E6%B0%B7%E5%AE%A4+-+%E4%B8%AD%E5%B1%B1%E5%BA%97/data=!4m2!3m1!1s0x3442a96e9dbfac11:0x3fdf6d1b5b5eefd2",
     "visited": false,
     "id": "uv068",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない（中山）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "茗香園氷室 - 公館店",
@@ -5561,13 +5744,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%8C%97%E9%A6%99%E5%9C%92%E6%B0%B7%E5%AE%A4+-+%E5%85%AC%E9%A4%A8%E5%BA%97/data=!4m2!3m1!1s0x3442a9549d51b011:0xfab2730f0d34e8b",
     "visited": false,
     "id": "uv069",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない（中山）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "熱那亜義式氷淇淋 GELATO ARTIGIANALE ITALIANO \"GENOVA\"",
@@ -5580,13 +5764,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%86%B1%E9%82%A3%E4%BA%9C%E7%BE%A9%E5%BC%8F%E6%B0%B7%E6%B7%87%E6%B7%8B+GELATO+ARTIGIANALE+ITALIANO+%22GENOVA%22/data=!4m2!3m1!1s0x3442a93123f42035:0xd36665cd1195249d",
     "visited": false,
     "id": "uv070",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（中山）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "来好 LAI HAO 凱撒一店",
@@ -5599,13 +5784,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9D%A5%E5%A5%BD+LAI+HAO+%E5%87%B1%E6%92%92%E4%B8%80%E5%BA%97/data=!4m2!3m1!1s0x3442a95d93fc9fd7:0x661e07d3bffb5ebc",
     "visited": false,
     "id": "uv093",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "kind": "お土産",
     "icon": "🎁",
     "comment": "お土産が買えるお店として気になってる。まだ行けてない（中山）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "豆花荘",
@@ -5618,7 +5804,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%B1%86%E8%8A%B1%E8%8D%98/data=!4m2!3m1!1s0x3442a96ac201a925:0x60c17d7623069c74",
     "visited": false,
     "id": "uv109",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "大同",
     "kind": "かき氷・豆花",
@@ -5626,7 +5812,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない（大同）",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "双連現烤蛋糕",
@@ -5662,13 +5849,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Lin+Hua+Tai+Tea/data=!4m2!3m1!1s0x3442a93ffa0e45df:0xcc5553f7141e5199",
     "visited": false,
     "id": "uv111",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "大同",
     "kind": "お土産",
     "icon": "🎁",
     "comment": "お土産が買えるお店として気になってる。まだ行けてない（大同）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "施家鮮肉湯円",
@@ -5681,7 +5869,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%96%BD%E5%AE%B6%E9%AE%AE%E8%82%89%E6%B9%AF%E5%86%86/data=!4m2!3m1!1s0x3442a93ed402014f:0xa33b65b0ae009a2f",
     "visited": false,
     "id": "uv113",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "大同",
     "kind": "かき氷・豆花",
@@ -5689,7 +5877,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない（大同）",
     "dishes": [
       "tangyuan"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "Roasting House - Beckhome Roasting House",
@@ -5702,13 +5891,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Roasting+House+-+Beckhome+Roasting+House/data=!4m2!3m1!1s0x3442a9a5368c789f:0x1b8f2bf27369b387",
     "visited": false,
     "id": "uv134",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "西門・萬華",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（西門・萬華）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "三兄妹雪花氷",
@@ -5744,13 +5934,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%94%9C%E6%BA%80/data=!4m2!3m1!1s0x3442a9ad7304b68d:0xe7412d461edbcbb8",
     "visited": false,
     "id": "uv136",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "西門・萬華",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（西門・萬華）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "【Littdlework．繍珍森活】| 流星奶奶的芸想森林 | 原創森活挿画．客製刺繍礼物",
@@ -5763,13 +5954,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E3%80%90Littdlework%EF%BC%8E%E7%B9%8D%E7%8F%8D%E6%A3%AE%E6%B4%BB%E3%80%91%7C+%E6%B5%81%E6%98%9F%E5%A5%B6%E5%A5%B6%E7%9A%84%E8%8A%B8%E6%83%B3%E6%A3%AE%E6%9E%97+%7C+%E5%8E%9F%E5%89%B5%E6%A3%AE%E6%B4%BB%E6%8C%BF%E7%94%BB%EF%BC%8E%E5%AE%A2%E8%A3%BD%E5%88%BA%E7%B9%8D%E7%A4%BC%E7%89%A9/data=!4m2!3m1!1s0x3442a9011d9cd30f:0x8e3914ede329534d",
     "visited": false,
     "id": "uv143",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "西門・萬華",
     "kind": "お土産",
     "icon": "🎁",
     "comment": "お土産が買えるお店として気になってる。まだ行けてない（西門・萬華）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "源味本鋪 古早味 現烤蛋糕",
@@ -5782,7 +5974,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%BA%90%E5%91%B3%E6%9C%AC%E9%8B%AA+%E5%8F%A4%E6%97%A9%E5%91%B3+%E7%8F%BE%E7%83%A4%E8%9B%8B%E7%B3%95/data=!4m2!3m1!1s0x3442aebaa5ed866f:0x6fa3862a1e29e05a",
     "visited": false,
     "id": "uv152",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "士林",
     "kind": "ケーキ・甘いもの",
@@ -5790,7 +5982,8 @@
     "comment": "甘いものとして気になってる。まだ行けてない（士林）",
     "dishes": [
       "castella"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "家楽福超市 台北重慶北店",
@@ -5803,13 +5996,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%AE%B6%E6%A5%BD%E7%A6%8F%E8%B6%85%E5%B8%82+%E5%8F%B0%E5%8C%97%E9%87%8D%E6%85%B6%E5%8C%97%E5%BA%97/data=!4m2!3m1!1s0x3442a95352552601:0xd090b4440e0bdb0",
     "visited": false,
     "id": "uv166",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "士林",
     "kind": "市場・問屋",
     "icon": "🛍️",
     "comment": "買い物できる場所として気になってる。まだ行けてない（士林）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "東区粉円",
@@ -5822,13 +6016,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9D%B1%E5%8C%BA%E7%B2%89%E5%86%86/data=!4m2!3m1!1s0x3442abcf5fbd4bf5:0x933ae5e0762bc1d1",
     "visited": false,
     "id": "uv170",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない（大安）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "甜逗豆花",
@@ -5841,7 +6036,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%94%9C%E9%80%97%E8%B1%86%E8%8A%B1/data=!4m2!3m1!1s0x3442aa2f35753f5b:0x31672d6c8a9b4f9",
     "visited": true,
     "id": "uv171",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "kind": "かき氷・豆花",
@@ -5849,7 +6044,8 @@
     "comment": "いつも行く、安定の豆花屋さん。甘めにしてもらうと最高に美味しい",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "愛玉之夢遊仙草",
@@ -5862,7 +6058,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%84%9B%E7%8E%89%E4%B9%8B%E5%A4%A2%E9%81%8A%E4%BB%99%E8%8D%89/data=!4m2!3m1!1s0x3442abcb627a32cd:0xd0509f83d1d65efb",
     "visited": true,
     "id": "uv172",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "kind": "かき氷・豆花",
@@ -5871,7 +6067,8 @@
     "dishes": [
       "aiyu",
       "xiancao"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "name": "夏樹甜品",
@@ -5884,13 +6081,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%A4%8F%E6%A8%B9%E7%94%9C%E5%93%81/data=!4m2!3m1!1s0x3442abbbd49806b5:0x6505e784294c8e13",
     "visited": false,
     "id": "uv205",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "信義",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（信義）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "All Day Roasting Company",
@@ -5903,13 +6101,14 @@
     "gmaps_url": "https://www.google.com/maps/place/All+Day+Roasting+Company/data=!4m2!3m1!1s0x3442ab92d6b3634f:0x7b063d11bea47c46",
     "visited": false,
     "id": "uv221",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "松山",
     "kind": "デートスポット",
     "icon": "💕",
     "comment": "雰囲気がよさそうで気になっている場所。まだ行けていない（松山）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "御品元氷火湯円台北饒河店",
@@ -5922,7 +6121,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%BE%A1%E5%93%81%E5%85%83%E6%B0%B7%E7%81%AB%E6%B9%AF%E5%86%86%E5%8F%B0%E5%8C%97%E9%A5%92%E6%B2%B3%E5%BA%97/data=!4m2!3m1!1s0x3442ab9bde5b5ae3:0x167e8ab831b1a75a",
     "visited": false,
     "id": "uv222",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "松山",
     "kind": "かき氷・豆花",
@@ -5930,7 +6129,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない（松山）",
     "dishes": [
       "tangyuan"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "蘇媽媽湯円通化店",
@@ -5943,7 +6143,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%98%87%E5%AA%BD%E5%AA%BD%E6%B9%AF%E5%86%86%E9%80%9A%E5%8C%96%E5%BA%97/data=!4m2!3m1!1s0x3442ab8068cdee8f:0xdaccbb398dd50270",
     "visited": false,
     "id": "uv225",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "松山",
     "kind": "かき氷・豆花",
@@ -5951,7 +6151,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない（松山）",
     "dishes": [
       "tangyuan"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "遠東百貨店 信義A13",
@@ -5964,13 +6165,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%81%A0%E6%9D%B1%E7%99%BE%E8%B2%A8%E5%BA%97+%E4%BF%A1%E7%BE%A9A13/data=!4m2!3m1!1s0x3442ab8a318947ad:0x4b61192cb2999d9a",
     "visited": false,
     "id": "uv230",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "松山",
     "kind": "デートスポット",
     "icon": "💕",
     "comment": "雰囲気がよさそうで気になっている場所。まだ行けていない（松山）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "木柵製氷所",
@@ -5983,13 +6185,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9C%A8%E6%9F%B5%E8%A3%BD%E6%B0%B7%E6%89%80/data=!4m2!3m1!1s0x3442ab04a63e2a13:0xee62b5499f73a68c",
     "visited": false,
     "id": "uv237",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（南港・內湖）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "Mingguwu Bakery",
@@ -6002,13 +6205,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Mingguwu+Bakery/data=!4m2!3m1!1s0x3442acfbf90ac3f9:0xb63fba47a90eb3e5",
     "visited": false,
     "id": "uv238",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（南港・內湖）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "美麗華摩天輪（メイリーフア大観覧車）",
@@ -6021,13 +6225,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%BE%8E%E9%BA%97%E8%8F%AF%E6%91%A9%E5%A4%A9%E8%BC%AA%EF%BC%88%E3%83%A1%E3%82%A4%E3%83%AA%E3%83%BC%E3%83%95%E3%82%A2%E5%A4%A7%E8%A6%B3%E8%A6%A7%E8%BB%8A%EF%BC%89/data=!4m2!3m1!1s0x3442ac12f6cf7d73:0x4d733f290725ce21",
     "visited": false,
     "id": "uv254",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "kind": "デートスポット",
     "icon": "💕",
     "comment": "雰囲気がよさそうで気になっている場所。まだ行けていない（南港・內湖）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "Mr. Chef Snow & Tofu Gongguan",
@@ -6040,7 +6245,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Mr.+Chef+Snow+%26+Tofu+Gongguan/data=!4m2!3m1!1s0x3442a98c6e45a39b:0xe8caf2283ce55f8",
     "visited": false,
     "id": "uv263",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "kind": "かき氷・豆花",
@@ -6049,7 +6254,8 @@
     "dishes": [
       "xuehua",
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "悄悄好食永康店舗",
@@ -6062,13 +6268,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%82%84%E6%82%84%E5%A5%BD%E9%A3%9F%E6%B0%B8%E5%BA%B7%E5%BA%97%E8%88%97/data=!4m2!3m1!1s0x3442a9fd33d6d8d3:0xf61e078a3f8d9326",
     "visited": true,
     "id": "uv264",
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "友達と何度か食べに行ったスイーツのお店",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "臺一牛奶大王",
@@ -6081,13 +6288,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%87%BA%E4%B8%80%E7%89%9B%E5%A5%B6%E5%A4%A7%E7%8E%8B/data=!4m2!3m1!1s0x3442a98972cdf935:0xcb90d3d7059c38dc",
     "visited": false,
     "id": "uv265",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（公館・台大）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "小木屋松餅",
@@ -6100,13 +6308,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%B0%8F%E6%9C%A8%E5%B1%8B%E6%9D%BE%E9%A4%85/data=!4m2!3m1!1s0x3442a98bcedce671:0xa3f0d6133936bfa",
     "visited": false,
     "id": "uv275",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（公館・台大）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "Bobochacha Malaysia Restaurant",
@@ -6119,13 +6328,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Bobochacha+Malaysia+Restaurant/data=!4m2!3m1!1s0x3442aa7bc226ec07:0x4b861376a722a4ca",
     "visited": false,
     "id": "uv307",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "文山・木柵",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（文山・木柵）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "来来氷室ComeCome Benz",
@@ -6138,13 +6348,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9D%A5%E6%9D%A5%E6%B0%B7%E5%AE%A4ComeCome+Benz/data=!4m2!3m1!1s0x3442a91803641f33:0x4bd7f4645adcc93e",
     "visited": false,
     "id": "uv309",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "三重・蘆洲・新莊",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない（三重・蘆洲・新莊）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "白水豆花 台北永康旗艦店",
@@ -6157,7 +6368,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%99%BD%E6%B0%B4%E8%B1%86%E8%8A%B1+%E5%8F%B0%E5%8C%97%E6%B0%B8%E5%BA%B7%E6%97%97%E8%89%A6%E5%BA%97/data=!4m2!3m1!1s0x3442a9205b3d38d5:0x1bef0dbcd7eeb2c8",
     "visited": false,
     "id": "uv310",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "三重・蘆洲・新莊",
     "kind": "かき氷・豆花",
@@ -6165,7 +6376,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない（三重・蘆洲・新莊）",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "雹仔豆花 塩滷豆花 新生",
@@ -6178,7 +6390,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%9B%B9%E4%BB%94%E8%B1%86%E8%8A%B1+%E5%A1%A9%E6%BB%B7%E8%B1%86%E8%8A%B1+%E6%96%B0%E7%94%9F/data=!4m2!3m1!1s0x3442a92587754f31:0xd55bde831656bde1",
     "visited": false,
     "id": "uv311",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "三重・蘆洲・新莊",
     "kind": "かき氷・豆花",
@@ -6186,7 +6398,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない（三重・蘆洲・新莊）",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "撞記 水果 果汁 雪花氷",
@@ -6199,7 +6412,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%92%9E%E8%A8%98+%E6%B0%B4%E6%9E%9C+%E6%9E%9C%E6%B1%81+%E9%9B%AA%E8%8A%B1%E6%B0%B7/data=!4m2!3m1!1s0x3442a921937eceeb:0x4347be8d2860e0da",
     "visited": false,
     "id": "uv312",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "三重・蘆洲・新莊",
     "kind": "かき氷・豆花",
@@ -6207,7 +6420,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない（三重・蘆洲・新莊）",
     "dishes": [
       "xuehua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "本願豆花店西門 Origin Tofu Pudding",
@@ -6220,7 +6434,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9C%AC%E9%A1%98%E8%B1%86%E8%8A%B1%E5%BA%97%E8%A5%BF%E9%96%80+Origin+Tofu+Pudding/data=!4m2!3m1!1s0x3442a9c8286d65ed:0xa3164c48a7973f86",
     "visited": false,
     "id": "uv329",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "中和・永和",
     "kind": "かき氷・豆花",
@@ -6228,7 +6442,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない（中和・永和）",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "杏福氷館",
@@ -6241,13 +6456,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9D%8F%E7%A6%8F%E6%B0%B7%E9%A4%A8/data=!4m2!3m1!1s0x3442a9d9efe3adb9:0x27089452d01197a",
     "visited": false,
     "id": "uv330",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "中和・永和",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない（中和・永和）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "淡水滬尾豆花店",
@@ -6260,7 +6476,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%B7%A1%E6%B0%B4%E6%BB%AC%E5%B0%BE%E8%B1%86%E8%8A%B1%E5%BA%97/data=!4m2!3m1!1s0x3442a55873454a31:0x9b5c0ebd06567b67",
     "visited": false,
     "id": "uv381",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "淡水",
     "kind": "かき氷・豆花",
@@ -6268,7 +6484,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない（淡水）",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "緣味古早味現烤蛋糕 市場店",
@@ -6281,7 +6498,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%B7%A3%E5%91%B3%E5%8F%A4%E6%97%A9%E5%91%B3%E7%8F%BE%E7%83%A4%E8%9B%8B%E7%B3%95+%E5%B8%82%E5%A0%B4%E5%BA%97/data=!4m2!3m1!1s0x3442a559a4bf700f:0x67db26f93fbe2f",
     "visited": false,
     "id": "uv382",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "淡水",
     "kind": "ケーキ・甘いもの",
@@ -6289,7 +6506,8 @@
     "comment": "甘いものとして気になってる。まだ行けてない（淡水）",
     "dishes": [
       "castella"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "阿嬤ㄟ豆花",
@@ -6302,7 +6520,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E9%98%BF%E5%AC%A4%E3%84%9F%E8%B1%86%E8%8A%B1/data=!4m2!3m1!1s0x34681eacbfb670d1:0x880a89d8d35b728",
     "visited": false,
     "id": "uv393",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "鶯歌・三峽",
     "kind": "かき氷・豆花",
@@ -6310,7 +6528,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない（鶯歌・三峽）",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "夕 日 里 的 王 八 蛋",
@@ -6323,13 +6542,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%A4%95+%E6%97%A5+%E9%87%8C+%E7%9A%84+%E7%8E%8B+%E5%85%AB+%E8%9B%8B/data=!4m2!3m1!1s0x34693d7a002dc2c9:0x738fcd52d8d6697d",
     "visited": false,
     "id": "uv409",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "正壷記豆花 Justpot 豆花三吃｜乾湿式豆花 近SOGO隣華美西街",
@@ -6342,7 +6562,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%AD%A3%E5%A3%B7%E8%A8%98%E8%B1%86%E8%8A%B1+Justpot+%E8%B1%86%E8%8A%B1%E4%B8%89%E5%90%83%EF%BD%9C%E4%B9%BE%E6%B9%BF%E5%BC%8F%E8%B1%86%E8%8A%B1+%E8%BF%91SOGO%E9%9A%A3%E8%8F%AF%E7%BE%8E%E8%A5%BF%E8%A1%97/data=!4m2!3m1!1s0x34693dc793d2a15f:0x29dc1fc4d2bd008",
     "visited": false,
     "id": "uv410",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
@@ -6350,7 +6570,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "Wanggaoliao Night View Park",
@@ -6363,13 +6584,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Wanggaoliao+Night+View+Park/data=!4m2!3m1!1s0x34693ef7b3166811:0x6252f7c8aeb0394e",
     "visited": false,
     "id": "uv419",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "デートスポット",
     "icon": "💕",
     "comment": "雰囲気がよさそうで気になっている場所。まだ行けていない",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "Anping Bean Jelly",
@@ -6382,7 +6604,7 @@
     "gmaps_url": "https://www.google.com/maps/place/Anping+Bean+Jelly/data=!4m2!3m1!1s0x346dd8a8caa4f10b:0x4cff94ea8c6109f0",
     "visited": false,
     "id": "uv433",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
@@ -6390,7 +6612,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "冰鄉",
@@ -6403,13 +6626,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%86%B0%E9%84%89/data=!4m2!3m1!1s0x346e76639c610e1f:0xb9ee035db6787283",
     "visited": false,
     "id": "uv434",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "台南五妃廟豆腐冰",
@@ -6422,7 +6646,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8F%B0%E5%8D%97%E4%BA%94%E5%A6%83%E5%BB%9F%E8%B1%86%E8%85%90%E5%86%B0/data=!4m2!3m1!1s0x346e76808249d3e9:0x96e4f7f7cb713181",
     "visited": false,
     "id": "uv435",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
@@ -6430,7 +6654,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "同記安平豆花",
@@ -6443,7 +6668,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%90%8C%E8%A8%98%E5%AE%89%E5%B9%B3%E8%B1%86%E8%8A%B1/data=!4m2!3m1!1s0x346e7661653066ed:0x90a4d3d271a8afb2",
     "visited": false,
     "id": "uv436",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
@@ -6451,7 +6676,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない",
     "dishes": [
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "榕樹下璞味綿綿氷－河楽店",
@@ -6464,7 +6690,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%A6%95%E6%A8%B9%E4%B8%8B%E7%92%9E%E5%91%B3%E7%B6%BF%E7%B6%BF%E6%B0%B7%EF%BC%8D%E6%B2%B3%E6%A5%BD%E5%BA%97/data=!4m2!3m1!1s0x346e7756d1de206f:0x85e0a9f6ed9b6719",
     "visited": false,
     "id": "uv437",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
@@ -6472,7 +6698,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない",
     "dishes": [
       "xuehua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "蜷尾家甘味處散步甜食",
@@ -6485,13 +6712,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%9C%B7%E5%B0%BE%E5%AE%B6%E7%94%98%E5%91%B3%E8%99%95%E6%95%A3%E6%AD%A5%E7%94%9C%E9%A3%9F/data=!4m2!3m1!1s0x346e7664f9ff3b6d:0x5a93a4e80006bcef",
     "visited": false,
     "id": "uv438",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "台東市中央市場",
@@ -6504,13 +6732,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%8F%B0%E6%9D%B1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%B8%82%E5%A0%B4/data=!4m2!3m1!1s0x346fb93e4833bb05:0x9efc1a286e8750bd",
     "visited": false,
     "id": "uv480",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "市場・問屋",
     "icon": "🛍️",
     "comment": "買い物できる場所として気になってる。まだ行けてない",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "宮原眼科",
@@ -6523,13 +6752,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E5%AE%AE%E5%8E%9F%E7%9C%BC%E7%A7%91/data=!4m2!3m1!1s0x346e90a75d09b2f9:0x46f404b3540f5b06",
     "visited": false,
     "id": "uv481",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "阿里山",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない（阿里山）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "Len Jen Bakery",
@@ -6542,13 +6772,14 @@
     "gmaps_url": "https://www.google.com/maps/place/Len+Jen+Bakery/data=!4m2!3m1!1s0x345d4e15f4ae980b:0x68dc4212514cd8b7",
     "visited": false,
     "id": "uv489",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "李鵠餅店",
@@ -6561,13 +6792,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%9D%8E%E9%B5%A0%E9%A4%85%E5%BA%97/data=!4m2!3m1!1s0x345d4e158ee131d3:0x5461a27471b63271",
     "visited": false,
     "id": "uv494",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
     "comment": "甘いものとして気になってる。まだ行けてない",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "欧恋洋葱氷淇淋緑豆饌",
@@ -6580,13 +6812,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%AC%A7%E6%81%8B%E6%B4%8B%E8%91%B1%E6%B0%B7%E6%B7%87%E6%B7%8B%E7%B7%91%E8%B1%86%E9%A5%8C/data=!4m2!3m1!1s0x3471b0cef55234ff:0x27d38085e49d6656",
     "visited": false,
     "id": "uv510",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "墾丁",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない（墾丁）",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "漫雪時光甜品専売店",
@@ -6599,13 +6832,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E6%BC%AB%E9%9B%AA%E6%99%82%E5%85%89%E7%94%9C%E5%93%81%E5%B0%82%E5%A3%B2%E5%BA%97/data=!4m2!3m1!1s0x346e05d28a71a089:0xca7eafd0e80a683b",
     "visited": false,
     "id": "uv529",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "name": "福泉雪花氷.布丁豆花 西子湾店",
@@ -6618,7 +6852,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E7%A6%8F%E6%B3%89%E9%9B%AA%E8%8A%B1%E6%B0%B7.%E5%B8%83%E4%B8%81%E8%B1%86%E8%8A%B1+%E8%A5%BF%E5%AD%90%E6%B9%BE%E5%BA%97/data=!4m2!3m1!1s0x346e03f5ad2d134d:0x95bde83e86e32315",
     "visited": false,
     "id": "uv530",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
@@ -6627,7 +6861,8 @@
     "dishes": [
       "xuehua",
       "douhua"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "老媽氷店",
@@ -6664,7 +6899,7 @@
     "gmaps_url": "https://www.google.com/maps/place/%E8%8A%92%E6%9E%9C%E5%A5%BD%E5%BF%99/data=!4m2!3m1!1s0x346e0505a555f41d:0x16e8a8c2f5a529b0",
     "visited": false,
     "id": "uv532",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
@@ -6672,7 +6907,8 @@
     "comment": "かき氷・豆花として気になってる。まだ行けてない",
     "dishes": [
       "mango"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "name": "來來冷飲、冷凍竽、八寶冰",
@@ -6685,13 +6921,14 @@
     "gmaps_url": "https://www.google.com/maps/place/%E4%BE%86%E4%BE%86%E5%86%B7%E9%A3%B2%E3%80%81%E5%86%B7%E5%87%8D%E7%AB%BD%E3%80%81%E5%85%AB%E5%AF%B6%E5%86%B0/data=!4m2!3m1!1s0x346e04f5ed099107:0xe990dc6fccf8352d",
     "visited": false,
     "id": "uv533",
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "kind": "かき氷・豆花",
     "icon": "🍧",
     "comment": "かき氷・豆花として気になってる。まだ行けてない",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "id": "classic-longshan",
@@ -6704,14 +6941,15 @@
     "district": "萬華",
     "lat": 25.0372759,
     "lng": 121.4998814,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "台北でいちばん有名なお寺のひとつ。お参りの雰囲気を味わえて、周辺の艋舺散策と組み合わせやすい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E5%B1%B1%E5%AF%BA",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-taipei101",
@@ -6724,14 +6962,15 @@
     "district": "信義",
     "lat": 25.0338352,
     "lng": 121.5644995,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "台北のランドマーク。展望台からの眺めが定番で、足元のモールも歩きやすい。カフェで一息ついたこともある。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97101",
     "visited": true,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-chiangkaishek",
@@ -6744,14 +6983,15 @@
     "district": "中正",
     "lat": 25.0345759,
     "lng": 121.5217812,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "白い門と青い屋根が目印の大きな記念館。広い広場で写真が撮りやすい、台北の定番スポット。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-sunyatsen",
@@ -6764,14 +7004,15 @@
     "district": "信義",
     "lat": 25.0399868,
     "lng": 121.5602911,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "信義エリアの広い公園に建つ記念館。101も近いので、散歩がてら寄れる。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9C%8B%E7%88%B6%E7%B4%80%E5%BF%B5%E9%A4%A8",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-npm",
@@ -6784,14 +7025,15 @@
     "district": "士林",
     "lat": 25.1015744,
     "lng": 121.5488623,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "中国の美術品を集めた世界的な博物館。市街から少し離れるので、時間に余裕のある日に。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-ximen",
@@ -6804,14 +7046,15 @@
     "district": "萬華",
     "lat": 25.0434703,
     "lng": 121.5071938,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "台北の原宿的な若者の街。服・雑貨・軽食が集まるので、ぶらぶら歩きに向く。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E9%96%80%E7%94%BA",
     "visited": true,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-yongkang",
@@ -6824,14 +7067,15 @@
     "district": "大安",
     "lat": 25.0324642,
     "lng": 121.5297302,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "小籠包やスイーツ、カフェが集まる人気の通り。スイーツをはしごしたくなる街。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B8%E5%BA%B7%E8%A1%97",
     "visited": true,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-xingtian",
@@ -6844,14 +7088,15 @@
     "district": "中山",
     "lat": 25.0630848,
     "lng": 121.5338448,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "地元の人の参拝が絶えないお寺。MRTの駅から近くて、台北観光の合間に立ち寄りやすい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%A1%8C%E5%A4%A9%E5%AE%AE",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-xiangshan",
@@ -6864,14 +7109,15 @@
     "district": "信義",
     "lat": 25.0329205,
     "lng": 121.5697687,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "短い登りで台北101と街を一望できる夜景の定番。歩きやすい靴で行きたい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%A1%E5%B1%B1",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-songshan",
@@ -6884,14 +7130,15 @@
     "district": "信義",
     "lat": 25.043703,
     "lng": 121.5607968,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "古いタバコ工場を生かした文化施設。展示・ショップ・カフェをゆったり巡れる。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E5%B1%B1%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-huashan",
@@ -6904,14 +7151,15 @@
     "district": "中正",
     "lat": 25.0446089,
     "lng": 121.5291829,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "古い酒工場跡のクリエイティブ拠点。雑貨店やカフェ、展示がまとまっている。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8F%AF%E5%B1%B11914%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-beitou",
@@ -6924,14 +7172,15 @@
     "district": "北投",
     "lat": 25.1380367,
     "lng": 121.5118723,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "新北投温泉の象徴的な湯けむりの池。温泉街の散策とあわせて回りたい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%8A%95%E5%9C%B0%E7%86%B1%E8%B0%B7",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-maokong",
@@ -6944,14 +7193,15 @@
     "district": "文山",
     "lat": 24.9960183,
     "lng": 121.576296,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "動物園駅から茶畑の山へ上がるロープウェイ。山上のお茶屋さんで景色を楽しめる。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%B2%93%E7%A9%BA%E7%BA%9C%E8%BB%8A%28%E5%8B%95%E7%89%A9%E5%9C%92%E7%AB%99%29",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-shilinres",
@@ -6964,14 +7214,15 @@
     "district": "士林",
     "lat": 25.0944545,
     "lng": 121.5283047,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "庭園が美しい歴史的な邸宅。士林夜市と合わせて行くと回りやすい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-xiahai",
@@ -6984,14 +7235,15 @@
     "district": "大同",
     "lat": 25.0556263,
     "lng": 121.5102099,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "縁結びで知られる小さなお寺。迪化街の散策のついでに寄ると、台北らしさを感じられる。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-bopiliao",
@@ -7004,14 +7256,15 @@
     "district": "萬華",
     "lat": 25.0368459,
     "lng": 121.5022679,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "昔の街並みを残した赤れんがの通り。龍山寺のすぐ近くで寄りやすい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%89%9D%E7%9A%AE%E5%AF%AE%E6%AD%B7%E5%8F%B2%E8%A1%97%E5%8D%80",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-jiufen",
@@ -7024,14 +7277,15 @@
     "district": "瑞芳",
     "lat": 25.1086153,
     "lng": 121.8444258,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "提灯が並ぶ坂の街。台北から日帰りの定番で、夕方のライトアップが人気。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E4%BB%BD%E8%80%81%E8%A1%97",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-amei",
@@ -7044,14 +7298,15 @@
     "district": "瑞芳",
     "lat": 25.1085348,
     "lng": 121.8436634,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "九份の上の方にあるお茶屋さん。並べば景色を見ながらお茶できる",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E5%A6%B9%E8%8C%B6%E6%A8%93",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-shifen",
@@ -7064,14 +7319,15 @@
     "district": "平溪",
     "lat": 25.0426089,
     "lng": 121.7766185,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "線路の上でランタンを飛ばせる街。雨でも楽しく、良い動画が撮れた。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E5%88%86%E8%80%81%E8%A1%97",
     "visited": true,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-shifenfall",
@@ -7084,14 +7340,15 @@
     "district": "平溪",
     "lat": 25.0489519,
     "lng": 121.7873146,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "十分老街から歩いて行ける滝。老街とセットで回ると、自然も楽しめて満足度が上がる。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E5%88%86%E7%80%91%E5%B8%83",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-houtong",
@@ -7104,14 +7361,15 @@
     "district": "瑞芳",
     "lat": 25.0871383,
     "lng": 121.8265722,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "ねこが多い元炭鉱の村。九份・十分とあわせた日帰りコースに入れやすい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91",
     "visited": true,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-jingtong",
@@ -7124,14 +7382,15 @@
     "district": "平溪",
     "lat": 25.02398,
     "lng": 121.72448,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "平溪線の終点にある木造駅舎の街。人が少なめで、のんびりレトロな雰囲気を味わえる。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8F%81%E6%A1%90%E8%80%81%E8%A1%97",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-tamsui",
@@ -7144,14 +7403,15 @@
     "district": "淡水",
     "lat": 25.1718359,
     "lng": 121.4377981,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "夕日と洋風の古い建物、川沿いの食べ歩きが好きな人向け。時間の限られた旅なら無理に行かなくていい",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-fisherman",
@@ -7164,14 +7424,15 @@
     "district": "淡水",
     "lat": 25.1834147,
     "lng": 121.4141855,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "夕日がきれいな海沿いの港。淡水老街とあわせて行き、橋のライトアップも見たい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B7%A1%E6%B0%B4%E6%BC%81%E4%BA%BA%E7%A2%BC%E9%A0%AD",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-yehliu",
@@ -7184,14 +7445,15 @@
     "district": "萬里",
     "lat": 25.2113474,
     "lng": 121.6963751,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "女王頭などの奇岩で有名な海岸。台北から日帰りで行ける自然スポット。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%87%8E%E6%9F%B3%E5%9C%B0%E8%B3%AA%E5%85%AC%E5%9C%92",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-goldmuseum",
@@ -7204,14 +7466,15 @@
     "district": "瑞芳",
     "lat": 25.1073798,
     "lng": 121.8577067,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "金瓜石の鉱山跡にある博物館。九份から近く、歴史を知るのにちょうどいい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%BB%83%E9%87%91%E5%8D%9A%E7%89%A9%E9%A4%A8",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-wulai",
@@ -7224,14 +7487,15 @@
     "district": "烏來",
     "lat": 24.86493,
     "lng": 121.55168,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "台北から近い温泉と山の街。原住民料理の店や滝の散策がセットで楽しめる。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E7%83%8F%E4%BE%86%E8%80%81%E8%A1%97",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-yingge",
@@ -7244,14 +7508,15 @@
     "district": "鶯歌",
     "lat": 24.9525706,
     "lng": 121.3495187,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "陶器の店が並ぶ街。器好きの友達へのお土産探しに、台北から足をのばして行ける。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%B6%AF%E6%AD%8C%E9%99%B6%E7%93%B7%E8%80%81%E8%A1%97",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-heping",
@@ -7264,14 +7529,15 @@
     "district": "中正",
     "lat": 25.1602959,
     "lng": 121.7695029,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "海岸の岩場と景色が楽しめる公園。基隆の夜市とあわせて行きやすい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E5%B9%B3%E5%B3%B6%E5%85%AC%E5%9C%92",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-sunmoon",
@@ -7284,14 +7550,15 @@
     "district": "魚池",
     "lat": 23.8665198,
     "lng": 120.9113374,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "台湾最大級の湖。湖畔の散策やサイクリングが楽しめる、中部の定番観光地。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%88%E6%BD%AD",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-tainanconf",
@@ -7304,14 +7571,15 @@
     "district": "中西",
     "lat": 22.9903049,
     "lng": 120.2042518,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "台湾で最初に建てられた孔子廟とされる。台南の街歩きの合間に寄れる。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8D%97%E5%AD%94%E5%BB%9F",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-anping",
@@ -7324,14 +7592,15 @@
     "district": "安平",
     "lat": 23.0016115,
     "lng": 120.1605683,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "オランダ統治時代の城跡。安平老街と一緒に回れるので、台南の半日コースに入れやすい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%89%E5%B9%B3%E5%8F%A4%E5%A0%A1",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-lotus",
@@ -7344,14 +7613,15 @@
     "district": "左營",
     "lat": 22.6838369,
     "lng": 120.2964465,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "龍虎塔などカラフルな建物が並ぶ湖。高雄の定番観光地で、散歩気分でゆっくり回れる。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%93%AE%E6%B1%A0%E6%BD%AD",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-formosa",
@@ -7386,14 +7656,15 @@
     "district": "秀林",
     "lat": 24.155504,
     "lng": 121.6216294,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "大理石の渓谷が続く国家公園。レンタカーやツアーでの観光が一般的。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%AA%E9%AD%AF%E9%96%A3%E7%89%8C%E6%A8%93",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-qixingtan",
@@ -7406,14 +7677,15 @@
     "district": "新城",
     "lat": 24.0384359,
     "lng": 121.6242035,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "丸い小石の浜と太平洋が広がる海岸。花蓮市内から近く、のんびり景色を眺めるのに向く。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%83%E6%98%9F%E6%BD%AD%E9%A2%A8%E6%99%AF%E5%8D%80",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-shilinnight",
@@ -7426,7 +7698,7 @@
     "district": "士林",
     "lat": 25.0883482,
     "lng": 121.5251017,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "台北最大級の夜市。屋台グルメやゲームがそろい、初めての人にもおすすめ。",
     "memo": "",
@@ -7434,7 +7706,8 @@
     "visited": false,
     "classic": true,
     "story": "夜市のご飯は、個人的には士林が一番美味しいと思う。観光客向けに整っていて値段は高めだけど、初めての夜市にはいい",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-ningxia",
@@ -7447,14 +7720,15 @@
     "district": "大同",
     "lat": 25.0561876,
     "lng": 121.515222,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "小吃が充実した食べ歩き向けの夜市。通りが短く回りやすいので、軽く食べ歩きしたい日に。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%A7%E5%A4%8F%E5%A4%9C%E5%B8%82",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-shida",
@@ -7467,14 +7741,15 @@
     "district": "大安",
     "lat": 25.0241559,
     "lng": 121.529142,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "師範大学近くの路地にある夜市。学生街らしいカジュアルな店が並ぶ。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B8%AB%E5%A4%A7%E5%A4%9C%E5%B8%82",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-tonghua",
@@ -7487,14 +7762,15 @@
     "district": "大安",
     "lat": 25.0298349,
     "lng": 121.5556739,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "地元の人にも人気の夜市。101から近く、観光客が少なめで歩きやすい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%A8%E6%B1%9F%E8%A1%97%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82%28%E9%80%9A%E5%8C%96%E8%A1%97%E5%A4%9C%E5%B8%82%29",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-nanjichang",
@@ -7507,14 +7783,15 @@
     "district": "中正",
     "lat": 25.0285116,
     "lng": 121.5060228,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "地元色が強い夜市。にぎやかな雰囲気の中で、小吃を食べ歩きしたい人に向く。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%A9%9F%E5%A0%B4%E5%A4%9C%E5%B8%82",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "classic-huaxi",
@@ -7527,14 +7804,15 @@
     "district": "萬華",
     "lat": 25.0383906,
     "lng": 121.4984114,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "comment": "龍山寺に近い観光夜市。名物の屋台が並ぶので、お参りのあとの食事にちょうどいい。",
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8F%AF%E8%A5%BF%E8%A1%97%E5%A4%9C%E5%B8%82",
     "visited": false,
     "classic": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "arc-001",
@@ -7548,7 +7826,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=欣葉台菜+創始店+台北",
     "visited": false,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "kind": "台湾料理",
     "icon": "🥢",
@@ -7557,7 +7835,8 @@
     "fav": false,
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "arc-002",
@@ -7571,7 +7850,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=人和園餐廳+台北",
     "visited": false,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "kind": "中華料理",
     "icon": "🥡",
@@ -7580,7 +7859,8 @@
     "fav": false,
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "arc-003",
@@ -7617,7 +7897,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=京鼎樓+台北",
     "visited": false,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "kind": "小籠包・点心",
     "icon": "🥟",
@@ -7626,7 +7906,8 @@
     "fav": false,
     "dishes": [
       "xiaolongbao"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "arc-006",
@@ -7640,7 +7921,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=食香園素食館+台大+台北",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "kind": "台湾料理",
     "icon": "🥢",
@@ -7649,7 +7930,8 @@
     "fav": false,
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "id": "arc-007",
@@ -7663,7 +7945,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=台大+第一學生活動中心+台北",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "kind": "台湾料理",
     "icon": "🥢",
@@ -7672,7 +7954,8 @@
     "fav": true,
     "dishes": [
       "buffet"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "id": "arc-008",
@@ -7686,7 +7969,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=女九餐廳+台大+台北",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "kind": "台湾料理",
     "icon": "🥢",
@@ -7695,7 +7978,8 @@
     "fav": false,
     "dishes": [
       "buffet"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "id": "arc-009",
@@ -7709,7 +7993,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=50嵐+台北",
     "visited": true,
-    "stars": 4,
+    "stars": null,
     "stars_provisional": true,
     "kind": "タピオカ",
     "icon": "🧋",
@@ -7719,7 +8003,8 @@
     "dishes": [
       "tapioca",
       "milktea"
-    ]
+    ],
+    "sort_hint": 4
   },
   {
     "id": "arc-010",
@@ -7733,14 +8018,15 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/search/?api=1&query=臺大總圖書館+台北",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "kind": "その他",
     "icon": "📍",
     "comment": "個人用の席で充電もでき、地下の自習室は24時間開放",
     "story": "外観が立派で中も新しく清潔。2階には充電できる個人席があり、地下は24時間開いている自習室。留学中の第二の家だった。",
     "fav": true,
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "name": "士林豪大大鶏排基河店",
@@ -8022,7 +8308,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E5%8F%A4%E4%BA%AD%E6%B0%B4%E6%9E%9C%E5%90%A7/data=!4m2!3m1!1s0x3442a99a9ba68777:0xadec45c719eeb6f5",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "友達が見つけた、ぶどうジュースが絶品のお店。気になってる・まだ行けてない",
@@ -8030,7 +8316,8 @@
     "icon": "🧋",
     "dishes": [
       "fruittea"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv011",
@@ -8043,7 +8330,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E6%B0%B4%E5%B7%B7%E8%8C%B6%E5%BC%84+%E5%8F%B0%E5%8C%97%E9%95%B7%E5%AE%89%E5%BA%97/data=!4m2!3m1!1s0x3442a96c4cb3cce5:0x896f6583c4ee1b75",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "タピオカのお店として気になってる・まだ行けてない（長安店）",
@@ -8051,7 +8338,8 @@
     "icon": "🧋",
     "dishes": [
       "tapioca"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv012",
@@ -8064,7 +8352,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E7%8F%8D%E7%85%AE%E4%B8%B9+%E5%8F%B0%E5%8C%97%E6%B8%88%E5%8D%97%E5%BA%97/data=!4m2!3m1!1s0x3442a9bd3140ee9f:0xeaa45c4717d6492b",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "タピオカのお店として気になってる・まだ行けてない（済南店）",
@@ -8072,7 +8360,8 @@
     "icon": "🧋",
     "dishes": [
       "tapioca"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv112",
@@ -8085,13 +8374,14 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E5%A4%A7%E7%9B%97%E9%99%B3%E8%8C%B6%E9%A3%B2%EF%BC%88%E5%89%B5%E5%A7%8B%E5%BA%97%EF%BC%89/data=!4m2!3m1!1s0x3442a915ee744b0f:0xf50288a57a60f59",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "大同",
     "comment": "大稲埕にある、老舗の茶商の茶葉を使ったドリンク店。気になってる・まだ行けてない",
     "kind": "お茶・茶藝館",
     "icon": "🍵",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "id": "uv153",
@@ -8104,7 +8394,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E7%8F%8D%E7%85%AE%E4%B8%B9%EF%BC%88%E5%A4%A7%E5%8C%97%E5%BA%97%EF%BC%89/data=!4m2!3m1!1s0x3442aea534c10c05:0x117208e1878977ce",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "士林",
     "comment": "行列ができるタピオカミルク専門店。気になってる・まだ行けてない",
@@ -8112,7 +8402,8 @@
     "icon": "🧋",
     "dishes": [
       "tapioca"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv173",
@@ -8125,7 +8416,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/John's+Tea+Company/data=!4m2!3m1!1s0x3442abdb84151a29:0x98f978cc5ed8e7ad",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "comment": "友達に教えてもらったミルクティーのお店。いつか行きたい・まだ行けてない",
@@ -8133,7 +8424,8 @@
     "icon": "🍵",
     "dishes": [
       "milktea"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv239",
@@ -8146,7 +8438,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/Dejeng+Oolong+Tea+%23TWTC+Project/data=!4m2!3m1!1s0x3442ab10c1d9cde5:0xbcfd05651cc3c89e",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "comment": "烏龍茶がいちばん美味しいと教えてもらったお店。気になってる・まだ行けてない",
@@ -8154,7 +8446,8 @@
     "icon": "🍵",
     "dishes": [
       "oolong"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv240",
@@ -8167,7 +8460,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/Mr.Wish+%E5%8F%B0%E5%8C%97%E7%A7%91%E6%8A%80%E5%A4%A7%E6%A5%BC/data=!4m2!3m1!1s0x3442ab61ade8e309:0x47f6f4d1a5fd19f1",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "comment": "タピオカのお店として気になってる・まだ行けてない",
@@ -8175,7 +8468,8 @@
     "icon": "🧋",
     "dishes": [
       "tapioca"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv266",
@@ -8188,7 +8482,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/Kenting+Egg+%E3%84%89+%E3%84%A8+%E3%84%9E+milk/data=!4m2!3m1!1s0x3442a98b7610d499:0x2d9330768f8abb5d",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "友達がよく勧めてくれるタピオカミルクの店。公館でいちばん美味しいという説。気になってる・まだ行けてない",
@@ -8196,7 +8490,8 @@
     "icon": "🧋",
     "dishes": [
       "tapioca"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv267",
@@ -8209,7 +8504,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/Spade+Tea+Gongguan/data=!4m2!3m1!1s0x3442a98ac9d1a837:0xd35ecb31351e284",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "友達に勧められて通ってる店。いつも經典のミルクティーを頼む。ミルクが4種類あるから選ぶのが楽しい",
@@ -8217,7 +8512,8 @@
     "icon": "🧋",
     "dishes": [
       "milktea"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv268",
@@ -8230,7 +8526,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E4%B9%9D%E5%93%81%E5%B7%9D/data=!4m2!3m1!1s0x3442a98baaaaaaab:0x4734d63d4b97b161",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "タピオカのお店として気になってる・まだ行けてない",
@@ -8238,7 +8534,8 @@
     "icon": "🧋",
     "dishes": [
       "tapioca"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv269",
@@ -8251,7 +8548,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E5%A4%A9%E4%B8%8B%E5%B8%83%E6%AD%A6%E6%97%A5%E6%9C%88%E6%BD%AD%E7%B4%85%E8%8C%B6/data=!4m2!3m1!1s0x3442a98578d858b7:0x67da3483baa7a06e",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "師範大の近くの、友達おすすめのタピオカ店。気になってる・まだ行けてない",
@@ -8259,7 +8556,8 @@
     "icon": "🧋",
     "dishes": [
       "tapioca"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv270",
@@ -8272,7 +8570,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E5%B7%B4%E4%BC%AFQ%E5%A5%B6+Bubble+tea+%E9%BB%92%E7%B3%96%E7%8F%8D%E7%8F%A0%E7%89%9B%E5%A5%B6%E5%B0%82%E5%A3%B2%E5%BA%97/data=!4m2!3m1!1s0x3442a98b99b25541:0x92d785fc71235df6",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "黒糖タピオカミルクの専門店。今いちばん行ってみたいドリンク店。まだ行けてない",
@@ -8280,7 +8578,8 @@
     "icon": "🧋",
     "dishes": [
       "tapioca"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv306",
@@ -8292,14 +8591,15 @@
     "lng": 121.596594,
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E9%82%80%E6%9C%88%E8%8C%B6%E5%9D%8A/data=!4m2!3m1!1s0x346800251ed5e519:0x4eec80aa1f809887",
-    "visited": false,
-    "stars": 2,
-    "stars_provisional": true,
+    "visited": true,
+    "stars": 4,
+    "stars_provisional": false,
     "district": "文山・木柵",
-    "comment": "猫空でいちばん有名なティーハウスと聞いて、気になってる・まだ行けてない",
+    "comment": "値段は高めだけど、台湾らしいお茶の異世界に来た感じがある。ジブリっぽい雰囲気が好きな人に",
     "kind": "お茶・茶藝館",
     "icon": "🍵",
-    "dishes": []
+    "dishes": [],
+    "story": "茶畑の中の茶藝館で、ジブリの世界に入ったような空気。値段は高めなので★5とまでは言えないけど、行く価値はある"
   },
   {
     "id": "uv534",
@@ -8312,7 +8612,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E8%80%81%E6%B1%9F%E7%B4%85%E8%8C%B6%E7%89%9B%E5%A5%B6+%E5%8D%97%E5%8F%B0%E5%BA%97/data=!4m2!3m1!1s0x346e04899e313b83:0x7bf3d94bd6c8c753",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "友達が美味しいと言っていた紅茶ミルクの店。気になってる・まだ行けてない",
@@ -8320,7 +8620,8 @@
     "icon": "🍵",
     "dishes": [
       "milktea"
-    ]
+    ],
+    "sort_hint": 2
   },
   {
     "id": "uv446",
@@ -8333,13 +8634,14 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E6%9E%97%E5%AE%B6%E8%8C%82%E5%AD%90%E7%99%BD%E7%B3%96%E7%B2%BF%E8%95%83%E8%96%AF%E6%A4%AA%EF%BC%88%E5%8E%9F%E5%9B%BD%E8%8F%AF%E8%A1%97%E5%8F%A3%EF%BC%89/data=!4m2!3m1!1s0x346e767b331a7529:0x14eafbebfbd43dc3",
     "visited": false,
-    "stars": 2,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "台南の白糖粿・蕃薯椪のお店。友達のおすすめで気になってる・まだ行けてない",
     "kind": "ケーキ・甘いもの",
     "icon": "🍰",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 2
   },
   {
     "id": "uv015",
@@ -8352,7 +8654,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/5%2F6%E5%BA%97%E4%BC%91+%E5%93%81%E9%83%BD%E4%B8%B2%E7%84%BC+%E6%B0%B8%E5%92%8C/data=!4m2!3m1!1s0x3442a9966a256e75:0xb2199d3a02b79068",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "友達と行った美味しい串焼き屋さん。40元のお肉がいちばん美味しかった",
@@ -8360,7 +8662,8 @@
     "icon": "🍢",
     "dishes": [
       "skewer"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv019",
@@ -8373,7 +8676,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E8%B1%8A%E7%9B%9B%E9%A3%9F%E5%A0%82/data=!4m2!3m1!1s0x3442a98251c2bff7:0x90a26aa0c73c2ca2",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "初めて現地の友達とご飯を食べた店。美味しかった",
@@ -8381,7 +8684,8 @@
     "icon": "🥢",
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv020",
@@ -8394,7 +8698,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E5%A5%BD%E5%85%AC%E9%81%93%E9%87%91%E9%9B%9E%E5%9C%92/data=!4m2!3m1!1s0x3442a983bdceced9:0xacb066f93b180bd2",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "安くて美味しい食堂。母と行ったけど、味はそこそこだった",
@@ -8402,7 +8706,8 @@
     "icon": "🥢",
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv032",
@@ -8415,7 +8720,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E6%B0%B8%E5%BA%B7%E7%89%9B%E8%82%89%E9%BA%B5/data=!4m2!3m1!1s0x3442a982f7561781:0x1d0cff4ca69a3838",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "留学の最初に友達や他の留学生と出会った、評価件数の多い有名な牛肉麺の店",
@@ -8423,7 +8728,8 @@
     "icon": "🍜",
     "dishes": [
       "niurou"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv038",
@@ -8436,13 +8742,14 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/MITTY+-+%E5%8F%A4%E8%91%97+%E4%BA%8C%E6%89%8B+%E9%81%B8%E7%89%A9+%E6%9C%8D%E9%A3%BE%E5%BA%97+vintage+used+select/data=!4m2!3m1!1s0x3442a99145c384c5:0xdaa3e667dd16c332",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "友達と行った古着屋さん。見るだけでも楽しいよ",
     "kind": "市場・問屋",
     "icon": "🛍️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "uv055",
@@ -8455,7 +8762,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E5%BE%A1%E7%89%9B%E6%AE%BF%E9%BA%B5%E9%A3%9F%E9%8D%8B%E7%89%A9(%E6%9D%B1%E9%96%80%E5%BA%97)/data=!4m2!3m1!1s0x3442a982831a3d27:0xbd99b0d76cc28fd",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "台北駅・中正",
     "comment": "友達と食べに行った牛肉麺。刺身っぽい牛肉が食べられるいい店だった",
@@ -8463,7 +8770,8 @@
     "icon": "🍜",
     "dishes": [
       "niurou"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv086",
@@ -8476,7 +8784,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E6%9D%BE%E6%B1%9F%E8%87%AA%E5%8A%A9%E7%9F%B3%E9%A0%AD%E7%81%AB%E9%8D%8B%E5%9F%8E/data=!4m2!3m1!1s0x3442a959109c87fb:0x6267b1e03e0b3f94",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "みんなで行って楽しかった食べ放題の火鍋。システムも面白い",
@@ -8484,7 +8792,8 @@
     "icon": "🍲",
     "dishes": [
       "huoguo"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv094",
@@ -8497,7 +8806,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/Ah-ren+Fried+Rice/data=!4m2!3m1!1s0x3442a9497396caf1:0x93d2d5a866d16d66",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "孔子廟の近くの炒飯屋さん。友達と食べに行って、間違いなく美味しかった",
@@ -8505,7 +8814,8 @@
     "icon": "🥢",
     "dishes": [
       "chaofan"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv104",
@@ -8518,7 +8828,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E7%9C%9F%E5%89%A3%E6%8B%89%E9%9D%A2/data=!4m2!3m1!1s0x3442a95c6fea26cb:0xdc49ff780673b6fa",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中山",
     "comment": "師範大の近くのラーメン屋さん。友達と行って、やっぱり間違いなく美味しかった",
@@ -8526,7 +8836,8 @@
     "icon": "🍜",
     "dishes": [
       "ramen"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv183",
@@ -8539,7 +8850,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E6%AD%A3%E5%A5%BD%E9%AE%AE%E8%82%89%E5%B0%8F%E9%BE%8D%E6%B9%AF%E5%8C%85/data=!4m2!3m1!1s0x3442abcb6de6c3df:0x2ba1675f1a66a789",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "大安",
     "comment": "ちゃんと美味しかった小籠包のお店",
@@ -8547,7 +8858,8 @@
     "icon": "🥟",
     "dishes": [
       "xiaolongbao"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv255",
@@ -8560,7 +8872,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E5%8F%8C%E6%9C%88%E9%A3%9F%E5%93%81%E7%A4%BE+%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92%E5%BA%97/data=!4m2!3m1!1s0x3442ab66e17daa15:0xcf771560ce9113f3",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "南港・內湖",
     "comment": "友達を連れて行った美味しい店。高すぎず、安定して美味しく楽しめる",
@@ -8568,7 +8880,8 @@
     "icon": "🥢",
     "dishes": [
       "taiwanese"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv262",
@@ -8581,13 +8894,14 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/JJ's+POKE+%26+CAFE+%E9%AE%AE%E9%AD%9A%E6%B2%99%E6%8B%89%E9%A3%AF/data=!4m2!3m1!1s0x3442a9fee28c48ad:0x2aafd72c56f19717",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "友達がよく食べに行く、ハワイ風の刺身ごはん（ポケ）の店。魚が食べたくなったら間違いない",
     "kind": "洋食",
     "icon": "🍝",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "uv276",
@@ -8600,7 +8914,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E6%B0%B4%E6%BA%90%E9%A3%9F%E5%9D%8A%E4%B8%8D%E4%B8%80%E6%A7%98%E7%82%92%E9%A3%AF/data=!4m2!3m1!1s0x3442a98aef2ef8e3:0x61faf7737ba34348",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "友達と食べに行った、創作チャーハンの店。美味しくて、最後の思い出になった",
@@ -8608,7 +8922,8 @@
     "icon": "🥢",
     "dishes": [
       "chaofan"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv296",
@@ -8621,13 +8936,14 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/YU+POK%C3%89/data=!4m2!3m1!1s0x3442a98da945d551:0x97b04f452bb8238b",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "公館・台大",
     "comment": "公館の近くのポケ屋さん。ちゃんと美味しくて、野菜も取れる",
     "kind": "洋食",
     "icon": "🍝",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "uv353",
@@ -8640,7 +8956,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E9%BA%B5%E5%A4%A7%E5%BB%9A%E2%80%94%E5%9B%9B%E5%B9%B3%E5%BA%97/data=!4m2!3m1!1s0x3442a9deaa4ab375:0xe777a62ea380055c",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "中和・永和",
     "comment": "牛肉麺を1杯頼むと豆花が無限に付いてくる店。味は普通だけど、コンセプトが面白くて最高",
@@ -8649,7 +8965,8 @@
     "dishes": [
       "niurou",
       "douhua"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv408",
@@ -8662,7 +8979,7 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E4%B8%B8%E5%8B%9D%E5%92%96%E5%93%A9%E6%B4%8B%E9%A3%9F/data=!4m2!3m1!1s0x34693d69226bbc7f:0xb00812a8995e9397",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "カレーを頼むと、店の飲み物が全部飲み放題になる洋食屋さん",
@@ -8670,7 +8987,8 @@
     "icon": "🍝",
     "dishes": [
       "curry"
-    ]
+    ],
+    "sort_hint": 3
   },
   {
     "id": "uv420",
@@ -8683,13 +9001,14 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E9%AB%98%E7%BE%8E%E6%B9%BF%E5%9C%B0/data=!4m2!3m1!1s0x3469133c166c6143:0x8677d74a6115be29",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "日台旅行で行った湿地。普段は湿地に行こうってならないから、旅行で行くのがいい",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   },
   {
     "id": "uv469",
@@ -8702,12 +9021,13 @@
     "memo": "",
     "gmaps_url": "https://www.google.com/maps/place/%E7%A5%9E%E8%BE%B2%E8%A1%97/data=!4m2!3m1!1s0x346e7666805acba9:0x11e6c25a4823501a",
     "visited": true,
-    "stars": 3,
+    "stars": null,
     "stars_provisional": true,
     "district": "",
     "comment": "台南の神農街。歩いて写真を撮った",
     "kind": "老街・街歩き",
     "icon": "🏮",
-    "dishes": []
+    "dishes": [],
+    "sort_hint": 3
   }
 ]
