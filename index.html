@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
-<link rel="stylesheet" href="style.css?v=202612050130">
+<link rel="stylesheet" href="style.css?v=202612061530">
 </head>
 <body>
 <header class="top">
@@ -43,6 +43,7 @@
 
 <main>
   <div id="state" class="state" hidden></div>
+  <div id="feat-strip" class="feat-strip" hidden></div>
   <ul id="list" class="list"></ul>
   <div id="map" class="map" hidden></div>
   <section id="search" class="search" hidden aria-label="さがす">
@@ -62,6 +63,7 @@
   </div>
   <section id="eat" class="eat" hidden aria-label="食べたいもので選ぶ"></section>
   <div id="guide" class="guide" hidden></div>
+  <section id="feature" class="feature" hidden aria-label="特集"></section>
 </main>
 
 <aside id="spot-story" class="spot-story" hidden aria-live="polite">
@@ -85,6 +87,6 @@
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js"></script>
-<script src="app.js?v=202612050130"></script>
+<script src="app.js?v=202612061530"></script>
 </body>
 </html>
