@@ -400,3 +400,37 @@ main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column;mi
 }
 @media (min-width:900px){.feature>.e-back{display:flex;width:100%}}
 .f-photos .fc-l{display:inline-block;color:var(--tea);font-size:var(--t0);text-underline-offset:3px}
+
+/* ---------- 写真（料理タイル・店カードのサムネ・店と料理の写真帯） ---------- */
+.e-tile.has-ph{justify-content:flex-start;gap:var(--s1);padding:0 0 var(--s3);border-bottom:0}
+.e-ph{display:block;width:100%;aspect-ratio:4/3;background:var(--paper2);overflow:hidden;border-radius:var(--r);margin-bottom:var(--s1)}
+.e-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.e-tile.has-ph .e-nm{padding:0 var(--s1)}
+.e-grid:has(.has-ph){gap:var(--s2) var(--s3)}
+.card.has-ph{grid-template-columns:40px 1fr 96px}
+.thumb{position:relative;width:96px;height:96px;border-radius:var(--r);overflow:hidden;background:var(--paper2);align-self:start}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.thumb-tag{position:absolute;left:0;right:0;bottom:0;padding:1px var(--s1);font-size:10px;line-height:1.5;font-weight:600;color:var(--white);background:rgba(30,38,34,.72);text-align:center}
+.ph-wrap{position:relative;margin:0 0 var(--s3)}
+.ph-strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ph-strip::-webkit-scrollbar{display:none}
+.ph-fig{flex:none;width:100%;margin:0;scroll-snap-align:start}
+.ph-fig img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--paper2)}
+.ph-cap{padding:var(--s2) 0 0;line-height:1.5;overflow-wrap:anywhere}
+.ph-c{display:block;font-family:var(--serif);font-weight:600;font-size:var(--t1)}
+.ph-m{display:block;font-size:var(--t0);color:var(--sub)}
+.ph-l{display:flex;flex-wrap:wrap;gap:0 var(--s4)}
+.ph-a{display:inline-flex;align-items:center;min-height:44px;font-size:var(--t0);color:var(--tea);text-decoration:underline;text-underline-offset:3px}
+span.ph-a{color:var(--sub);text-decoration:none}
+.ph-n{position:absolute;left:var(--s2);top:var(--s2);padding:0 var(--s2);font-size:var(--t0);line-height:1.8;font-weight:600;color:var(--white);background:rgba(30,38,34,.72);border-radius:var(--s1);pointer-events:none}
+.eat>.ph-wrap{margin-top:var(--s1)}
+.sheet.has-ph{padding-top:0}
+.sheet.has-ph:before{display:none}
+.sheet.has-ph .ph-wrap{margin:0 calc(-1 * var(--s4)) var(--s2)}
+.sheet.has-ph .ph-cap{padding:var(--s2) var(--s4) 0}
+.sheet.has-ph .ph-fig img{border-radius:var(--s3) var(--s3) 0 0}
+.sheet.has-ph .sheet-close{background:rgba(251,248,241,.92);border-radius:50%;top:var(--s2);right:var(--s2);width:44px;height:44px;z-index:2}
+@media (min-width:900px){
+  .sheet.has-ph .ph-fig img{border-radius:var(--s3) var(--s3) 0 0}
+  .eat>.ph-wrap{max-width:560px}
+}

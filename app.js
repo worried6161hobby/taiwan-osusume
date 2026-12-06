@@ -318,6 +318,73 @@
     e.appendChild(document.createTextNode(text));
     return e;
   }
+  // ---------- 写真（data の photos。サムネイルは src の .jpg → -s.jpg、無ければ src） ----------
+  function photosOf(o) {
+    return Array.isArray(o && o.photos) ? o.photos.filter(function (x) { return x && typeof x.src === 'string' && x.src; }) : [];
+  }
+  function thumbUrl(x) { return /\.jpe?g$/i.test(x.src) ? x.src.replace(/\.jpe?g$/i, '-s.jpg') : x.src; }
+  function httpUrl(u) { return typeof u === 'string' && /^https?:\/\//i.test(u); }
+  // thumb=true: 320px 版（4:3 の 320×240）／ false: 800px 版（800×600）。サムネが無ければ src に戻す
+  function photoImg(x, thumb, alt) {
+    var im = el('img');
+    im.width = thumb ? 320 : 800; im.height = thumb ? 240 : 600;
+    im.loading = 'lazy'; im.decoding = 'async';
+    im.alt = alt || '';
+    if (thumb) im.onerror = function () { im.onerror = null; im.src = x.src; };
+    im.src = thumb ? thumbUrl(x) : x.src;
+    return im;
+  }
+  // 店の写真 → 無ければ主な料理 dishes[0] の写真（dish: true）
+  function placePhoto(p) {
+    var a = photosOf(p)[0];
+    if (a) return { ph: a, dish: false };
+    var d = Array.isArray(p.dishes) && p.dishes.length ? dishById(p.dishes[0]) : null;
+    var b = photosOf(d)[0];
+    return b ? { ph: b, dish: true } : null;
+  }
+  // 横にスワイプする写真の帯。各写真の下に 作者・ライセンス・元ページ
+  function photoStrip(list, label) {
+    var wrap = el('div', 'ph-wrap');
+    var strip = el('div', 'ph-strip');
+    strip.setAttribute('role', 'group');
+    strip.setAttribute('aria-label', label || '写真');
+    strip.tabIndex = 0;
+    list.forEach(function (x) {
+      var fig = el('figure', 'ph-fig');
+      fig.appendChild(photoImg(x, false, x.caption || ''));
+      var fc = el('figcaption', 'ph-cap');
+      if (x.caption) fc.appendChild(el('span', 'ph-c', x.caption));
+      var cr = el('span', 'ph-m');
+      cr.appendChild(document.createTextNode(x.credit || ''));
+      fc.appendChild(cr);
+      var links = el('span', 'ph-l');
+      if (x.license) {
+        var la = el(httpUrl(x.license_url) ? 'a' : 'span', 'ph-a', x.license);
+        if (httpUrl(x.license_url)) { la.href = x.license_url; la.target = '_blank'; la.rel = 'noopener'; }
+        links.appendChild(la);
+      }
+      if (httpUrl(x.source_url)) {
+        var sa = el('a', 'ph-a', '元ページ');
+        sa.href = x.source_url; sa.target = '_blank'; sa.rel = 'noopener';
+        links.appendChild(sa);
+      }
+      if (links.childNodes.length) fc.appendChild(links);
+      fig.appendChild(fc);
+      strip.appendChild(fig);
+    });
+    wrap.appendChild(strip);
+    if (list.length > 1) {
+      var cnt = el('span', 'ph-n', '1 / ' + list.length);
+      cnt.setAttribute('aria-hidden', 'true');
+      wrap.appendChild(cnt);
+      strip.addEventListener('scroll', function () {
+        var i = Math.round(strip.scrollLeft / Math.max(1, strip.clientWidth));
+        cnt.textContent = (Math.min(list.length - 1, Math.max(0, i)) + 1) + ' / ' + list.length;
+      }, { passive: true });
+    }
+    return wrap;
+  }
+
   // detail=false: 一覧用（短く。押すとシート）／ detail=true: シート用（全部）
   function cardBody(p, withMapBtn, rank, detail) {
     var body = el('div', 'body');
@@ -402,6 +469,14 @@
     var li = el(tag || 'li', 'card ' + (hasStar(p) ? starCls(p.stars) : 's0'));
     li.appendChild(rateEl(p));
     li.appendChild(cardBody(p, withMapBtn, rank, detail));
+    var pp = detail ? null : placePhoto(p);
+    if (pp) {
+      li.classList.add('has-ph');
+      var th = el('div', 'thumb');
+      th.appendChild(photoImg(pp.ph, true, ''));
+      if (pp.dish) th.appendChild(el('span', 'thumb-tag', '料理の写真'));
+      li.appendChild(th);
+    }
     if (!detail) li.onclick = function () { openSheet(p, true); };
     return li;
   }
@@ -714,6 +789,9 @@
   function openSheet(p, withMap) {
     var b = $('sheet-body');
     b.textContent = '';
+    var sp = photosOf(p);
+    $('sheet').classList.toggle('has-ph', sp.length > 0);
+    if (sp.length) b.appendChild(photoStrip(sp, p.name + 'の写真'));
     b.appendChild(cardEl(p, !!withMap && !mapShown(), 0, 'div', true));
     $('sheet').hidden = false;
     $('sheet').scrollTop = 0;
@@ -814,6 +892,13 @@
         var grid = el('div', 'e-grid');
         groups[g].forEach(function (x) {
           var b = el('button', 'e-tile');
+          var xp = photosOf(x)[0];
+          if (xp) {
+            b.classList.add('has-ph');
+            var tf = el('span', 'e-ph');
+            tf.appendChild(photoImg(xp, true, ''));
+            b.appendChild(tf);
+          }
           b.appendChild(el('span', 'e-nm', x.name));
           if (x.name_zh && x.name_zh !== x.name) { var xz = el('span', 'e-zh', x.name_zh); xz.lang = 'zh-Hant'; b.appendChild(xz); }
           b.onclick = function () { location.hash = '#eat=' + encodeURIComponent(x.id); };
@@ -826,6 +911,8 @@
     var back = el('button', 'e-back'); back.appendChild(ic('arrow-left')); back.appendChild(document.createTextNode('食べたいもの一覧'));
     back.onclick = function () { location.hash = '#eat'; };
     box.appendChild(back);
+    var dp = photosOf(d);
+    if (dp.length) box.appendChild(photoStrip(dp, d.name + 'の写真'));
     var h = el('div', 'e-head');
     var ht = el('div');
     ht.appendChild(el('div', 'e-title', d.name));
@@ -1473,6 +1560,7 @@
       $('btn-guide').hidden = !guideData && !featIndex.length;
       $('btn-eat').hidden = !dishes.length;
       buildMetro();
+      if (state.all.length && state.view === 'list' && dishes.some(function (d) { return photosOf(d).length; })) render(false);
     });
     load().then(function (d) {
       var sample = d._sample;
