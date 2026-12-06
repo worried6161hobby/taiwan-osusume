@@ -1112,6 +1112,74 @@
     d.appendChild(a);
     return d;
   }
+  // ---------- 特集 type: phrases（旅行中国語） ----------
+  var tts = { voice: null, btns: [], bound: false, playing: null };
+  function pickVoice() {
+    if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return null;
+    var vs = window.speechSynthesis.getVoices() || [];
+    function lg(v) { return String(v.lang || '').replace('_', '-').toLowerCase(); }
+    return vs.filter(function (v) { return lg(v) === 'zh-tw'; })[0] ||
+      vs.filter(function (v) { return /^zh-(hk|hant)/.test(lg(v)); })[0] ||
+      vs.filter(function (v) { return /^zh/.test(lg(v)); })[0] || null;
+  }
+  function ttsRefresh() {
+    tts.voice = pickVoice();
+    tts.btns.forEach(function (b) { b.hidden = !tts.voice; });
+  }
+  // iOS Safari は声の一覧が遅れて届く。voiceschanged と数回の再確認で待つ
+  function ttsInit() {
+    if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
+    if (!tts.bound) {
+      tts.bound = true;
+      try { window.speechSynthesis.addEventListener('voiceschanged', ttsRefresh); } catch (e) {}
+    }
+    ttsRefresh();
+    var n = 0;
+    (function poll() { if (tts.voice || n++ > 8) return; setTimeout(function () { ttsRefresh(); poll(); }, 500); })();
+  }
+  function speak(text, btn) {
+    if (!tts.voice) return;
+    var ss = window.speechSynthesis;
+    ss.cancel();
+    if (tts.playing) tts.playing.classList.remove('on');
+    var u = new SpeechSynthesisUtterance(text);
+    u.voice = tts.voice; u.lang = tts.voice.lang; u.rate = 0.85;
+    u.onend = u.onerror = function () { btn.classList.remove('on'); if (tts.playing === btn) tts.playing = null; };
+    btn.classList.add('on'); tts.playing = btn;
+    ss.speak(u);
+  }
+  function renderPhrases(box, f) {
+    tts.btns = [];
+    if (window.speechSynthesis) try { window.speechSynthesis.cancel(); } catch (e) {}
+    (f.sections || []).forEach(function (sec, i) {
+      var d = el('details', 'f-sec');
+      if (i === 0) d.open = true;
+      d.appendChild(el('summary', null, sec.title));
+      var ul = el('ul', 'ph-list');
+      (sec.phrases || []).forEach(function (p) {
+        if (!p || !p.zh) return;
+        var li = el('li', 'ph');
+        var z = el('div', 'ph-zh', p.zh); z.lang = 'zh-Hant';
+        li.appendChild(z);
+        var b = el('button', 'ph-play');
+        b.type = 'button'; b.hidden = !tts.voice;
+        b.setAttribute('aria-label', '読み上げ: ' + p.zh);
+        b.appendChild(ic('volume-2'));
+        b.onclick = function () { speak(p.zh, b); };
+        tts.btns.push(b);
+        li.appendChild(b);
+        if (p.pinyin) li.appendChild(el('div', 'ph-py', p.pinyin));
+        if (p.kana) li.appendChild(el('div', 'ph-kana', p.kana));
+        if (p.ja) li.appendChild(el('div', 'ph-ja', p.ja));
+        if (p.note) li.appendChild(el('div', 'ph-note', p.note));
+        ul.appendChild(li);
+      });
+      d.appendChild(ul);
+      box.appendChild(d);
+    });
+    if (f.updated) box.appendChild(el('div', 'f-upd', '更新: ' + f.updated));
+    ttsInit();
+  }
   function renderFeature(f) {
     var box = $('feature');
     box.textContent = '';
@@ -1126,6 +1194,7 @@
     h.appendChild(el('h2', 'fh-t', f.title));
     if (f.subtitle) h.appendChild(el('div', 'fh-s', f.subtitle));
     box.appendChild(h);
+    if (f.type === 'phrases') { renderPhrases(box, f); return; }
     var pins = (f.pins || []).filter(function (p) { return p && p.name; });
     var mapDiv = el('div', 'f-map');
     box.appendChild(mapDiv);
@@ -1223,7 +1292,8 @@
     };
     if (featCache[id]) { done(featCache[id]); return; }
     if (!/^[\w-]+$/.test(id)) return;
-    fetchJson('data/features/' + id + '.json').then(function (f) { featCache[id] = f; done(f); })
+    (DEV ? fetchJson(BASE + 'features/' + id + '.json').catch(function () { return fetchJson('data/features/' + id + '.json'); }) : fetchJson('data/features/' + id + '.json'))
+      .then(function (f) { featCache[id] = f; done(f); })
       .catch(function () { showState('map-pin', '特集を読み込めませんでした。', '一覧にもどる', showList); });
   }
 
