@@ -211,6 +211,16 @@
     "icon": "🍚",
     "dishes": [
       "luroufan"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-tw010-1.jpg",
+        "caption": "黄記魯肉飯の料理",
+        "credit": "bryan... from Taipei, Taiwan",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Food_%E9%AD%AF%E8%82%89%E9%A3%AF,_%E9%9B%9E%E8%82%89%E7%B5%B2%E9%A3%AF,_%E8%B9%84%E8%86%80%E8%82%89,_%E6%B2%B9%E8%B1%86%E8%85%90,_%E9%AD%AF%E8%9B%8B,_%E7%84%A2%E8%82%89,_%E9%AD%AF%E7%99%BD%E8%8F%9C,_%E9%BB%83%E8%A8%98%E9%AD%AF%E8%82%89%E9%A3%AF,_%E9%BB%83%E8%A8%98,_%E5%8F%B0%E5%8C%97_(14505983780).jpg"
+      }
     ]
   },
   {
@@ -232,6 +242,16 @@
     "icon": "🍚",
     "dishes": [
       "jirou"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-tw011-1.jpg",
+        "caption": "梁記嘉義雞肉飯の料理",
+        "credit": "bryan... from Taipei, Taiwan",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Food_%E9%9B%9E%E8%82%89%E9%A3%AF,_%E9%AD%AF%E8%82%89%E9%A3%AF,_%E9%87%91%E9%87%9D%E8%B5%A4%E8%82%89%E6%B9%AF,_%E8%99%B1%E7%9B%AE%E9%AD%9A%E6%B9%AF,_%E6%A2%81%E8%A8%98%E5%98%89%E7%BE%A9%E9%9B%9E%E8%82%89%E9%A3%AF,_%E5%8F%B0%E5%8C%97_(24266650095).jpg"
+      }
     ]
   },
   {
@@ -275,6 +295,16 @@
     "season": "summer",
     "dishes": [
       "mango"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-tw013-1.jpg",
+        "caption": "冰讃のマンゴーかき氷",
+        "credit": "Cp9asngf",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E5%86%B0%E8%AE%83%E8%8A%92%E6%9E%9C%E9%9B%AA%E8%8A%B1%E5%86%B0.jpg"
+      }
     ]
   },
   {
@@ -369,6 +399,24 @@
     "line_pick": true,
     "dishes": [
       "mianxian"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-tw017-1.jpg",
+        "caption": "阿宗麺線",
+        "credit": "Marcushsu",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ay-Chung_Flour-Rice_Noodle_20070513.jpg"
+      },
+      {
+        "src": "data/img/place-tw017-2.jpg",
+        "caption": "阿宗麺線",
+        "credit": "Gregg Tavares",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ay-Chung_Flour-Rice_Noodle_20090215.jpg"
+      }
     ]
   },
   {
@@ -493,6 +541,16 @@
     "line_pick": true,
     "dishes": [
       "xiaolongbao"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-tw023-1.jpg",
+        "caption": "鼎泰豊 101店",
+        "credit": "Jason Zhang",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Din_Tai_Fung_entrance_sign_-_Taipei_101_(%E5%8F%B0%E5%8C%97101).jpg"
+      }
     ]
   },
   {
@@ -533,6 +591,24 @@
     "icon": "🌃",
     "dishes": [
       "dajipai"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-tw025-1.jpg",
+        "caption": "饒河街観光夜市",
+        "credit": "Chung Shao Tung",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:West_Entrance_of_Raohe_Street_Night_Market_20080910.jpg"
+      },
+      {
+        "src": "data/img/place-tw025-2.jpg",
+        "caption": "饒河街観光夜市",
+        "credit": "Fauzty",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:East_Entrance_of_Raohe_Street_Night_Market_20060118_night.jpg"
+      }
     ]
   },
   {
@@ -598,6 +674,24 @@
     "line_pick": true,
     "dishes": [
       "congzhua"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-tw028-1.jpg",
+        "caption": "天津蔥抓餅",
+        "credit": "Ounfs Robmmy 238",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E6%B0%B8%E5%BA%B7%E8%A1%97_YongKang_Street_%E5%A4%A9%E6%B4%A5%E8%94%A5%E6%8A%93%E9%A4%85_food_shop_March_2024_R12S_03.jpg"
+      },
+      {
+        "src": "data/img/place-tw028-2.jpg",
+        "caption": "天津蔥抓餅",
+        "credit": "Ounfs Robmmy 238",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E6%B0%B8%E5%BA%B7%E8%A1%97_YongKang_Street_%E5%A4%A9%E6%B4%A5%E8%94%A5%E6%8A%93%E9%A4%85_food_shop_March_2024_R12S_02.jpg"
+      }
     ]
   },
   {
@@ -764,7 +858,25 @@
     "comment": "現地の友達におすすめされた夜市。ほとんど安くて評価も高い、一番いい夜市だと思う",
     "kind": "夜市",
     "icon": "🌃",
-    "dishes": []
+    "dishes": [],
+    "photos": [
+      {
+        "src": "data/img/place-tw036-1.jpg",
+        "caption": "楽華夜市",
+        "credit": "搜買呆",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lehua_night_market.JPG"
+      },
+      {
+        "src": "data/img/place-tw036-2.jpg",
+        "caption": "楽華夜市",
+        "credit": "人人生來平等",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025.08.04_Lehua_Night_Market.jpg"
+      }
+    ]
   },
   {
     "id": "tw037",
@@ -825,7 +937,25 @@
     "comment": "アマゾンみたいな川を渡る非日常体験。笠のレンタルが必須で予約もいるけど、迫力満点",
     "kind": "景色・自然",
     "icon": "🏞️",
-    "dishes": []
+    "dishes": [],
+    "photos": [
+      {
+        "src": "data/img/place-tw039-1.jpg",
+        "caption": "四草緑色隧道",
+        "credit": "lienyuan lee",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E8%8D%89%E7%B6%A0%E8%89%B2%E9%9A%A7%E9%81%93_Sicao_Green_Tunnel_-_panoramio_(3).jpg"
+      },
+      {
+        "src": "data/img/place-tw039-2.jpg",
+        "caption": "四草緑色隧道",
+        "credit": "lienyuan lee",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E8%8D%89%E7%B6%A0%E8%89%B2%E9%9A%A7%E9%81%93_Sicao_Green_Tunnel_-_panoramio_(8).jpg"
+      }
+    ]
   },
   {
     "id": "tw040",
@@ -844,7 +974,25 @@
     "comment": "8つの塔と大仏様が圧巻の観光地。先輩におすすめされて行ったけど、行く価値あり",
     "kind": "博物館・美術館",
     "icon": "🖼️",
-    "dishes": []
+    "dishes": [],
+    "photos": [
+      {
+        "src": "data/img/place-tw040-1.jpg",
+        "caption": "仏光山仏陀紀念館",
+        "credit": "Huicheng1967",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fo_Guang_Shan_Buddha_Museum_%E4%BD%9B%E5%85%89%E5%B1%B1%E4%BD%9B%E9%99%80%E7%B4%80%E5%BF%B5%E9%A4%A8_.jpg"
+      },
+      {
+        "src": "data/img/place-tw040-2.jpg",
+        "caption": "仏光山仏陀紀念館",
+        "credit": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Fo_Guang_Shan_Buddha_Memorial_Centre_03.jpg"
+      }
+    ]
   },
   {
     "id": "tw041",
@@ -865,7 +1013,25 @@
     "icon": "🏛️",
     "story": "高雄で一番好きな観光地。芸術の集合区みたいな場所",
     "line_pick": true,
-    "dishes": []
+    "dishes": [],
+    "photos": [
+      {
+        "src": "data/img/place-tw041-1.jpg",
+        "caption": "駁二アート特区",
+        "credit": "Anav Rin from Gushan, Kaohsiung, Taipei",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pier-2_Art_Center.jpg"
+      },
+      {
+        "src": "data/img/place-tw041-2.jpg",
+        "caption": "駁二アート特区",
+        "credit": "Jonashtand",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:202407_Buntings_of_the_Pier-2_Art_Center,_Kaohsiung.jpg"
+      }
+    ]
   },
   {
     "id": "tw101",
@@ -1958,6 +2124,24 @@
     "icon": "🌃",
     "dishes": [
       "luroufan"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-tw208-1.jpg",
+        "caption": "基隆廟口夜市",
+        "credit": "Bigmorr",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Miaokou_Night_Market_20240907_(IMG_8390).jpg"
+      },
+      {
+        "src": "data/img/place-tw208-2.jpg",
+        "caption": "基隆廟口夜市",
+        "credit": "Bigmorr",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Keelung_Miaokou_Night_Market_Entrance_20240215.jpg"
+      }
     ]
   },
   {
@@ -6949,7 +7133,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-longshan-1.jpg",
+        "caption": "龍山寺",
+        "credit": "Bernard Gagnon",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01.jpg"
+      },
+      {
+        "src": "data/img/place-classic-longshan-2.jpg",
+        "caption": "龍山寺",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Mengjia-Longshan-Temple-00.jpg"
+      }
+    ]
   },
   {
     "id": "classic-taipei101",
@@ -6970,7 +7172,25 @@
     "visited": true,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-taipei101-1.jpg",
+        "caption": "台北101",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-101-Tower-01.jpg"
+      },
+      {
+        "src": "data/img/place-classic-taipei101-2.jpg",
+        "caption": "台北101",
+        "credit": "AngMoKio",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_101_2009_amk.jpg"
+      }
+    ]
   },
   {
     "id": "classic-chiangkaishek",
@@ -6991,7 +7211,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-chiangkaishek-1.jpg",
+        "caption": "中正紀念堂",
+        "credit": "AngMoKio",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_memorial_amk.jpg"
+      },
+      {
+        "src": "data/img/place-classic-chiangkaishek-2.jpg",
+        "caption": "中正紀念堂",
+        "credit": "AngMoKio",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_Memorial_Gate_e_amk.jpg"
+      }
+    ]
   },
   {
     "id": "classic-sunyatsen",
@@ -7012,7 +7250,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-sunyatsen-1.jpg",
+        "caption": "國父紀念館",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Sun-Yat-sen-Memorial-Hall-02.jpg"
+      },
+      {
+        "src": "data/img/place-classic-sunyatsen-2.jpg",
+        "caption": "國父紀念館",
+        "credit": "Emcc83",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_Memorial_Hall_%26_Farglory_Financial_Center_20160305b.jpg"
+      }
+    ]
   },
   {
     "id": "classic-npm",
@@ -7033,7 +7289,17 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-npm-1.jpg",
+        "caption": "國立故宮博物院",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_National-Palace-Museum-01.jpg"
+      }
+    ]
   },
   {
     "id": "classic-ximen",
@@ -7054,7 +7320,17 @@
     "visited": true,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-ximen-1.jpg",
+        "caption": "西門町",
+        "credit": "Volksabstimmung",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ximending_rainbow_crossing_201910.jpg"
+      }
+    ]
   },
   {
     "id": "classic-yongkang",
@@ -7075,7 +7351,17 @@
     "visited": true,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-yongkang-1.jpg",
+        "caption": "永康街",
+        "credit": "MAm ROFOW 022",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E5%A4%A7%E5%AE%89%E5%8D%80_Da%27An_%E6%B0%B8%E5%BA%B7%E8%A1%97_Yongkang_Street_morning_March_2024_R12S_108.jpg"
+      }
+    ]
   },
   {
     "id": "classic-xingtian",
@@ -7096,7 +7382,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-xingtian-1.jpg",
+        "caption": "行天宮",
+        "credit": "Wikimedia Commons contributor",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hsing_Tian_Kong_20051228.jpg"
+      },
+      {
+        "src": "data/img/place-classic-xingtian-2.jpg",
+        "caption": "行天宮",
+        "credit": "Ellery",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Xingtian_Temple-Taipei-Taiwan-P1010118.JPG"
+      }
+    ]
   },
   {
     "id": "classic-xiangshan",
@@ -7117,7 +7421,17 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-xiangshan-1.jpg",
+        "caption": "象山",
+        "credit": "4300streetcar",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_night_skyline_and_Elephant_Mountain_May_2025.jpg"
+      }
+    ]
   },
   {
     "id": "classic-songshan",
@@ -7138,7 +7452,17 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-songshan-1.jpg",
+        "caption": "松山文創園區",
+        "credit": "Chongkian",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baroque_Garden,_Songshan_Cultural_and_Creative_Park_20130402.jpg"
+      }
+    ]
   },
   {
     "id": "classic-huashan",
@@ -7159,7 +7483,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-huashan-1.jpg",
+        "caption": "華山1914文創園區",
+        "credit": "Billy1125",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Huashan_1914_Creative_Park_and_Hueida_Building_20090127.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Huashan_1914_Creative_Park_and_Hueida_Building_20090127.jpg"
+      },
+      {
+        "src": "data/img/place-classic-huashan-2.jpg",
+        "caption": "華山1914文創園區",
+        "credit": "Wpcpey",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Huashan_1914,_Syntrend_and_Jinshan_e01_20150701.jpg"
+      }
+    ]
   },
   {
     "id": "classic-beitou",
@@ -7180,7 +7522,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-beitou-1.jpg",
+        "caption": "北投地熱谷",
+        "credit": "Deadkid dk",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beitou_Thermal_Valley_warning_sign_20050814.jpg"
+      },
+      {
+        "src": "data/img/place-classic-beitou-2.jpg",
+        "caption": "北投地熱谷",
+        "credit": "GiveMeMollusks",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Thermal_Valley_in_Beitou.jpg"
+      }
+    ]
   },
   {
     "id": "classic-maokong",
@@ -7201,7 +7561,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-maokong-1.jpg",
+        "caption": "貓空ロープウェイ",
+        "credit": "Smiley.toerist",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Maokong_Gondola_2014_6.jpg"
+      },
+      {
+        "src": "data/img/place-classic-maokong-2.jpg",
+        "caption": "貓空ロープウェイ",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Maokong_Gondola_Column_No.16_20151108.jpg"
+      }
+    ]
   },
   {
     "id": "classic-shilinres",
@@ -7222,7 +7600,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-shilinres-1.jpg",
+        "caption": "士林官邸",
+        "credit": "Peter Bronski",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Shilin_Official_Residence1.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shilin_Official_Residence1.jpg"
+      },
+      {
+        "src": "data/img/place-classic-shilinres-2.jpg",
+        "caption": "士林官邸",
+        "credit": "Kuailong",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_Shilin_Residence.JPG"
+      }
+    ]
   },
   {
     "id": "classic-xiahai",
@@ -7243,7 +7639,17 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-xiahai-1.jpg",
+        "caption": "台北霞海城隍廟",
+        "credit": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jiufen_Xiahai_City_God_Temple,_New_Taipei,_Feb_2025.jpg"
+      }
+    ]
   },
   {
     "id": "classic-bopiliao",
@@ -7264,7 +7670,17 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-bopiliao-1.jpg",
+        "caption": "剝皮寮歷史街區",
+        "credit": "lienyuan lee",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E5%B7%9E%E8%A1%97%E8%80%81%E5%B1%8B_Old_Houses_on_Guangzhou_Street_-_panoramio.jpg"
+      }
+    ]
   },
   {
     "id": "classic-jiufen",
@@ -7285,7 +7701,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-jiufen-1.jpg",
+        "caption": "九份老街",
+        "credit": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jiufen,_November_28,_2024_-_025.jpg"
+      },
+      {
+        "src": "data/img/place-classic-jiufen-2.jpg",
+        "caption": "九份老街",
+        "credit": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jiufen,_November_28,_2024_-_019.jpg"
+      }
+    ]
   },
   {
     "id": "classic-amei",
@@ -7306,7 +7740,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-amei-1.jpg",
+        "caption": "阿妹茶樓",
+        "credit": "ume-y",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_in_Jiufen.jpg"
+      },
+      {
+        "src": "data/img/place-classic-amei-2.jpg",
+        "caption": "阿妹茶樓",
+        "credit": "Chainwit.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House,_Jiufen_%E9%98%BF%E5%A6%B9%E8%8C%B6%E6%A8%93_(2025)_-_IMG_01.jpg"
+      }
+    ]
   },
   {
     "id": "classic-shifen",
@@ -7327,7 +7779,25 @@
     "visited": true,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-shifen-1.jpg",
+        "caption": "十分老街",
+        "credit": "Chainwit.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:New_Taipei_-_Shifen_Old_Street_%E5%8D%81%E5%88%86%E8%80%81%E8%A1%97_(2025)_-_IMG_12.jpg"
+      },
+      {
+        "src": "data/img/place-classic-shifen-2.jpg",
+        "caption": "十分老街",
+        "credit": "Chainwit.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:New_Taipei_-_Shifen_Old_Street_%E5%8D%81%E5%88%86%E8%80%81%E8%A1%97_(2025)_-_IMG_11.jpg"
+      }
+    ]
   },
   {
     "id": "classic-shifenfall",
@@ -7348,7 +7818,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-shifenfall-1.jpg",
+        "caption": "十分瀑布",
+        "credit": "Weihao.chiu",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ShiFengWaterFall_002.jpg"
+      },
+      {
+        "src": "data/img/place-classic-shifenfall-2.jpg",
+        "caption": "十分瀑布",
+        "credit": "Suicasmo",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shifen_Waterfall_20130902.jpg"
+      }
+    ]
   },
   {
     "id": "classic-houtong",
@@ -7369,7 +7857,25 @@
     "visited": true,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-houtong-1.jpg",
+        "caption": "猴硐貓村",
+        "credit": "4300streetcar",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cats_at_Houtong_Cat_Village_February_2026.jpg"
+      },
+      {
+        "src": "data/img/place-classic-houtong-2.jpg",
+        "caption": "猴硐貓村",
+        "credit": "4300streetcar",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Calico_cat_at_Houtong_Cat_Village_February_2026_01.jpg"
+      }
+    ]
   },
   {
     "id": "classic-jingtong",
@@ -7390,7 +7896,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-jingtong-1.jpg",
+        "caption": "菁桐老街",
+        "credit": "Winertai",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jingtong_Old_Street_20070429.jpg"
+      },
+      {
+        "src": "data/img/place-classic-jingtong-2.jpg",
+        "caption": "菁桐老街",
+        "credit": "Ken Marshall",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TRA_Jingtong_Station_and_Jingtong_Old_Street_20170218.jpg"
+      }
+    ]
   },
   {
     "id": "classic-tamsui",
@@ -7411,7 +7935,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-tamsui-1.jpg",
+        "caption": "淡水老街",
+        "credit": "Fcuk1203",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97.jpg"
+      },
+      {
+        "src": "data/img/place-classic-tamsui-2.jpg",
+        "caption": "淡水老街",
+        "credit": "Morgan Calliope",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2014-11-20_Tamsui_Old_Street_02.jpg"
+      }
+    ]
   },
   {
     "id": "classic-fisherman",
@@ -7432,7 +7974,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-fisherman-1.jpg",
+        "caption": "淡水漁人碼頭",
+        "credit": "MiNe",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tamsui_Fisherman%27s_Wharf_2012.jpg"
+      },
+      {
+        "src": "data/img/place-classic-fisherman-2.jpg",
+        "caption": "淡水漁人碼頭",
+        "credit": "Taiwankengo",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Sunset_of_Tamsui_Fisherman%27s_Wharf.jpg"
+      }
+    ]
   },
   {
     "id": "classic-yehliu",
@@ -7453,7 +8013,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-yehliu-1.jpg",
+        "caption": "野柳地質公園",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yehliu_Taiwan_GeoPark-01.jpg"
+      },
+      {
+        "src": "data/img/place-classic-yehliu-2.jpg",
+        "caption": "野柳地質公園",
+        "credit": "peellden",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yehliu_Cape_20041113.jpg"
+      }
+    ]
   },
   {
     "id": "classic-goldmuseum",
@@ -7474,7 +8052,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-goldmuseum-1.jpg",
+        "caption": "黃金博物館",
+        "credit": "阿道",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Jinguashi_from_Gold_Museum.2023-09-20.jpg"
+      },
+      {
+        "src": "data/img/place-classic-goldmuseum-2.jpg",
+        "caption": "黃金博物館",
+        "credit": "CT Snow",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gold_Museum_at_Jiufen_Taiwan_01.jpg"
+      }
+    ]
   },
   {
     "id": "classic-wulai",
@@ -7495,7 +8091,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-wulai-1.jpg",
+        "caption": "烏來老街",
+        "credit": "Abasaa",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Wulai_Old_Street_01.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wulai_Old_Street_01.JPG"
+      },
+      {
+        "src": "data/img/place-classic-wulai-2.jpg",
+        "caption": "烏來老街",
+        "credit": "Abasaa",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Wulai_Old_Street_02.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wulai_Old_Street_02.JPG"
+      }
+    ]
   },
   {
     "id": "classic-yingge",
@@ -7537,7 +8151,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-heping-1.jpg",
+        "caption": "和平島公園",
+        "credit": "lienyuan lee",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peace_Island_Coast_Park_%E5%92%8C%E5%B9%B3%E5%B3%B6%E5%85%AC%E5%9C%92_-_panoramio.jpg"
+      },
+      {
+        "src": "data/img/place-classic-heping-2.jpg",
+        "caption": "和平島公園",
+        "credit": "Supanut Arunoprayote",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Heping_Island_Park_07.23.jpg"
+      }
+    ]
   },
   {
     "id": "classic-sunmoon",
@@ -7558,7 +8190,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-sunmoon-1.jpg",
+        "caption": "日月潭",
+        "credit": "LowensteinYang",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%88%E6%BD%AD%E6%B0%B4%E7%A4%BE%E7%A2%BC%E9%A0%AD_View_of_Shuishe_Pier_from_Sun_Moon_Lake_20151213.jpg"
+      },
+      {
+        "src": "data/img/place-classic-sunmoon-2.jpg",
+        "caption": "日月潭",
+        "credit": "Alankang",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sun_Moon_Lake,_2016-09-11.jpg"
+      }
+    ]
   },
   {
     "id": "classic-tainanconf",
@@ -7579,7 +8229,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-tainanconf-1.jpg",
+        "caption": "臺南孔廟",
+        "credit": "Nick-D",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Exterior_of_Tainan_Confucius_Temple_in_November_2017.jpg"
+      },
+      {
+        "src": "data/img/place-classic-tainanconf-2.jpg",
+        "caption": "臺南孔廟",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tainan_Taiwan_Confucius-Temple-01.jpg"
+      }
+    ]
   },
   {
     "id": "classic-anping",
@@ -7600,7 +8268,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-anping-1.jpg",
+        "caption": "安平古堡",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tainan_Taiwan_Fort-Zeelandia-01.jpg"
+      },
+      {
+        "src": "data/img/place-classic-anping-2.jpg",
+        "caption": "安平古堡",
+        "credit": "Wikimedia Commons contributor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Zeelandia,_Anping_District,_Tainan_City_(Taiwan).jpg"
+      }
+    ]
   },
   {
     "id": "classic-lotus",
@@ -7621,7 +8307,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-lotus-1.jpg",
+        "caption": "蓮池潭",
+        "credit": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Lotus_Pond_Wuli-Pavillon_Blick_auf_Kaohsiung_1.jpg"
+      },
+      {
+        "src": "data/img/place-classic-lotus-2.jpg",
+        "caption": "蓮池潭",
+        "credit": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Lotus_Pond_Wuli-Pavillon_Blick_auf_Kaohsiung_2.jpg"
+      }
+    ]
   },
   {
     "id": "classic-formosa",
@@ -7643,7 +8347,25 @@
     "classic": true,
     "story": "めっちゃ綺麗で映える駅なか。高雄に行くならぜひ",
     "line_pick": true,
-    "dishes": []
+    "dishes": [],
+    "photos": [
+      {
+        "src": "data/img/place-classic-formosa-1.jpg",
+        "caption": "美麗島駅",
+        "credit": "Suicasmo",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dome_of_Light_at_Formosa_Boulevard_Station_20240919.jpg"
+      },
+      {
+        "src": "data/img/place-classic-formosa-2.jpg",
+        "caption": "美麗島駅",
+        "credit": "Jonashtand",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:202407_Dome_of_Light_at_Formosa_Boulevard_Station_2.jpg"
+      }
+    ]
   },
   {
     "id": "classic-taroko",
@@ -7664,7 +8386,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-taroko-1.jpg",
+        "caption": "太魯閣",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taroko-Gorge_Hualien_Taiwan_Pudu-Bridge-at-Taroko-National-Park-01.jpg"
+      },
+      {
+        "src": "data/img/place-classic-taroko-2.jpg",
+        "caption": "太魯閣",
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taroko-Gorge_Hualien_Taiwan_Ning-An-Bridge-at-Taroko-National-Park-02.jpg"
+      }
+    ]
   },
   {
     "id": "classic-qixingtan",
@@ -7685,7 +8425,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-qixingtan-1.jpg",
+        "caption": "七星潭",
+        "credit": "Artemas Liu",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Qixingtan_Beach,_Taiwan.jpg"
+      },
+      {
+        "src": "data/img/place-classic-qixingtan-2.jpg",
+        "caption": "七星潭",
+        "credit": "MickeyDisney",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2004.02.01.%E4%B8%83%E6%98%9F%E6%BD%AD_-_panoramio.jpg"
+      }
+    ]
   },
   {
     "id": "classic-shilinnight",
@@ -7707,7 +8465,25 @@
     "classic": true,
     "story": "夜市のご飯は、個人的には士林が一番美味しいと思う。観光客向けに整っていて値段は高めだけど、初めての夜市にはいい",
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-shilinnight-1.jpg",
+        "caption": "士林夜市",
+        "credit": "Ganmatthew",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_Dadong_Road.jpg"
+      },
+      {
+        "src": "data/img/place-classic-shilinnight-2.jpg",
+        "caption": "士林夜市",
+        "credit": "Exec8",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_02.jpg"
+      }
+    ]
   },
   {
     "id": "classic-ningxia",
@@ -7728,7 +8504,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-ningxia-1.jpg",
+        "caption": "寧夏夜市",
+        "credit": "Kiyoteru Awaji",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:NingXia_Road_(NingXia_Night_Market),_Taipei_(at_PingYang_Street).jpg"
+      },
+      {
+        "src": "data/img/place-classic-ningxia-2.jpg",
+        "caption": "寧夏夜市",
+        "credit": "Jonashtand",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:202608_Ningxia_Road_Night_Market_03.jpg"
+      }
+    ]
   },
   {
     "id": "classic-shida",
@@ -7749,7 +8543,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-shida-1.jpg",
+        "caption": "師大夜市",
+        "credit": "Adam.iaizzi",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shi-da-night-market.jpg"
+      },
+      {
+        "src": "data/img/place-classic-shida-2.jpg",
+        "caption": "師大夜市",
+        "credit": "Kinden Kuo",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B8%AB%E5%A4%A7%E5%A4%9C%E5%B8%82_-_2975218708.jpg"
+      }
+    ]
   },
   {
     "id": "classic-tonghua",
@@ -7770,7 +8582,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-tonghua-1.jpg",
+        "caption": "通化街夜市",
+        "credit": "vixyao",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Linjiang_Street_Night_Market.jpg"
+      },
+      {
+        "src": "data/img/place-classic-tonghua-2.jpg",
+        "caption": "通化街夜市",
+        "credit": "Benjiho",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Linjiang_Street_Night_Market_20040610.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Linjiang_Street_Night_Market_20040610.jpg"
+      }
+    ]
   },
   {
     "id": "classic-nanjichang",
@@ -7791,7 +8621,17 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-nanjichang-1.jpg",
+        "caption": "南機場夜市",
+        "credit": "Yu tptw",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nan_Ji_Chang_Night_Market_entrance.jpg"
+      }
+    ]
   },
   {
     "id": "classic-huaxi",
@@ -7812,7 +8652,25 @@
     "visited": false,
     "classic": true,
     "dishes": [],
-    "sort_hint": 3
+    "sort_hint": 3,
+    "photos": [
+      {
+        "src": "data/img/place-classic-huaxi-1.jpg",
+        "caption": "華西街夜市",
+        "credit": "Yu tptw",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Huaxi_Street_Tourist_Night_Market_paifang_20220617.jpg"
+      },
+      {
+        "src": "data/img/place-classic-huaxi-2.jpg",
+        "caption": "華西街夜市",
+        "credit": "GiveMeMollusks",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Huaxi_Street_Night_Market.jpg"
+      }
+    ]
   },
   {
     "id": "arc-001",
@@ -8049,6 +8907,24 @@
     "icon": "🍢",
     "dishes": [
       "dajipai"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-uv154-1.jpg",
+        "caption": "士林豪大大鶏排基河店",
+        "credit": "迷惘的人生",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hot-Star_Large_Fried_Chicken,_Yangming_Theater_and_Kymco_scooter_(25747971775).jpg"
+      },
+      {
+        "src": "data/img/place-uv154-2.jpg",
+        "caption": "士林豪大大鶏排基河店",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_Station_Store,_Hot-Star_Large_Fried_Chicken_20201010.jpg"
+      }
     ]
   },
   {
@@ -8072,6 +8948,24 @@
     "icon": "🍜",
     "dishes": [
       "niurou"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-uv030-1.jpg",
+        "caption": "劉山東牛肉麺",
+        "credit": "bryan... from Taipei, Taiwan",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Food_%E7%B4%85%E7%87%92%E7%89%9B%E8%82%89%E9%BA%B5,_%E5%8A%89%E5%B1%B1%E6%9D%B1%E7%89%9B%E8%82%89%E9%BA%B5,_%E5%8A%89%E5%B1%B1%E6%9D%B1%E5%B0%8F%E5%90%83%E5%BA%97,_%E5%8F%B0%E5%8C%97_(13803179835).jpg"
+      },
+      {
+        "src": "data/img/place-uv030-2.jpg",
+        "caption": "劉山東牛肉麺",
+        "credit": "bryan...",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8A%89%E5%B1%B1%E6%9D%B1%E7%89%9B%E8%82%89%E9%BA%B5,_%E5%8A%89%E5%B1%B1%E6%9D%B1%E5%B0%8F%E5%90%83%E5%BA%97,_%E5%8F%B0%E5%8C%97_(13803215143).jpg"
+      }
     ]
   },
   {
@@ -8095,6 +8989,24 @@
     "icon": "🍳",
     "dishes": [
       "doujiang"
+    ],
+    "photos": [
+      {
+        "src": "data/img/place-uv058-1.jpg",
+        "caption": "阜杭豆漿の豆漿と油條",
+        "credit": "KQuhen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Xian_doujiang_Taipei.jpg"
+      },
+      {
+        "src": "data/img/place-uv058-2.jpg",
+        "caption": "阜杭豆漿の豆漿と油條",
+        "credit": "KQuhen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Doujiang_and_youtiao_Taipei.jpg"
+      }
     ]
   },
   {
@@ -8140,7 +9052,25 @@
     "comment": "高雄の夜市ならまずここ。ローカル感がすごい",
     "kind": "夜市",
     "icon": "🌃",
-    "dishes": []
+    "dishes": [],
+    "photos": [
+      {
+        "src": "data/img/place-uv553-1.jpg",
+        "caption": "六合夜市",
+        "credit": "Zairon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Liuhe_Night_Street_Market_1.jpg"
+      },
+      {
+        "src": "data/img/place-uv553-2.jpg",
+        "caption": "六合夜市",
+        "credit": "Chainwit.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kaohsiung-_Liuhe_Night_Market_-_%E5%85%AD%E5%90%88%E5%A4%9C%E5%B8%82_(2026)_-_img_10.jpg"
+      }
+    ]
   },
   {
     "name": "老店興隆居傳統早點美食",
@@ -8184,7 +9114,25 @@
     "comment": "歴史っぽいところならここ。ちょっと遠いけど旧イギリス領事館",
     "kind": "名所・建物",
     "icon": "🏛️",
-    "dishes": []
+    "dishes": [],
+    "photos": [
+      {
+        "src": "data/img/place-uv577-1.jpg",
+        "caption": "打狗英国領事館",
+        "credit": "clsung (@flickr)",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Former_British_Consulate_at_Takao.jpg"
+      },
+      {
+        "src": "data/img/place-uv577-2.jpg",
+        "caption": "打狗英国領事館",
+        "credit": "The Nature Box",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Former_British_Consulate_at_Takao_202412_22_133736.jpg"
+      }
+    ]
   },
   {
     "name": "高雄85ビル",
