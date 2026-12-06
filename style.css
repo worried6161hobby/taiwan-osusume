@@ -347,3 +347,7 @@ main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column;mi
 .ph-play{grid-column:2;grid-row:1;align-self:start;width:44px;height:44px;border:1px solid var(--tea);border-radius:var(--r);background:transparent;color:var(--tea);display:flex;align-items:center;justify-content:center;padding:0}
 .ph-play .ic{font-size:22px}
 .ph-play.on{background:var(--tea);color:var(--white)}
+
+.intro-li{list-style:none}
+.intro{margin:var(--s4) 0 0;font-family:var(--serif);font-size:var(--t1);line-height:1.8;color:var(--sub)}
+.f-photos a.fc-m{display:flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px;color:var(--tea)}

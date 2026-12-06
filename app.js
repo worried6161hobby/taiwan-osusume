@@ -305,7 +305,6 @@
     var marks = el('div', 'marks');
     if (p.visited) marks.appendChild(seal('ok', 'check', '行った'));
     if ((+p.stars || 0) >= 5 || p.fav) marks.appendChild(seal('', 'stamp', 'お墨付き'));
-    if (detail && p.stars_provisional) marks.appendChild(seal('dim', null, '★は仮'));
     if (marks.childNodes.length) body.appendChild(marks);
     var note = p.comment || p.memo;
     if (note) {
@@ -369,6 +368,9 @@
     var from = 0;
     if (!append) {
       ul.textContent = '';
+      var il = el('li', 'intro-li');
+      il.appendChild(el('p', 'intro', '台北で暮らしていた書き手が、実際に行った店と回り方をまとめた地図'));
+      ul.appendChild(il);
       var fl = el('li', 'feat-li');
       fl.appendChild(featEl);
       ul.appendChild(fl);
@@ -1229,12 +1231,10 @@
         fig.appendChild(im);
         var fc = el('figcaption');
         fc.appendChild(el('span', 'fc-c', x.caption || ''));
-        var fm = el('span', 'fc-m');
-        fm.appendChild(document.createTextNode((x.credit || '') + ' ／ ' + (x.license || '') + ' '));
-        if (x.source_url && /^https?:\/\//i.test(x.source_url)) {
-          var a = el('a', null, '元ページ'); a.href = x.source_url; a.target = '_blank'; a.rel = 'noopener';
-          fm.appendChild(a);
-        }
+        var hasSrc = x.source_url && /^https?:\/\//i.test(x.source_url);
+        var fm = el(hasSrc ? 'a' : 'span', 'fc-m');
+        if (hasSrc) { fm.href = x.source_url; fm.target = '_blank'; fm.rel = 'noopener'; }
+        fm.appendChild(document.createTextNode((x.credit || '') + ' ／ ' + (x.license || '') + (hasSrc ? ' ／ 元ページ' : '')));
         fc.appendChild(fm);
         fig.appendChild(fc);
         ph.appendChild(fig);
@@ -1267,7 +1267,7 @@
     var c = f.center || [25.04, 121.54];
     featMap.setView(c, f.zoom || 14); // 点が2つ以上あれば下で fitBounds し直す
     addBase(featMap);
-    var pts = [];
+    var pts = [], fmarks = [];
     (f.lines || []).forEach(function (ln) {
       if (!Array.isArray(ln.coords) || ln.coords.length < 2) return;
       L.polyline(ln.coords, { color: '#b8321f', weight: 3, opacity: .9, dashArray: '6 6' }).addTo(featMap);
@@ -1276,10 +1276,30 @@
       if (typeof p.lat !== 'number' || typeof p.lng !== 'number') return;
       pts.push([p.lat, p.lng]);
       var ic = L.divIcon({ className: '', html: '<div class="f-pin">' + (i + 1) + '</div>', iconSize: [24, 24], iconAnchor: [12, 12] });
-      L.marker([p.lat, p.lng], { icon: ic, title: p.name }).addTo(featMap).bindPopup(featPopup(p, i + 1), { minWidth: 200 });
+      var mk = L.marker([p.lat, p.lng], { icon: ic, title: p.name }).addTo(featMap).bindPopup(featPopup(p, i + 1), { minWidth: 200 });
+      fmarks.push({ m: mk, n: i + 1 });
     });
-    if (pts.length > 1) featMap.fitBounds(L.latLngBounds(pts), { padding: [20, 20], maxZoom: 16 });
-    setTimeout(function () { if (featMap) featMap.invalidateSize(); }, 50);
+    if (pts.length > 1) featMap.fitBounds(L.latLngBounds(pts), { padding: [48, 48], maxZoom: 16 });
+    // 近いピンどうしは、画面上で少しだけ離して重ならないようにする
+    function spreadPins() {
+      if (!featMap) return;
+      var pt = fmarks.map(function (x) { return featMap.latLngToContainerPoint(x.m.getLatLng()); });
+      var off = fmarks.map(function () { return [0, 0]; });
+      for (var i = 0; i < pt.length; i++) for (var j = i + 1; j < pt.length; j++) {
+        var dx = pt[j].x - pt[i].x, dy = pt[j].y - pt[i].y, d = Math.sqrt(dx * dx + dy * dy);
+        if (d < 28) {
+          if (d < 1) { dx = 1; dy = 0; d = 1; }
+          var k = (28 - d) / 2 / d;
+          off[i][0] -= dx * k; off[i][1] -= dy * k; off[j][0] += dx * k; off[j][1] += dy * k;
+        }
+      }
+      fmarks.forEach(function (x, i) {
+        x.m.setIcon(L.divIcon({ className: '', html: '<div class="f-pin">' + x.n + '</div>', iconSize: [24, 24], iconAnchor: [12 - off[i][0], 12 - off[i][1]] }));
+      });
+    }
+    featMap.on('zoomend', spreadPins);
+    spreadPins();
+    setTimeout(function () { if (featMap) { featMap.invalidateSize(); spreadPins(); } }, 50);
   }
   function showFeature(id) {
     var done = function (f) {
