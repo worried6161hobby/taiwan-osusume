@@ -369,7 +369,7 @@
     if (!append) {
       ul.textContent = '';
       var il = el('li', 'intro-li');
-      il.appendChild(el('p', 'intro', '台北で暮らしていた書き手が、実際に行った店と回り方をまとめた地図'));
+      il.appendChild(el('p', 'intro', '台北に住んでいた時に、自分で行った店と回り方をまとめた地図'));
       ul.appendChild(il);
       var fl = el('li', 'feat-li');
       fl.appendChild(featEl);
@@ -1120,9 +1120,10 @@
     if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return null;
     var vs = window.speechSynthesis.getVoices() || [];
     function lg(v) { return String(v.lang || '').replace('_', '-').toLowerCase(); }
-    return vs.filter(function (v) { return lg(v) === 'zh-tw'; })[0] ||
-      vs.filter(function (v) { return /^zh-(hk|hant)/.test(lg(v)); })[0] ||
-      vs.filter(function (v) { return /^zh/.test(lg(v)); })[0] || null;
+    // 華語の台湾の声 → 繁体の華語（広東語 yue・香港は除く）→ 大陸の華語。無ければボタンを出さない
+    return vs.filter(function (v) { return /^(zh|cmn)-tw/.test(lg(v)); })[0] ||
+      vs.filter(function (v) { return /hant/.test(lg(v)) && !/(yue|hk)/.test(lg(v)); })[0] ||
+      vs.filter(function (v) { return /^(zh-cn|cmn)/.test(lg(v)) || lg(v) === 'zh'; })[0] || null;
   }
   function ttsRefresh() {
     tts.voice = pickVoice();

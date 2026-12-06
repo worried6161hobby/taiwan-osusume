@@ -1,4 +1,4 @@
-/* Muimui愛的台灣地圖 — 台北の紙もの（茶・緑青・朱）。設計は _design/方針.md
+/* Muimui愛的台灣地圖 — 台北の紙もの（茶・緑青・朱）
    値はすべてここのトークンから使う。余白は 4 の倍数、文字は 6 段階（+ 題字の特大 1）。 */
 :root{
   /* 色 */
@@ -205,7 +205,7 @@ main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column;mi
 .pin.s4{border-color:var(--lamp);border-width:3px;box-shadow:0 0 0 2px var(--white),0 2px 6px var(--shadow)}
 .pin.s3{border-color:var(--mid);border-width:2px;box-shadow:0 0 0 1.5px var(--white),0 1px 3px var(--shadow)}
 .pin.s2,.pin.s1{border-color:var(--edge);border-width:2px;opacity:.9;box-shadow:0 0 0 1.5px var(--white)}
-.pin.prov{border-style:dashed}
+
 .pin-heart{position:absolute;right:-7px;top:-8px;background:var(--white);border-radius:50%;width:16px;height:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px var(--shadow)}
 .pin-heart .ic{width:10px;height:10px;background:var(--shu)}
 .pin-ok{position:absolute;right:-6px;bottom:-6px;width:16px;height:16px;border-radius:50%;background:var(--tea);color:var(--white);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1.5px var(--white)}
