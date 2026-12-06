@@ -1,0 +1,125 @@
+{
+ "id": "jiufen",
+ "title": "九份の坂の街",
+ "title_zh": "九份",
+ "subtitle": "山の斜面に提灯が並ぶ、台北から日帰りの定番。夕方から夜がいちばんきれい",
+ "icon": "🏮",
+ "area": "新北",
+ "center": [
+  25.1086,
+  121.8444
+ ],
+ "zoom": 15,
+ "updated": "2026-12-06",
+ "sections": [
+  {
+   "title": "どんな場所？",
+   "body": "- 台北の東の海沿いの山にある、金鉱で栄えた町。1890年に金脈が見つかり、一気に三、四千世帯の町になった。映画『悲情城市』の舞台としても知られる（[交通部観光署](https://jp.taiwan.net.tw/m1.aspx?id=290&sNo=0003091)）\n- 町の目抜き通りは基山街。芋圓などの食べ歩きの店が並び、坂と階段の路地（豎崎路）に茶藝館が点在する\n- 夕方に提灯が灯り、山と海を見下ろす景色になる。夕方のライトアップが人気"
+  },
+  {
+   "title": "アクセス",
+   "body": "- **行き方①（いちばん素直）:** 台北駅から台鐵で瑞芳駅へ → 駅前のバス停からバスで九份老街へ。バスは 788・856・965 などが九份に止まる\n- **行き方②（台北から直通）:** 路線バス 1062（MRT 忠孝復興駅 → 松山駅 → 瑞芳駅 → 金瓜石）\n- **台灣好行 965:** MRT 府中駅 → 板橋 → MRT 北門駅 → 瑞芳駅 → 九份老街 → 黄金博物館 の観光路線\n- 路線は[新北市観光局の瑞芳の案内](https://newtaipei.travel/zh-tw/regional/sightseeing/13)に載っている\n- **帰り:** 788 は九份から瑞芳駅・基隆駅へ行ける。そのまま基隆の廟口夜市へ回る手もある\n"
+  },
+  {
+   "title": "おすすめポイント",
+   "body": "- **豎崎路の階段:** 提灯が並ぶ坂道と階段。夕方から夜が見どころ\n- **茶藝館でお茶:** 阿妹茶樓は豎崎路沿い。並べば景色を見ながらお茶ができる\n> 上の方のお茶屋さんは、並べば景色を見ながらお茶ができた\n- **芋圓（タロイモ団子のスイーツ）:** 九份に来たら食べたい名物。高台から景色を見ながら食べられる店もある\n> 上の方の芋圓は九份に来たら食べたい\n- **黒糖タピオカ:** 上の方にある幸福堂は、目の前で黒糖をバーナーで炙って甘く仕上げてくれる\n> 九份の上の方の幸福堂の黒糖タピオカは、目の前で黒糖を炙ってくれる。観光地価格だけど、西門町の店よりまだマシで美味しい\n- **肉圓:** お肉を包んだぷるぷるの餅\n> 千と千尋のモデルとも言われる肉圓（お肉を包んだぷるぷるの餅）は上級者向け。怖いもの見たさで食べたい人はどうぞ。自信がなければ無理しなくていい"
+  },
+  {
+   "title": "ここも一緒に",
+   "body": "- **十分:** 瑞芳駅から平溪線で行ける天燈の町。九份と合わせた日帰りの定番（特集『十分』）\n- **猴硐（猫の村）:** 瑞芳の隣の駅。元炭鉱の村で猫が多い\n- **黄金博物館:** 九份の先、金瓜石の鉱山跡にある博物館。九份から近い"
+  }
+ ],
+ "pins": [
+  {
+   "name": "瑞芳駅（台鐵）",
+   "name_zh": "瑞芳車站",
+   "icon": "🚆",
+   "lat": 25.10907,
+   "lng": 121.80605,
+   "note": "台北から台鐵で来て、ここからバスで九份へ",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E7%91%9E%E8%8A%B3%E8%BB%8A%E7%AB%99"
+  },
+  {
+   "name": "九份老街（基山街）",
+   "name_zh": "九份老街",
+   "icon": "🏮",
+   "lat": 25.10862,
+   "lng": 121.84443,
+   "note": "食べ歩きの目抜き通り。バス停もこの近く",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E4%BB%BD%E8%80%81%E8%A1%97"
+  },
+  {
+   "name": "豎崎路の階段",
+   "name_zh": "豎崎路",
+   "icon": "🪜",
+   "lat": 25.10872,
+   "lng": 121.84351,
+   "note": "提灯が並ぶ坂道と階段。夕方から夜が見どころ",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%8E%E5%B4%8E%E8%B7%AF%20%E4%B9%9D%E4%BB%BD"
+  },
+  {
+   "name": "阿妹茶樓",
+   "name_zh": "阿妹茶樓",
+   "icon": "🍵",
+   "lat": 25.10853,
+   "lng": 121.84366,
+   "note": "豎崎路沿いの茶藝館。並べば景色を見ながらお茶",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E5%A6%B9%E8%8C%B6%E6%A8%93%20%E4%B9%9D%E4%BB%BD"
+  },
+  {
+   "name": "阿柑姨芋圓",
+   "name_zh": "阿柑姨芋圓",
+   "icon": "🍧",
+   "lat": 25.10778,
+   "lng": 121.84362,
+   "note": "芋圓の人気店。高台で景色がいい",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%9F%91%E5%A7%A8%E8%8A%8B%E5%9C%93%20%E4%B9%9D%E4%BB%BD"
+  },
+  {
+   "name": "黄金博物館",
+   "name_zh": "黃金博物館",
+   "icon": "⛏️",
+   "lat": 25.10738,
+   "lng": 121.85771,
+   "note": "金瓜石の鉱山跡にある博物館。九份から近い",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%BB%83%E9%87%91%E5%8D%9A%E7%89%A9%E9%A4%A8"
+  }
+ ],
+ "refs": [
+  {
+   "title": "交通部観光署「九份」",
+   "url": "https://jp.taiwan.net.tw/m1.aspx?id=290&sNo=0003091"
+  },
+  {
+   "title": "交通部観光署「瑞芳区の鉱山秘境『水金九エリア』」",
+   "url": "https://jp.taiwan.net.tw/m1.aspx?id=a12-00098&sNo=0003016"
+  },
+  {
+   "title": "新北市観光旅遊網「瑞芳」（バス路線の案内）",
+   "url": "https://newtaipei.travel/zh-tw/regional/sightseeing/13"
+  }
+ ],
+ "photos": [
+  {
+   "src": "data/features/img/jiufen-night.jpg",
+   "caption": "夜の豎崎路。提灯が坂道を照らす",
+   "credit": "Sunkenbean",
+   "license": "CC BY-SA 4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jiufen_at_night_lantern_glow.jpg"
+  },
+  {
+   "src": "data/features/img/jiufen-sunset.jpg",
+   "caption": "茶藝館のテラスから見る九份の夕暮れ",
+   "credit": "Jun Jie Yam",
+   "license": "CC BY 4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sunset_in_Jiufen,_Taiwan_-_July_2023.jpg"
+  },
+  {
+   "src": "data/features/img/jiufen-street.jpg",
+   "caption": "日中の九份の路地",
+   "credit": "Σ64",
+   "license": "CC BY 3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jiufen_01.jpg"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "nightmarket",
+ "type": "ranking",
+ "title": "台北の夜市、大きい順",
+ "title_zh": "夜市",
+ "subtitle": "まず行くのは士林。迷ったらここ、が分かる大きさ順のガイド",
+ "updated": "2026-12-06",
+ "lead": "**迷ったら士林夜市。** 台北市で最も大きく、観光客向けに整っているので、初めての夜市はここで間違いない。\n> 夜市のご飯は士林が一番美味しいと思う\n士林の次は、食べ歩きに集中できる饒河街（一本道）。3位以下はどれも規模が近いので、泊まる場所や次の予定の近くから選べばよい。大きさの根拠は、士林は「台北市で最も範囲が広い」、饒河街は「東エリア最大・全長約600m」、臨江街は「全長約200m」と臺北市の公式ガイドに書かれている。基隆は台北市の外なので別枠。順位は大きい順で、美味しい順ではない。",
+ "items": [
+  {
+   "rank": 1,
+   "name": "士林夜市",
+   "name_zh": "士林夜市",
+   "area": "台北・士林",
+   "lat": 25.08835,
+   "lng": 121.5251,
+   "size_note": "台北市で最も範囲が広い夜市（臺北市の公式ガイド）。外国人観光客がまず行く夜市",
+   "body": "MRT 淡水信義線の劍潭駅か士林駅から歩く。大雞排（顔くらいある唐揚げ）、大餅包小餅、生炒花枝羹、蚵仔煎、士林大香腸、泡泡冰が名物。\n> 夜市のご飯は士林が一番美味しいと思う。観光客向けで値段は高めだけど、台湾の夜市を一度体験するならここ\n初めての夜市で、グルメもゲームも一通り見たい人向け。",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A3%AB%E6%9E%97%E5%A4%9C%E5%B8%82"
+  },
+  {
+   "rank": 2,
+   "name": "饒河街観光夜市",
+   "name_zh": "饒河街觀光夜市",
+   "area": "台北・松山",
+   "lat": 25.05068,
+   "lng": 121.57598,
+   "size_note": "台北の東エリア最大・全長約600m（臺北市の公式ガイド）。1987年に政府が屋台を集めて作った観光夜市",
+   "body": "MRT 松山駅（台鐵と同じ駅）から歩ける。通りの入口の牌楼をくぐって一直線に歩けるので迷いにくい。藥燉排骨、胡椒餅、水煎包、蚵仔麵線、麻辣臭豆腐が名物。\n> 顔ぐらいの大雞排は胃もたれしそうだけど、一度は食べてみてほしい\n一本道で食べ歩きたい人向け。",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%A5%92%E6%B2%B3%E8%A1%97%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82"
+  },
+  {
+   "rank": 3,
+   "name": "華西街観光夜市",
+   "name_zh": "華西街觀光夜市",
+   "area": "台北・萬華",
+   "lat": 25.03839,
+   "lng": 121.49841,
+   "size_note": "50年以上の歴史。隣り合う華西街・廣州街・梧州街・西昌街の4つの観光夜市が集まる一帯（臺北市の公式ガイド）",
+   "body": "MRT 板南線の龍山寺駅から歩ける。台南擔仔麵、滷肉飯、燒肉粽、肉羹、燒酒蝦などの老舗が並び、2020年はミシュランのビブグルマンに3店が選ばれた（[Wikipedia](https://zh.wikipedia.org/wiki/華西街觀光夜市)）。蛇料理の店があるのも特徴。\n龍山寺にお参りしたあとの夕食にちょうどいい。",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8F%AF%E8%A5%BF%E8%A1%97%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82"
+  },
+  {
+   "rank": 4,
+   "name": "寧夏夜市",
+   "name_zh": "寧夏夜市",
+   "area": "台北・大同",
+   "lat": 25.05619,
+   "lng": 121.51522,
+   "size_note": "寧夏路の南京西路〜民生西路の間（臺北市の公式ガイド）。通りが短く回りやすい",
+   "body": "MRT 中山駅か雙連駅から歩く。郭魚湯、蛋黃芋餅、紅豆餅、山東赤肉蒸餃、蚵仔煎、蛋包蝦仁湯、豬肝湯、燒肉粽が名物。人と車の通る道が分けられていて歩きやすい。\n食べ歩きだけを軽く楽しみたい日に。",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%A7%E5%A4%8F%E5%A4%9C%E5%B8%82"
+  },
+  {
+   "rank": 5,
+   "name": "通化街夜市（臨江街観光夜市）",
+   "name_zh": "臨江街觀光夜市（通化街夜市）",
+   "area": "台北・大安",
+   "lat": 25.02983,
+   "lng": 121.55567,
+   "size_note": "全長約200m。前半は服飾・雑貨、後半が小吃（臺北市の公式ガイド）",
+   "body": "MRT 文湖線の六張犁駅から歩く。紅花紅桂香腸、石家割包、青上海生煎包、麻辣臭豆腐が名物。台北101から近く、観光客が少なめで歩きやすい。\n地元の人の夜市をのぞきたい人向け。",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%A8%E6%B1%9F%E8%A1%97%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82"
+  },
+  {
+   "rank": 6,
+   "name": "遼寧街夜市",
+   "name_zh": "遼寧街夜市",
+   "area": "台北・中山",
+   "lat": 25.04934,
+   "lng": 121.54217,
+   "size_note": "遼寧街の長安東路〜朱崙街の間。小さめの夜市（臺北市の公式ガイド）",
+   "body": "MRT 南京復興駅・南京東路駅から徒歩約10分（臺北市の公式ガイド）。炭火の海鮮、冇有有麵食、勝利號蚵仔煎、虱目魚肚、四神湯が名物。\n> 通路の中に突然現れる、あまり大きくない面白い形の夜市\n短時間で海鮮と小吃を食べたい人向け。",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%81%BC%E5%AF%A7%E8%A1%97%E5%A4%9C%E5%B8%82"
+  },
+  {
+   "rank": 7,
+   "name": "南機場夜市",
+   "name_zh": "南機場夜市",
+   "area": "台北・中正",
+   "lat": 25.02851,
+   "lng": 121.50602,
+   "size_note": "中華路二段307〜315巷の住宅街の路地。地元色が強い",
+   "body": "最寄りの MRT は西門駅（臺北市の公式ガイド）。蚵嗲、涼麵、水餃、生煎包、筒仔米糕が名物で、水餃子の店が多く「水餃街」とも呼ばれる。ミシュランのビブグルマンに推薦された店もある。\n2026年10月に一帯の再開発の契約が結ばれ、一部の店は移転や休業の見込み（[Wikipedia](https://zh.wikipedia.org/wiki/南機場夜市)）。行く前に Google マップで店を確かめる。\nにぎやかな地元の雰囲気で食べ歩きたい人向け。",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%A9%9F%E5%A0%B4%E5%A4%9C%E5%B8%82"
+  },
+  {
+   "rank": 8,
+   "name": "師大夜市（師大商圏）",
+   "name_zh": "師大夜市",
+   "area": "台北・大安",
+   "lat": 25.02416,
+   "lng": 121.52914,
+   "size_note": "夜市というより学生街の商店街。屋台の数は多くない",
+   "body": "師範大学の近く。近年は服飾・美容の店が飲食店より多い（[Wikipedia](https://zh.wikipedia.org/wiki/師大商圈)）。路地にカジュアルな店が並ぶ学生街で、屋台を食べ歩く場所ではない。\n食べ歩きなら他の夜市へ。街歩きとカフェに向く。",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B8%AB%E5%A4%A7%E5%A4%9C%E5%B8%82"
+  },
+  {
+   "rank": 9,
+   "name": "基隆廟口夜市",
+   "name_zh": "基隆廟口夜市",
+   "area": "基隆（台北の外）",
+   "lat": 25.12831,
+   "lng": 121.74358,
+   "size_note": "台北市の外にあるため別枠。奠濟宮の前の仁三路から、L字に続く屋台街。24時間営業の店もある（Wikipedia）",
+   "body": "台北駅から台鐵で基隆駅へ行き、駅から歩ける。奠濟宮の前の仁三路を中心に、天婦羅（甜不辣）、沙茶炒牛肉、豬腳、ルーローファンの店が並ぶ（[Wikipedia](https://zh.wikipedia.org/wiki/基隆廟口夜市)）。\n> 基隆の夜市のルーローファンが絶品すぎて、2回注文した。安いのに旅行中で一番美味しかった\n> キノコやアイスを食べ歩いて、旅の最後の夜をゆっくり楽しんだ\n九份から788のバスで基隆へ降りて、そのまま夜市に行く回り方ができる。",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BA%E9%9A%86%E5%BB%9F%E5%8F%A3%E5%A4%9C%E5%B8%82"
+  }
+ ],
+ "refs": [
+  {
+   "title": "臺北市の公式夜市ガイド（市場處）",
+   "url": "https://www-ws.gov.taipei/001/Upload/public/Attachment/212101016272.pdf"
+  },
+  {
+   "title": "Wikipedia「基隆廟口夜市」",
+   "url": "https://zh.wikipedia.org/wiki/基隆廟口夜市"
+  },
+  {
+   "title": "Wikipedia「南機場夜市」",
+   "url": "https://zh.wikipedia.org/wiki/南機場夜市"
+  }
+ ],
+ "photos": [
+  {
+   "src": "data/features/img/shilin-night.jpg",
+   "caption": "士林夜市。大南路の夜景",
+   "credit": "Junyu-K",
+   "license": "CC BY-SA 4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:202606_the_night_view_of_Danan_Rd._section_on_Shilin_Night_Market.jpg"
+  },
+  {
+   "src": "data/features/img/raohe-night.jpg",
+   "caption": "饒河街観光夜市",
+   "credit": "Felix Filnkoessl",
+   "license": "CC BY-SA 2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2017-07-02_Raohe_Street_Night_Market.jpg"
+  },
+  {
+   "src": "data/features/img/miaokou-entrance.jpg",
+   "caption": "基隆廟口夜市の入口",
+   "credit": "Bigmorr",
+   "license": "CC0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Keelung_Miaokou_Night_Market_Entrance_20240215.jpg"
+  }
+ ]
+}

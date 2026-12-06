@@ -1,0 +1,133 @@
+{
+ "id": "shifen",
+ "title": "線路の上で天燈を飛ばす町",
+ "title_zh": "十分",
+ "subtitle": "電車が通る線路のすぐ横で、願いを書いたランタンを上げられる",
+ "icon": "🏮",
+ "area": "新北",
+ "center": [
+  25.0426,
+  121.7766
+ ],
+ "zoom": 15,
+ "updated": "2026-12-06",
+ "sections": [
+  {
+   "title": "どんな場所？",
+   "body": "- 台鐵の平溪線の途中にある、線路沿いの小さな町。駅の外に天燈（ランタン）の店が並び、線路の上でランタンを上げられる\n- 天燈を合法的に上げられる範囲の中でも、十分は重要な拠点のひとつ。駅の周りに天燈の店・雑貨の店・食べ物の店が集まる（[新北市観光局のプレスリリース](https://newtaipei.travel/file/3818)）\n- 線路のすぐ脇に店が並び、電車が家の前を通る光景が名物（[新北市観光旅遊網](https://newtaipei.travel/zh-tw/regional/sightseeing/12)）\n> 雨が降っていたのは残念だったけど、天燈節でランタンを上げられた。スマホとDJIで良い動画がたくさん撮れて、最高だった"
+  },
+  {
+   "title": "アクセス",
+   "body": "- **行き方:** 台北駅から台鐵で瑞芳駅へ → 平溪線に乗り換えて十分駅。平溪線は八堵駅か瑞芳駅から乗る（[新北市観光旅遊網](https://newtaipei.travel/zh-tw/regional/sightseeing/12)）\n- **一日券:** 平溪/深澳雙支線一日周遊券が使える。発売駅は板橋・臺北・松山・基隆・八堵・瑞芳・猴硐・十分・平溪・菁桐など。全票120元（[北北基好玩卡の商品ページ](https://funpass.travel.taipei/product/info/6wlM?desc=AqZ8)）\n- **MRT からバス:** MRT 文湖線の木柵駅から台灣好行「木柵─平溪」線（795）。十分寮（十分老街）と十分遊客中心（十分瀑布）を通る\n- 豪雨のあとは運休になることがある。乗る前に[台鐵の運行状態](https://www.railway.gov.tw/)を見ておく\n"
+  },
+  {
+   "title": "おすすめポイント",
+   "body": "- **天燈上げ:** 願い事を書いて、線路の上で上げる\n> ランタンは10分くらいで上げられる。メッセージを書いて上げる体験だった\n- **雨でも楽しい:** 雨の日でも天燈は上げられた。動画はスマホでも十分撮れる\n- **十分瀑布:** 台湾最大の幕状（垂簾式）の滝。老街から歩いて行ける。観瀑吊橋や四廣潭吊橋を渡る道があり、眼鏡洞瀑布も歩いて行ける（[新北市観光局](https://newtaipei.travel/file/3818)）\n- **十分老街:** 駅を出た線路沿いの通り。天燈の店・雑貨・食べ物の店が並ぶ"
+  },
+  {
+   "title": "次の駅、望古・嶺腳・平溪・菁桐",
+   "body": "- 十分のあとに、時間があれば電車で先へ行ける。望古は静かな山の駅で、望古瀑布の遊歩道がある\n- 平溪は線路沿いの老街。屋根の上を電車が通る\n- 終点の菁桐は木造の駅舎と、願い事を書いた竹筒が並ぶ老街（いずれも[新北市観光局](https://newtaipei.travel/file/3818)）"
+  },
+  {
+   "title": "九份と合わせる",
+   "body": "- 十分 → 瑞芳 → バスで九份、の順に回ると、夕方に九份の提灯を見られる\n- 瑞芳駅は九份・平溪線・深澳線への乗り換えの拠点（[新北市観光局](https://newtaipei.travel/zh-tw/regional/sightseeing/13)）\n- 途中の猴硐駅は猫の村。猫好きなら立ち寄れる"
+  }
+ ],
+ "pins": [
+  {
+   "name": "瑞芳駅（台鐵）",
+   "name_zh": "瑞芳車站",
+   "icon": "🚆",
+   "lat": 25.10907,
+   "lng": 121.80605,
+   "note": "台北から台鐵で来て、平溪線に乗り換える",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E7%91%9E%E8%8A%B3%E8%BB%8A%E7%AB%99"
+  },
+  {
+   "name": "十分駅（台鐵）",
+   "name_zh": "十分車站",
+   "icon": "🚉",
+   "lat": 25.04109,
+   "lng": 121.77525,
+   "note": "線路沿いの十分老街の中心",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E5%88%86%E8%BB%8A%E7%AB%99%20%E5%B9%B3%E6%BA%AA"
+  },
+  {
+   "name": "十分老街（線路の上でランタン）",
+   "name_zh": "十分老街",
+   "icon": "🏮",
+   "lat": 25.04261,
+   "lng": 121.77662,
+   "note": "ランタンを上げられる線路沿いの通り",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E5%88%86%E8%80%81%E8%A1%97%20%E5%B9%B3%E6%BA%AA"
+  },
+  {
+   "name": "十分瀑布",
+   "name_zh": "十分瀑布",
+   "icon": "💧",
+   "lat": 25.04895,
+   "lng": 121.78731,
+   "note": "老街から歩いて行ける、幕のように広がる滝",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E5%88%86%E7%80%91%E5%B8%83"
+  },
+  {
+   "name": "猴硐駅",
+   "name_zh": "猴硐車站",
+   "icon": "🐈",
+   "lat": 25.08694,
+   "lng": 121.82907,
+   "note": "猫の村の駅。瑞芳の隣",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8C%B4%E7%A1%90%E8%BB%8A%E7%AB%99"
+  },
+  {
+   "name": "菁桐駅",
+   "name_zh": "菁桐車站",
+   "icon": "🚉",
+   "lat": 25.02388,
+   "lng": 121.72392,
+   "note": "平溪線の終点。木造の駅舎と願いの竹筒",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8F%81%E6%A1%90%E8%BB%8A%E7%AB%99"
+  }
+ ],
+ "refs": [
+  {
+   "title": "新北市観光局プレスリリース「平溪支線一日遊」",
+   "url": "https://newtaipei.travel/file/3818"
+  },
+  {
+   "title": "新北市観光旅遊網「平溪」",
+   "url": "https://newtaipei.travel/zh-tw/regional/sightseeing/12"
+  },
+  {
+   "title": "新北市観光旅遊網「瑞芳」",
+   "url": "https://newtaipei.travel/zh-tw/regional/sightseeing/13"
+  },
+  {
+   "title": "北北基好玩卡「平溪/深澳雙支線一日週遊券」",
+   "url": "https://funpass.travel.taipei/product/info/6wlM?desc=AqZ8"
+  }
+ ],
+ "photos": [
+  {
+   "src": "data/features/img/shifen-lantern.jpg",
+   "caption": "線路の上で天燈を広げる",
+   "credit": "xiquinhosilva",
+   "license": "CC BY 2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:TRA_DRC1029_and_Pingxi_Sky_Lanterns_at_Shifen_Old_Street_20171028.jpg"
+  },
+  {
+   "src": "data/features/img/shifen-street.jpg",
+   "caption": "十分老街。線路のすぐ脇でランタンを上げる",
+   "credit": "Chainwit.",
+   "license": "CC BY 4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:New_Taipei_-_Shifen_Old_Street_%E5%8D%81%E5%88%86%E8%80%81%E8%A1%97_(2025)_-_IMG_01.jpg"
+  },
+  {
+   "src": "data/features/img/shifen-waterfall.jpg",
+   "caption": "十分瀑布",
+   "credit": "Suicasmo",
+   "license": "CC BY-SA 4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shifen_Waterfall_20130902.jpg"
+  }
+ ]
+}
