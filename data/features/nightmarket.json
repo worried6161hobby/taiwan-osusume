@@ -3,9 +3,9 @@
  "type": "ranking",
  "title": "台北の夜市ガイド、迷ったら士林",
  "title_zh": "夜市",
- "subtitle": "まず行くのは士林。11の夜市の歩き方、名物、屋台図鑑まで",
+ "subtitle": "まず行くのは士林。11の夜市の歩き方、名物、食べ物図鑑まで",
  "updated": "2026-12-07",
- "lead": "**迷ったら士林夜市。** 台北市で最も大きく、観光客向けに整っているので、初めての夜市はここで間違いない。\n> 夜市のご飯は士林が一番美味しいと思う\n士林の次は、食べ歩きに集中できる饒河街（一本道）。3位以下はどれも規模が近いので、泊まる場所や次の予定の近くから選べばよい。大きさの根拠は、士林は「台北市で最も範囲が広い」、饒河街は「全長約600m」、臨江街は「全長約200m」と臺北市の公式ガイドに書かれている。基隆は台北市の外なので最後に置いた。順位は、1・2位は大きさ、3位以下は行きやすさで並べた。美味しい順ではない。\n下の「夜市の基本」と「屋台図鑑」を先に読んでおくと、食べ物を指さしで頼むのが楽になる。",
+ "lead": "**迷ったら士林夜市。** 台北市で最も大きく、観光客向けに整っているので、初めての夜市はここで間違いない。\n士林の次は、食べ歩きに集中できる饒河街（一本道）。3位以下はどれも規模が近いので、泊まる場所や次の予定の近くから選べばよい。大きさの根拠は、士林は「台北市で最も範囲が広い」、饒河街は「全長約600m」、臨江街は「全長約200m」と臺北市の公式ガイドに書かれている。基隆は台北市の外なので最後に置いた。順位は、1・2位は大きさ、3位以下は行きやすさで並べた。美味しい順ではない。\n下の「夜市の基本」と「夜市の食べ物図鑑」を先に読んでおくと、食べ物を指さしで頼むのが楽になる。",
  "items": [
   {
    "rank": 1,
@@ -15,20 +15,20 @@
    "lat": 25.08835,
    "lng": 121.5251,
    "size_note": "台北市で最も範囲が広い夜市（臺北市の公式ガイド）。外国人観光客がまず行く夜市",
-   "body": "MRT 淡水信義線の劍潭駅から歩いてすぐ。食べ物の屋台、ゲーム、服の店がそろった台北最大の夜市で、初めての夜市はここで間違いない。大雞排、大餅包小餅、蚵仔煎、胡椒餅が定番。\n> 顔ぐらいの大雞排は胃もたれしそうだけど、一度は食べてみてほしい\n> 夜市のご飯は士林が一番美味しいと思う。観光客向けで値段は高めだけど、台湾の夜市を一度体験するならここ",
+   "body": "MRT 淡水信義線の劍潭駅から歩いてすぐ。食べ物の屋台、ゲーム、服の店がそろった台北最大の夜市で、初めての夜市はここで間違いない。大雞排、大餅包小餅、蚵仔煎、胡椒餅が定番。\n> 夜市のご飯は士林が一番美味しいと思う。観光客向けで値段は高めだけど、台湾の夜市を一度体験するならここ",
    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A3%AB%E6%9E%97%E5%A4%9C%E5%B8%82",
    "photos": [
     {
      "src": "data/features/img/shilin-night.jpg",
      "caption": "大南路の夜景",
-     "credit": "Junyu-K",
+     "credit": "Junyu-K（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:202606_the_night_view_of_Danan_Rd._section_on_Shilin_Night_Market.jpg"
     },
     {
      "src": "data/img/place-classic-shilinnight-1.jpg",
      "caption": "大東路の人出",
-     "credit": "Ganmatthew",
+     "credit": "Ganmatthew（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY 4.0",
      "license_url": "https://creativecommons.org/licenses/by/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_Dadong_Road.jpg"
@@ -36,7 +36,7 @@
     {
      "src": "data/img/place-classic-shilinnight-2.jpg",
      "caption": "夜市の通り",
-     "credit": "Exec8",
+     "credit": "Exec8（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_02.jpg"
@@ -44,7 +44,7 @@
     {
      "src": "data/features/img/nm-shilin-anping.jpg",
      "caption": "安平街の入口",
-     "credit": "Kiyoteru Awaji",
+     "credit": "Kiyoteru Awaji（切り抜き・縮小あり）",
      "license": "CC BY 4.0",
      "license_url": "https://creativecommons.org/licenses/by/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:AnPing_Street,_Taipei_(Shilin_Night_Market).jpg"
@@ -52,7 +52,7 @@
     {
      "src": "data/features/img/nm-shilin-foodcourt.jpg",
      "caption": "士林市場の地下美食区",
-     "credit": "Francisco Anzola",
+     "credit": "Francisco Anzola（切り抜き・縮小あり）",
      "license": "CC BY 3.0",
      "license_url": "https://creativecommons.org/licenses/by/3.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Shilin_Market_Food_Court_(209274395).jpeg"
@@ -60,7 +60,7 @@
     {
      "src": "data/features/img/nm-shilin-skewer.jpg",
      "caption": "肉の串焼きの屋台",
-     "credit": "Aristorkle",
+     "credit": "Aristorkle（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Skewered_meat_sold_in_Shilin_Night_Market.jpg"
@@ -68,7 +68,7 @@
     {
      "src": "data/features/img/nm-shilin-stall.jpg",
      "caption": "値札が並ぶ屋台",
-     "credit": "NevinThompson",
+     "credit": "NevinThompson（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Yellow_food_stall_and_price_board,_Shilin_Night_Market,_Taipei,_June_2019.jpg"
@@ -119,7 +119,8 @@
    "picks": [
     "uv154"
    ],
-   "detail": "## 歩き方の流れ\n劍潭駅から基河路を南へ歩くと、すぐ夜市の入口にぶつかる。待ち合わせの目印は、駅前にある球体の建物（台北表演藝術中心）。\n\n1. **基河路の入口**：大雞排をはじめ、食べ物の屋台が集まる。最初に一つ食べて雰囲気をつかむ。\n2. **大東路・大南路**：胡椒餅、麺線、蚵仔煎、焼きエリンギなど小吃の中心。人が多いのでゆっくり進む。\n3. **士林市場**：屋根のある建物。地下は食べ物、1階はゲームと占い。\n\n## 士林市場の地下：美食区\n2025年4月に改装して再オープンした、冷房つきの屋内フードコート（士林市場の地下1階）。座席は約600席、店は35軒の予定で、台式鉄板焼、大餅包小餅、蚵仔煎、臭豆腐、小籠包、棺材板、台式ステーキ、パパイヤミルク、かき氷などがそろう（[食尚玩家](https://supertaste.tvbs.com.tw/food/354408)）。トイレと手洗い場もあり、暑い日や雨の日、座ってゆっくり食べたい時に向く。路面の屋台とは違う落ち着いた雰囲気で、座って食べ比べができる。\n\n## 士林市場の1階：ゲームと占い\n射的、輪投げ、エビ釣りなどの遊戯屋台が並び、占いの店もある。食べ歩きの合間に、友達と競って遊ぶのが楽しい。\n\n## 士林夜市のコツ\n- 平日の夕方、食事どきの前に着くと並ばずに買える。\n- 大雞排は一人一枚だと重いので、二人で分けるのも手。\n- 食べ歩きで荷物が増えるので、手をふさぐ買い物は帰り際に。\n> 士林に行くなら、顔よりでかいダージーパイをがぶりと。辛さなしでも頼める"
+   "detail": "## 歩き方の流れ\n劍潭駅を出て基河路を北へ歩くと、すぐ夜市の入口にぶつかる。待ち合わせの目印は、駅前にある球体の建物（台北表演藝術中心）。\n\n1. **基河路の入口**：大雞排をはじめ、食べ物の屋台が集まる。最初に一つ食べて雰囲気をつかむ。\n2. **大東路・大南路**：胡椒餅、麺線、蚵仔煎、焼きエリンギなど小吃の中心。人が多いのでゆっくり進む。\n3. **士林市場**：屋根のある建物。地下は食べ物、1階はゲームと占い。\n\n## 士林市場の地下：美食区\n2025年4月に改装して再オープンした、冷房つきの屋内フードコート（士林市場の地下1階）。座席は約600席、35軒の店が入り、台式鉄板焼、大餅包小餅、蚵仔煎、臭豆腐、小籠包、棺材板、台式ステーキ、パパイヤミルク、かき氷などがそろう（[食尚玩家](https://supertaste.tvbs.com.tw/food/354408)）。トイレと手洗い場もあり、暑い日や雨の日、座ってゆっくり食べたい時に向く。路面の屋台とは違う落ち着いた雰囲気で、座って食べ比べができる。\n\n## 士林市場の1階：ゲームと占い\n射的、輪投げ、エビ釣りなどの遊戯屋台が並び、占いの店もある。食べ歩きの合間に、友達と競って遊ぶのが楽しい。\n\n## 士林夜市のコツ\n- 平日の夕方、食事どきの前に着くと並ばずに買える。\n- 大雞排は一人一枚だと重いので、二人で分けるのも手。\n- 食べ歩きで荷物が増えるので、手をふさぐ買い物は帰り際に。\n> 士林に行くなら、顔よりでかいダージーパイをがぶりと。辛さなしでも頼める",
+   "short": "士林"
   },
   {
    "rank": 2,
@@ -129,20 +130,20 @@
    "lat": 25.05068,
    "lng": 121.57598,
    "size_note": "全長約600m。政府が計画した最初の観光夜市（臺北市の公式ガイド）",
-   "body": "MRT 松山駅（台鐵と同じ駅）から歩ける。入口の牌楼から奥の松山慈祐宮まで、一本道を行って戻るだけなので迷わない。入口の胡椒餅、薬燉排骨、臭豆腐、麺線が名物。\n> 観光客で賑わう夜市。顔ぐらいの大きさの大雞排は、胃もたれしそうだけど一度は食べてみて",
+   "body": "MRT 松山駅（台鐵と同じ駅）の5番出口から歩いて1分ほど。松山慈祐宮の脇の入口から西へ約600mの一本道を行って戻るだけなので迷わない。入口の胡椒餅、薬燉排骨、臭豆腐、麺線が名物。\n> 観光客で賑わう夜市。顔ぐらいの大きさの大雞排は、胃もたれしそうだけど一度は食べてみて",
    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%A5%92%E6%B2%B3%E8%A1%97%E8%A6%B3%E5%85%89%E5%A4%9C%E5%B8%82",
    "photos": [
     {
      "src": "data/features/img/raohe-night.jpg",
      "caption": "饒河街観光夜市",
-     "credit": "Felix Filnkoessl",
+     "credit": "Felix Filnkoessl（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY-SA 2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:2017-07-02_Raohe_Street_Night_Market.jpg"
     },
     {
      "src": "data/img/place-tw025-1.jpg",
      "caption": "西側の入口",
-     "credit": "Chung Shao Tung",
+     "credit": "Chung Shao Tung（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY-SA 2.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:West_Entrance_of_Raohe_Street_Night_Market_20080910.jpg"
@@ -150,7 +151,7 @@
     {
      "src": "data/img/place-tw025-2.jpg",
      "caption": "東側の入口の夜",
-     "credit": "Fauzty",
+     "credit": "Fauzty（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:East_Entrance_of_Raohe_Street_Night_Market_20060118_night.jpg"
@@ -158,7 +159,7 @@
     {
      "src": "data/features/img/nm-raohe-pepperbun.jpg",
      "caption": "入口の牌楼の下の胡椒餅の屋台",
-     "credit": "NevinThompson",
+     "credit": "NevinThompson（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Pepper_bun_stall_under_the_Raohe_Night_Market_gate,_Taipei,_June_2019.jpg"
@@ -166,7 +167,7 @@
     {
      "src": "data/features/img/nm-raohe-dumpling.jpg",
      "caption": "餃子とたれ",
-     "credit": "NevinThompson",
+     "credit": "NevinThompson（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Dumplings_and_sauces,_Raohe_Street_Night_Market,_Taipei,_June_2019.jpg"
@@ -174,7 +175,7 @@
     {
      "src": "data/features/img/nm-raohe-corn.jpg",
      "caption": "焼きトウモロコシの屋台",
-     "credit": "Banzai Hiroaki",
+     "credit": "Banzai Hiroaki（切り抜き・縮小あり）",
      "license": "CC BY 2.0",
      "license_url": "https://creativecommons.org/licenses/by/2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:A_corn_vendor_at_the_Raohe_Street_Night_Market_20090320.jpg"
@@ -182,7 +183,7 @@
     {
      "src": "data/features/img/nm-raohe-luwei.jpg",
      "caption": "滷味の屋台",
-     "credit": "Banzai Hiroaki",
+     "credit": "Banzai Hiroaki（切り抜き・縮小あり）",
      "license": "CC BY 2.0",
      "license_url": "https://creativecommons.org/licenses/by/2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:A_Lu-wei_vendor_at_Raohe_Street_Night_Market_20090320.jpg"
@@ -200,6 +201,11 @@
      "name_zh": "藥燉排骨",
      "shop": "陳董藥燉排骨",
      "desc": "薬材で煮込んだ豚のあばら肉のスープ。扱うのは薬燉排骨・薬燉羊肉・魯肉飯だけで、体が温まる"
+    },
+    {
+     "name": "大雞排",
+     "name_zh": "大雞排",
+     "desc": "顔ほどの大きさの鶏のから揚げ。味つけの粉を選べる"
     },
     {
      "name": "麺線と油飯",
@@ -238,10 +244,9 @@
      "desc": "焼いたパイナップルパンに冷たいアイスをのせる。熱さと冷たさの組み合わせが人気"
     }
    ],
-   "picks": [
-    "tw025"
-   ],
-   "detail": "## 歩き方の流れ\n松山駅の5番出口から、饒河街の西側の入口へ歩く。通りは約600mで、行って戻るだけ。\n\n1. **入口**：牌楼をくぐったすぐ脇が胡椒餅の屋台。行列ができるので、先に並ぶと後が楽。\n2. **通りの前半**：薬燉排骨、麺線、臭豆腐、滷味と、腹にたまるものが続く。\n3. **奥の松山慈祐宮**：1753年に建てられた古い廟。夜は赤い提灯と彫刻がきれいなので、ここで引き返す前に参道を見ていくとよい。\n4. **帰り道**：デザート系（芋頭酥、拔絲地瓜、冰火菠蘿）を買って駅へ。\n\n## コツ\n- 全長が短く一本道なので、迷って時間を失わない。夜市に慣れていない友達を連れていくのにも向く。\n- 通りの店は夕方から深夜0時ごろまで。早い時間のほうが胡椒餅の焼きたてに当たりやすい。\n- 近くの松山駅の周りにも、夜遅くまで開く店がある。\n> 顔ぐらいの大きさの大雞排は、胃もたれしそうだけど一度は食べてみて"
+   "picks": [],
+   "detail": "## 歩き方の流れ\n松山駅の5番出口を出ると、1分ほどで饒河街の入口に着く。通りは西へ約600mの一本道で、行って戻るだけ。\n\n1. **入口の松山慈祐宮と牌楼**：1753年に建てられた古い廟で、夜は赤い提灯と彫刻がきれい。福州世祖胡椒餅の屋台も廟の脇、牌楼のそばにある。行列ができるので、先に並んでおくと後が楽。\n2. **通りの前半**：薬燉排骨、麺線、臭豆腐、滷味と、腹にたまるものが続く。\n3. **西へ約600m**：突き当たりまで進んで、デザート系（芋頭酥、拔絲地瓜、冰火菠蘿）を買う。\n4. **引き返す**：同じ一本道を戻り、気になった店で二周目。\n\n## コツ\n- 全長が短く一本道なので、迷って時間を失わない。夜市に慣れていない友達を連れていくのにも向く。\n- 通りの店は夕方から深夜まで。早い時間のほうが胡椒餅の焼きたてに当たりやすい。\n- 近くの松山駅の周りにも、夜遅くまで開く店がある。",
+   "short": "饒河街"
   },
   {
    "rank": 3,
@@ -251,13 +256,13 @@
    "lat": 25.03839,
    "lng": 121.49841,
    "size_note": "50年以上の歴史。隣り合う華西街・廣州街・梧州街・西昌街の4つの観光夜市が集まる一帯（臺北市の公式ガイド）",
-   "body": "MRT 板南線の龍山寺駅から歩ける。かつては蛇料理の通りとして知られ、いまは老舗の小吃が並ぶ「ビブグルマンの一本道」。龍山寺にお参りしたあとの夕食にちょうどいい。",
+   "body": "MRT 板南線の龍山寺駅から歩ける。かつては蛇料理の通りとして知られ、いまはビブグルマンに選ばれた老舗の小吃が並ぶ一本道。龍山寺にお参りしたあとの夕食にちょうどいい。",
    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8F%AF%E8%A5%BF%E8%A1%97%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82",
    "photos": [
     {
      "src": "data/img/place-classic-huaxi-1.jpg",
      "caption": "華西街夜市",
-     "credit": "Yu tptw",
+     "credit": "Yu tptw（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Huaxi_Street_Tourist_Night_Market_paifang_20220617.jpg"
@@ -273,7 +278,7 @@
     {
      "src": "data/features/img/nm-huaxi-paifang.jpg",
      "caption": "牌楼の夜景",
-     "credit": "Deadkid dk",
+     "credit": "Deadkid dk（切り抜き・縮小あり）",
      "license": "CC BY-SA 3.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Huaxi_Street_Tourist_Night_Market_paifang_at_night_20120101.jpg"
@@ -281,7 +286,7 @@
     {
      "src": "data/features/img/nm-huaxi-crowd.jpg",
      "caption": "夜の人出",
-     "credit": "Wpcpey",
+     "credit": "Wpcpey（切り抜き・縮小あり）",
      "license": "CC BY 4.0",
      "license_url": "https://creativecommons.org/licenses/by/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Huaxi_Street_Tourist_Night_Market_2019.jpg"
@@ -289,7 +294,7 @@
     {
      "src": "data/features/img/nm-huaxi-street.jpg",
      "caption": "通りの屋台",
-     "credit": "Guillaume Paumier",
+     "credit": "Guillaume Paumier（切り抜き・縮小あり）",
      "license": "CC BY-SA 3.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Huaxi_Street_night_market_0188_-_Summer_2007.jpg"
@@ -299,12 +304,7 @@
     {
      "name": "台南担仔麺",
      "name_zh": "台南擔仔麵",
-     "desc": "小さな碗に肉そぼろとエビの出汁をのせた台南の麺。ビブグルマンの店が通りにある"
-    },
-    {
-     "name": "魯肉飯",
-     "name_zh": "滷肉飯",
-     "desc": "甘辛い豚そぼろをかけたご飯。小さな碗を二杯食べても軽い"
+     "desc": "小さな碗に肉そぼろとエビの出汁をのせた台南の麺"
     },
     {
      "name": "牛肉の炒め",
@@ -319,16 +319,17 @@
      "desc": "蒸した白いパンに豚の角煮と高菜、ピーナッツ粉をはさむ。台湾のハンバーガー"
     },
     {
-     "name": "冬瓜の煮物",
+     "name": "瓜仔肉と滷肉飯",
      "name_zh": "小王煮瓜",
      "shop": "小王煮瓜",
-     "desc": "瓜をやわらかく煮た小さな碗料理。ビブグルマンの老舗"
+     "desc": "看板は甘辛い豚そぼろの滷肉飯と、漬物の瓜と肉だんごを澄んだ出汁で蒸した瓜仔肉のスープ。ビブグルマンの老舗"
     }
    ],
    "picks": [
     "tw016"
    ],
-   "detail": "## 歩き方の流れ\n龍山寺駅から龍山寺へお参りし、そのまま西へ華西街の牌楼まで歩く。\n\n1. **龍山寺**：夕方にお参りしてから夜市へ。線香の煙の中の本殿は夜のほうが雰囲気がある。\n2. **華西街の牌楼**：ここから4本の通り（華西街・廣州街・梧州街・西昌街）が続く。\n3. **老舗の食堂を回る**：担仔麺、魯肉飯、刈包、炒牛肉、煮瓜の店が通りに点在する。2020年にはビブグルマンに3店が選ばれた（[Wikipedia](https://zh.wikipedia.org/wiki/華西街觀光夜市)）。\n\n## コツ\n- 人出は19時から22時ごろが多く、店の多くは23時半から24時に閉まる（[遊び方の記事](https://uptogo.com.tw/?p=1743070)）。店ごとに定休日が違うので、行く店は先に地図で営業日を見る。\n- 昔の蛇料理の店は、いまは数が減った。食べ歩きより、座って一品ずつ食べる夜市。"
+   "detail": "## 歩き方の流れ\n龍山寺駅から龍山寺へお参りし、そのまま西へ華西街の牌楼まで歩く。\n\n1. **龍山寺**：夕方にお参りしてから夜市へ。\n2. **華西街の牌楼**：ここから4本の通り（華西街・廣州街・梧州街・西昌街）が続く。\n3. **老舗の食堂を回る**：担仔麺、魯肉飯、刈包、炒牛肉、煮瓜の店が通りに点在する。2020年にはビブグルマンに3店が選ばれた（[Wikipedia](https://zh.wikipedia.org/wiki/華西街觀光夜市)）。\n\n## コツ\n- 人出は19時から22時ごろが多く、店の多くは23時半から24時に閉まる（[遊び方の記事](https://uptogo.com.tw/?p=1743070)）。店ごとに定休日が違うので、行く店は先に地図で営業日を見る。\n- 昔の蛇料理の店は、いまは数が減った。食べ歩きより、座って一品ずつ食べる夜市。",
+   "short": "華西街"
   },
   {
    "rank": 4,
@@ -344,7 +345,7 @@
     {
      "src": "data/img/place-classic-ningxia-1.jpg",
      "caption": "寧夏夜市",
-     "credit": "Kiyoteru Awaji",
+     "credit": "Kiyoteru Awaji（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY 4.0",
      "license_url": "https://creativecommons.org/licenses/by/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:NingXia_Road_(NingXia_Night_Market),_Taipei_(at_PingYang_Street).jpg"
@@ -352,7 +353,7 @@
     {
      "src": "data/img/place-classic-ningxia-2.jpg",
      "caption": "寧夏路の夜",
-     "credit": "Jonashtand",
+     "credit": "Jonashtand（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:202608_Ningxia_Road_Night_Market_03.jpg"
@@ -360,7 +361,7 @@
     {
      "src": "data/features/img/nm-ningxia-1.jpg",
      "caption": "夜の寧夏路",
-     "credit": "Jonashtand",
+     "credit": "Jonashtand（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:202608_Ningxia_Road_Night_Market_02.jpg"
@@ -368,7 +369,7 @@
     {
      "src": "data/features/img/nm-ningxia-2.jpg",
      "caption": "夜市の人出",
-     "credit": "Ji Soo Song",
+     "credit": "Ji Soo Song（切り抜き・縮小あり）",
      "license": "CC BY 2.0",
      "license_url": "https://creativecommons.org/licenses/by/2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Ningxia_Night_Market_2022.jpg"
@@ -400,13 +401,14 @@
     {
      "name": "台湾カステラ",
      "name_zh": "現烤蛋糕",
-     "desc": "焼きたての台湾カステラ。双連駅の近くにも、焼きたてを出す店がある"
+     "desc": "焼きたての台湾カステラ。雙連駅のそばに、焼きたてを出す店がある"
     }
    ],
    "picks": [
     "uv110"
    ],
-   "detail": "## 歩き方の流れ\n雙連駅から歩いて寧夏路へ入る。南京西路から民生西路までの短い区間で、全部食べ歩いても1時間かからない。\n\n1. **雙連駅側から**：入口近くに焼きたてカステラの店がある。軽く一つ食べて始める。\n2. **通りの中ほど**：劉芋仔、鶏肉飯、蚵仔煎など、地元の人が並ぶ店。\n3. **民生西路の手前**：イカの揚げ物など軽く食べられる屋台で締める。\n\n## コツ\n- 観光色の強い士林より、地元の小吃を選びたい人は寧夏のほうが向く。\n- 夜市のそばに、台北の古い通りの迪化街があり、昼に回るなら迪化街と組み合わせると効率がいい。\n- 2026年の情報では、通り全体で人気の15店ほどが知られる（[Marie Claire](https://www.marieclaire.com.tw/lifestyle/taste/88553)）。"
+   "detail": "## 歩き方の流れ\n雙連駅から歩いて寧夏路へ入る。南京西路から民生西路までの短い区間で、全部食べ歩いても1時間かからない。\n\n1. **雙連駅側から**：雙連駅のそばに焼きたてカステラの店がある。軽く一つ食べて、寧夏路へ入る。\n2. **通りの中ほど**：劉芋仔、鶏肉飯、蚵仔煎など、地元の人が並ぶ店。\n3. **民生西路の手前**：イカの揚げ物など軽く食べられる屋台で締める。\n\n## コツ\n- 観光色の強い士林より、地元の小吃を選びたい人は寧夏のほうが向く。\n- 夜市のそばに、台北の古い通りの迪化街があり、昼に回るなら迪化街と組み合わせると効率がいい。\n",
+   "short": "寧夏"
   },
   {
    "rank": 5,
@@ -416,13 +418,13 @@
    "lat": 25.02983,
    "lng": 121.55567,
    "size_note": "全長約200m。前半は服飾・雑貨、後半が小吃（臺北市の公式ガイド）",
-   "body": "MRT 淡水信義線の信義安和駅の3番出口から歩いて約5分。台北101から近く、観光客が少なめで歩きやすい。ビブグルマンの湯円、臭豆腐、芋圓、塩水鶏が名物。",
+   "body": "MRT 淡水信義線の信義安和駅の4番出口（エスカレーターなら3番出口）から歩いて5〜10分。台北101から近く、観光客が少なめで歩きやすい。ビブグルマンの湯円、臭豆腐、芋圓、塩水鶏が名物。",
    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%A8%E6%B1%9F%E8%A1%97%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82",
    "photos": [
     {
      "src": "data/img/place-classic-tonghua-1.jpg",
      "caption": "通化街夜市",
-     "credit": "vixyao",
+     "credit": "vixyao（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY-SA 2.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Linjiang_Street_Night_Market.jpg"
@@ -436,17 +438,9 @@
      "source_url": "https://commons.wikimedia.org/wiki/File:Linjiang_Street_Night_Market_20040610.jpg"
     },
     {
-     "src": "data/features/img/nm-linjiang-1.jpg",
-     "caption": "臨江街観光夜市",
-     "credit": "vixyao",
-     "license": "CC BY-SA 2.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-     "source_url": "https://commons.wikimedia.org/wiki/File:Linjiang_Street_Night_Market.jpg"
-    },
-    {
      "src": "data/features/img/nm-linjiang-2.jpg",
      "caption": "夜の臨江街",
-     "credit": "人人生來平等",
+     "credit": "人人生來平等（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:2024.6.15_Linjiang_Street_Night_Market.jpg"
@@ -454,7 +448,7 @@
     {
      "src": "data/features/img/nm-linjiang-gate.jpg",
      "caption": "入口",
-     "credit": "Ken Marshall",
+     "credit": "Ken Marshall（切り抜き・縮小あり）",
      "license": "CC BY 2.0",
      "license_url": "https://creativecommons.org/licenses/by/2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Linjiang_Street_Night_Market_entrance_20170517.jpg"
@@ -495,7 +489,8 @@
     "uv172",
     "uv183"
    ],
-   "detail": "## 歩き方の流れ\n信義安和駅の3番出口から通化街へ、五分ほど歩く。臨江街の入口は、通化街から少し入った所にある。\n\n1. **前半**：服や雑貨の店が並び、食べ歩きの屋台は少なめ。\n2. **後半の小吃エリア**：湯円、臭豆腐、塩水鶏、芋圓の店がある。\n3. **通化街側**：夜遅くまで開く仙草・愛玉のデザートで締める。\n\n## コツ\n- 全長約200mで短く、人が少なめ。台北101や信義エリアに泊まっているなら、ホテルから夜遅くでも寄りやすい。\n- 近くに小籠包の店もあり、夜市の前の腹ごしらえに使える。"
+   "detail": "## 歩き方の流れ\n信義安和駅の4番出口（エスカレーターを使うなら3番出口）から、通化街へ5〜10分歩く。臨江街の入口は、通化街から少し入った所にある。\n\n1. **前半**：服や雑貨の店が並び、食べ歩きの屋台は少なめ。\n2. **後半の小吃エリア**：湯円、臭豆腐、塩水鶏、芋圓の店がある。\n3. **通化街側**：夜遅くまで開く仙草・愛玉のデザートで締める。\n\n## コツ\n- 全長約200mで短く、人が少なめ。台北101や信義エリアに泊まっているなら、ホテルから夜遅くでも寄りやすい。\n- 近くに小籠包の店もあり、夜市の前の腹ごしらえに使える。",
+   "short": "臨江街"
   },
   {
    "rank": 6,
@@ -511,7 +506,7 @@
     {
      "src": "data/features/img/nm-gongguan-1.jpg",
      "caption": "公館夜市の夜",
-     "credit": "Exec8",
+     "credit": "Exec8（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Gongguan_Night_Market_01.jpg"
@@ -519,7 +514,7 @@
     {
      "src": "data/features/img/nm-gongguan-2.jpg",
      "caption": "屋台の並び",
-     "credit": "Exec8",
+     "credit": "Exec8（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Gongguan_Night_Market_02.jpg"
@@ -527,7 +522,7 @@
     {
      "src": "data/features/img/nm-gongguan-sweetpotato.jpg",
      "caption": "地瓜球の屋台",
-     "credit": "Maypollyanna",
+     "credit": "Maypollyanna（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:公館夜市地瓜球_2019.jpg"
@@ -535,7 +530,7 @@
     {
      "src": "data/features/img/nm-gongguan-tofu.jpg",
      "caption": "臭豆腐",
-     "credit": "Exec8",
+     "credit": "Exec8（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Stinky_Tofu_at_Gongguan_Night_Market.jpg"
@@ -543,7 +538,7 @@
     {
      "src": "data/features/img/nm-gongguan-tea.jpg",
      "caption": "タピオカミルクティー",
-     "credit": "Exec8",
+     "credit": "Exec8（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Pearl_Milk_Tea_at_Gongguan_Night_Market_1.jpg"
@@ -581,7 +576,8 @@
     "tw030",
     "uv267"
    ],
-   "detail": "## 歩き方の流れ\n公館駅から羅斯福路を歩き、夜市の通りへ入る。水源市場の方向へ行くと、ごはんの店も多い。\n\n- **夜市**：屋台は夕方から深夜0時半ごろまで。屋台の並びは短めで、30分あれば一回りできる。\n- **台湾大学の周り**：カフェ、ミルクティー、台式食堂が多く、学生街の雰囲気が楽しめる。\n- **水源市場の周り**：紫米芋頭糕、蔥肉包などの店が知られる（[食尚玩家](https://supertaste.tvbs.com.tw/review/348817)）。\n\n## コツ\n- 観光向けの夜市ではなく、地元の学生が通う日常の夜市。値段が低く、座って食べる店が多い。\n- 台北駅からは MRT で10分ほど。夜市めぐりの二軒目にもなる。"
+   "detail": "## 歩き方の流れ\n公館駅から羅斯福路を歩き、夜市の通りへ入る。水源市場の方向へ行くと、ごはんの店も多い。\n\n- **夜市**：屋台は夕方から深夜0時半ごろまで。屋台の並びは短めで、30分あれば一回りできる。\n- **台湾大学の周り**：カフェ、ミルクティー、台式食堂が多く、学生街の雰囲気が楽しめる。\n- **水源市場の周り**：紫米芋頭糕、蔥肉包などの店が知られる（[食尚玩家](https://supertaste.tvbs.com.tw/review/348817)）。\n\n## コツ\n- 観光向けの夜市ではなく、地元の学生が通う日常の夜市。値段が低く、座って食べる店が多い。\n- 台北駅からは MRT で10分ほど。夜市めぐりの二軒目にもなる。",
+   "short": "公館"
   },
   {
    "rank": 7,
@@ -597,7 +593,7 @@
     {
      "src": "data/features/img/nm-liaoning-1.jpg",
      "caption": "遼寧街夜市",
-     "credit": "rheins",
+     "credit": "rheins（切り抜き・縮小あり）",
      "license": "CC BY 3.0",
      "license_url": "https://creativecommons.org/licenses/by/3.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:辽宁街夜市_-_Liaoning_Street_Night_Market_-_2012.01_-_panoramio.jpg"
@@ -623,7 +619,8 @@
     }
    ],
    "picks": [],
-   "detail": "## 歩き方の流れ\n南京復興駅から遼寧街へ。夜市の表定の営業時間は18時から0時（[臺北市のお知らせ](https://travel.yam.com/article/139472)）。\n\n- 通り自体は短い。屋台を食べ歩くより、店に入って一品食べる使い方が向く。\n- 近くには黒胡麻麺の馬祖麺店などもある。\n- 週1回の定休日がある店が多いので、行く店は先に地図で営業日を見る。\n\n## コツ\n短時間で海鮮と小吃を食べたい日に。観光客が少なく、静かに食べられる。\n> 通路の中に突然現れる、あまり大きくない面白い形の夜市"
+   "detail": "## 歩き方の流れ\n南京復興駅から遼寧街へ。人出が多いのは18〜22時ごろ（[旅行メディアの記事](https://travel.yam.com/article/139472)）。\n\n- 通り自体は短い。屋台を食べ歩くより、店に入って一品食べる使い方が向く。\n- 近くには黒胡麻麺の馬祖麺店などもある。\n- 週1回の定休日がある店が多いので、行く店は先に地図で営業日を見る。\n\n## コツ\n短時間で海鮮と小吃を食べたい日に。観光客が少なく、静かに食べられる。",
+   "short": "遼寧街"
   },
   {
    "rank": 8,
@@ -647,7 +644,7 @@
     {
      "src": "data/features/img/nm-jingmei-2.jpg",
      "caption": "景美の夜市の通り",
-     "credit": "Blowing Puffer Fish",
+     "credit": "Blowing Puffer Fish（切り抜き・縮小あり）",
      "license": "CC BY 2.0",
      "license_url": "https://creativecommons.org/licenses/by/2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_-_景美夜市.jpg"
@@ -670,7 +667,7 @@
      "name": "鵝肉切仔麺",
      "name_zh": "鵝媽媽鵝肉切仔麵",
      "shop": "鵝媽媽鵝肉切仔麵",
-     "desc": "ガチョウ肉をのせた麺。ミシュランのビブグルマンの皿に載った店"
+     "desc": "ガチョウ肉をのせた麺。2019年にミシュランの皿（プレート）に選ばれた店"
     },
     {
      "name": "米粉湯",
@@ -692,7 +689,8 @@
     }
    ],
    "picks": [],
-   "detail": "## 歩き方の流れ\n景美駅の2番出口の周りに食べ物の店が多い。夕方17時ごろから営業する店が多く、18時ごろから人が増える。\n\n- 熱い店は開店前から行列になる。炭火焼きなど狙いの店は早めに。\n- 通りは観光地化しておらず、地元の人の夜食の場。\n\n## コツ\n- 台北駅から遠いので、台北市の南側（公館や新店方面）に泊まる日、または夜市に慣れた人向け。\n- 営業時間はおよそ17時から24時（旅行サイトの情報）。"
+   "detail": "## 歩き方の流れ\n景美駅の2番出口の周りに食べ物の店が多い。夕方17時ごろから営業する店が多く、18時ごろから人が増える。\n\n- 熱い店は開店前から行列になる。炭火焼きなど狙いの店は早めに。\n- 通りは観光地化しておらず、地元の人の夜食の場。\n\n## コツ\n- 台北駅から遠いので、台北市の南側（公館や新店方面）に泊まる日、または夜市に慣れた人向け。\n- 営業時間はおよそ17時から24時（旅行サイトの情報）。",
+   "short": "景美"
   },
   {
    "rank": 9,
@@ -702,21 +700,13 @@
    "lat": 25.02851,
    "lng": 121.50602,
    "size_note": "中華路二段307〜315巷の住宅街の路地。地元色が強い",
-   "body": "MRT 龍山寺駅から歩いて約17分、西門駅からは約25分。バスかタクシーが楽。水餃子の店が多く「水餃街」とも呼ばれる、地元色の強い夜市。\n2026年は一帯の再開発が進み、単元四は都美建設が事業者に決まった。着工は早くて2029年で、夜市は営業を続ける方針とされる（[三立新聞](https://www.setn.com/news/1881277)）。",
+   "body": "MRT 龍山寺駅から歩いて約17分、西門駅からは約25分。バスかタクシーが楽。水餃子の店が多く「水餃街」とも呼ばれる、地元色の強い夜市。\n一帯は再開発の対象で、2026年10月に契約が結ばれた。屋台は営業を続けられるよう調整中だが、一部の店は移転・休業の可能性がある（[三立新聞](https://www.setn.com/news/1881277)、[Wikipedia](https://zh.wikipedia.org/wiki/南機場夜市)）。",
    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%A9%9F%E5%A0%B4%E5%A4%9C%E5%B8%82",
    "photos": [
     {
      "src": "data/img/place-classic-nanjichang-1.jpg",
      "caption": "南機場夜市",
-     "credit": "Yu tptw",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "source_url": "https://commons.wikimedia.org/wiki/File:Nan_Ji_Chang_Night_Market_entrance.jpg"
-    },
-    {
-     "src": "data/features/img/nm-nanjichang-gate.jpg",
-     "caption": "夜市の入口",
-     "credit": "Yu tptw",
+     "credit": "Yu tptw（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY-SA 4.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Nan_Ji_Chang_Night_Market_entrance.jpg"
@@ -724,7 +714,7 @@
     {
      "src": "data/features/img/nm-nanjichang-night.jpg",
      "caption": "入口の夜",
-     "credit": "Ken Marshall",
+     "credit": "Ken Marshall（切り抜き・縮小あり）",
      "license": "CC BY 2.0",
      "license_url": "https://creativecommons.org/licenses/by/2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Nan_Ji_Chang_Night_Market_entrance_20140316_night.jpg"
@@ -732,7 +722,7 @@
     {
      "src": "data/features/img/nm-nanjichang-sign.jpg",
      "caption": "入口の看板",
-     "credit": "nakashi",
+     "credit": "nakashi（切り抜き・縮小あり）",
      "license": "CC BY-SA 2.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Nan_Ji_Chang_Night_Market_sign_20190309a_night.jpg"
@@ -761,7 +751,8 @@
     }
    ],
    "picks": [],
-   "detail": "## 歩き方の流れ\n龍山寺駅から歩くか、西門駅からバス・タクシーで向かう。\n\n- 路地は住宅街なので、静かに歩く。\n- 水餃子の店が多く、「水餃街」の名前で知られる。店を決めずに行列が長い店を選ぶのも手。\n- ミシュランのビブグルマンに推薦された店もある（[Wikipedia](https://zh.wikipedia.org/wiki/南機場夜市)）。\n\n## 再開発について\n単元四は事業者が決まり、着工は早くて2029年。夜市の営業は続ける方針と報じられている（[三立新聞](https://www.setn.com/news/1881277)、[経済日報](https://udn.com/news/story/7241/9662415)）。個別の店の移転は、行く前に Google マップで店を探すのが確実。"
+   "detail": "## 歩き方の流れ\n龍山寺駅から歩くか、西門駅からバス・タクシーで向かう。\n\n- 路地は住宅街なので、静かに歩く。\n- 水餃子の店が多く、「水餃街」の名前で知られる。店を決めずに行列が長い店を選ぶのも手。\n- ミシュランのビブグルマンに推薦された店もある（[Wikipedia](https://zh.wikipedia.org/wiki/南機場夜市)）。\n\n## 再開発について\n2026年10月に契約が結ばれ、着工は早くて2029年。屋台は営業を続けられるよう調整中で、一部の店は移転・休業の可能性がある（[三立新聞](https://www.setn.com/news/1881277)、[Wikipedia](https://zh.wikipedia.org/wiki/南機場夜市)）。行く前に Google マップで店の営業を見ておく。",
+   "short": "南機場"
   },
   {
    "rank": 10,
@@ -777,7 +768,7 @@
     {
      "src": "data/img/place-classic-shida-1.jpg",
      "caption": "師大夜市",
-     "credit": "Adam.iaizzi",
+     "credit": "Adam.iaizzi（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY 4.0",
      "license_url": "https://creativecommons.org/licenses/by/4.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:Shi-da-night-market.jpg"
@@ -785,7 +776,7 @@
     {
      "src": "data/img/place-classic-shida-2.jpg",
      "caption": "師大の路地",
-     "credit": "Kinden Kuo",
+     "credit": "Kinden Kuo（切り抜き・縮小あり）（切り抜き・縮小あり）",
      "license": "CC BY-SA 2.0",
      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B8%AB%E5%A4%A7%E5%A4%9C%E5%B8%82_-_2975218708.jpg"
@@ -796,13 +787,14 @@
      "name": "台湾式から揚げ",
      "name_zh": "炸雞",
      "shop": "SHI YUN Taiwanese Fried Chicken",
-     "desc": "行ったことのある人が口をそろえて勧める、揚げカツの店"
+     "desc": "台湾式の揚げカツの店"
     }
    ],
    "picks": [
     "tw031"
    ],
-   "detail": "## 歩き方\n学生街の路地を、店をのぞきながら歩く。\n\n- 飲食店より服や美容の店が多く、屋台は少ない。\n- 食べ歩きの夜市が目的なら、他の夜市を選ぶ。\n> たくさんの人がおすすめするだけあって、間違いない揚げカツの店"
+   "detail": "## 歩き方\n学生街の路地を、店をのぞきながら歩く。\n\n- 飲食店より服や美容の店が多く、屋台は少ない。\n- 食べ歩きの夜市が目的なら、他の夜市を選ぶ。\n> たくさんの人がおすすめするだけあって、間違いない揚げカツの店",
+   "short": "師大"
   },
   {
    "rank": 11,
@@ -829,21 +821,13 @@
      "license": "CC0",
      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
      "source_url": "https://commons.wikimedia.org/wiki/File:Miaokou_Night_Market_20240907_(IMG_8390).jpg"
-    },
-    {
-     "src": "data/img/place-tw208-2.jpg",
-     "caption": "入口の牌楼",
-     "credit": "Bigmorr",
-     "license": "CC0",
-     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "source_url": "https://commons.wikimedia.org/wiki/File:Keelung_Miaokou_Night_Market_Entrance_20240215.jpg"
     }
    ],
    "foods": [
     {
      "name": "魯肉飯",
      "name_zh": "滷肉飯",
-     "desc": "甘辛い豚そぼろのご飯。安くて量が多く、「2回食べた」と言いたくなる味"
+     "desc": "甘辛い豚そぼろのご飯。安くて量が多い"
     },
     {
      "name": "天婦羅",
@@ -861,10 +845,9 @@
      "desc": "じっくり煮た豚足"
     }
    ],
-   "picks": [
-    "tw208"
-   ],
-   "detail": "## 歩き方の流れ\n基隆駅から歩いて、奠濟宮の前の仁三路へ。\n\n- 台北から台鐵で約40分。夕方に行き、夜市で食べて帰る使い方ができる。\n- 九份から788のバスで基隆に下り、そのまま夜市に行く回り方もできる。\n> 基隆に来たら絶対行くべき夜市。ルーローファンが絶品で、旅行で一番美味しかった"
+   "picks": [],
+   "detail": "## 歩き方の流れ\n基隆駅から歩いて、奠濟宮の前の仁三路へ。\n\n- 台北から台鐵で約40分。夕方に行き、夜市で食べて帰る使い方ができる。\n- 九份から788のバスで基隆に下り、そのまま夜市に行く回り方もできる。\n- 台北に戻る台鐵の終電を先に調べておく。",
+   "short": "基隆"
   }
  ],
  "refs": [
@@ -913,33 +896,10 @@
    "url": "https://zh.wikipedia.org/wiki/華西街觀光夜市"
   }
  ],
- "photos": [
-  {
-   "src": "data/features/img/shilin-night.jpg",
-   "caption": "大南路の夜景",
-   "credit": "Junyu-K",
-   "license": "CC BY-SA 4.0",
-   "source_url": "https://commons.wikimedia.org/wiki/File:202606_the_night_view_of_Danan_Rd._section_on_Shilin_Night_Market.jpg"
-  },
-  {
-   "src": "data/features/img/raohe-night.jpg",
-   "caption": "饒河街観光夜市",
-   "credit": "Felix Filnkoessl",
-   "license": "CC BY-SA 2.0",
-   "source_url": "https://commons.wikimedia.org/wiki/File:2017-07-02_Raohe_Street_Night_Market.jpg"
-  },
-  {
-   "src": "data/features/img/miaokou-entrance.jpg",
-   "caption": "基隆廟口夜市の入口",
-   "credit": "Bigmorr",
-   "license": "CC0",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Keelung_Miaokou_Night_Market_Entrance_20240215.jpg"
-  }
- ],
  "sections": [
   {
    "title": "夜市の基本と楽しみ方",
-   "body": "## いつ行く\n- 営業は**夕方17時ごろから深夜0時すぎ**まで。店ごとに時間はばらばらで、早く閉まる店も、遅くまでの店もある。\n- 週末は大混雑。平日、食事どきを少し外した**17〜18時台**が歩きやすい。\n- 屋台の看板は台湾華語。店の営業日は変わるので、行く直前に Google マップで見る。\n\n## 持ち物\n- **小銭と少額の紙幣**。屋台は現金のみの店が多い。夜市に両替所はない。\n- **ウェットティッシュ**。手づかみで食べる物が多い。\n- **ゴミ袋**になる小さなビニール。ゴミ箱は少ない。\n\n## 食べ方\n- 注文は**指さしでよい**。メモやスマホの写真を見せると早い。\n- **行列は目印**。地元の人が並ぶ店は外れにくい。\n- 量が多いので、友達と分けて少しずつ多くの店を回る。\n\n## 気をつけること\n- **トイレは少ない**。駅や店で先に済ませる。\n- **はぐれた時の集合場所**を、最初に決める。人が多く、スマホの電波も混む。\n- **スリ・置き引き**に注意。リュックは前に抱える。\n- **お酒**は置いていない店が多い。飲みたい時は先に買って持ち込む。\n- 臭豆腐のにおいは、近づくと強い。苦手なら風上を歩く。"
+   "body": "## 行く前に決めておくこと\n- **集合場所**：人が多くスマホの電波も混むので、はぐれた時に会う場所を最初に決める。駅の出口や入口の牌楼が分かりやすい。\n- **帰りの足**：MRT の最終は24時前後。夜市の閉まる時間より先に、帰りの電車かタクシーを見ておく。\n- **時間帯**：営業は夕方から深夜まで。週末は大混雑なので、平日の17〜18時台が歩きやすい。店の営業日は変わるので、直前に Google マップで見る。\n\n## お金と持ち物\n- **小銭と少額の紙幣**。現金だけの屋台が多く、夜市に両替所はない。\n- **ウェットティッシュ**。手づかみで食べる物が多い。\n- **小さなビニール袋**。ゴミ箱が少ないので、串や容器を入れる。\n\n## 食べ方のコツ\n- 注文は**指さしでよい**。メモやスマホの写真を見せると早い。\n- **行列は目印**。地元の人が並ぶ店は外れにくい。\n- 量が多いので、友達と分けて少しずつ多くの店を回る。\n- 飲み物は先に買うと、歩きながらでも楽。お酒を置いていない店が多いので、飲みたい時は先に買って持ち込む。\n- 屋台は料理ごとに専門店が分かれている。ひとつの屋台で満腹にせず、一品ずつ回る。\n\n## 気をつけること\n- **スリ・置き引き**：リュックは前に抱える。\n- **トイレ**は少ない。駅や店で先に済ませる。\n- **臭豆腐のにおい**は、近づくと強い。苦手なら風上を歩く。\n- **雨の日**は、屋根のある夜市を選ぶ。士林市場の地下の美食区なら濡れずに食べられる。\n- **辛さ**は「辣」の字を見たら強めと思っておく。"
   },
   {
    "title": "初めての夜市の回り方",
@@ -947,7 +907,7 @@
   }
  ],
  "glossary": {
-  "title": "屋台図鑑",
+  "title": "夜市の食べ物図鑑",
   "items": [
    {
     "name": "小籠包",
@@ -956,60 +916,22 @@
     "dish": "xiaolongbao"
    },
    {
-    "name": "豆花",
-    "name_zh": "豆花",
-    "desc": "やわらかい豆腐のデザート。甘いシロップや、落花生・小豆・タピオカをのせる。",
-    "dish": "douhua"
+    "name": "水煎包",
+    "name_zh": "水煎包",
+    "desc": "底を焼きつけた小さな肉まん。皮はもちもちで、底はぱりっとしている。",
+    "dish": "shuijianbao"
    },
    {
-    "name": "フルーツジュース",
-    "name_zh": "果汁",
-    "desc": "台湾はパパイヤ、スイカ、マンゴーなどの生ジュースの店が多い。パパイヤミルクが名物。",
-    "photo": {
-     "src": "data/features/img/nm-food-juice.jpg",
-     "caption": "パパイヤミルクなどの果汁店",
-     "credit": "bryan... from Taipei, Taiwan",
-     "license": "CC BY-SA 2.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-     "source_url": "https://commons.wikimedia.org/wiki/File:Food_木瓜牛奶,_哈密瓜牛奶,_光華木瓜牛奶大王,_光華夜市,_高雄_(15747947605).jpg"
-    }
+    "name": "蚵仔煎",
+    "name_zh": "蚵仔煎",
+    "desc": "牡蠣、卵、青菜、でんぷん生地を焼いた物。甘いたれをかける。",
+    "dish": "oa"
    },
    {
     "name": "麺線",
     "name_zh": "麵線",
     "desc": "とろみのある出汁に極細の麺が入った汁もの。屋台では小どんぶりで、量が少ない。",
     "dish": "mianxian"
-   },
-   {
-    "name": "地瓜球",
-    "name_zh": "地瓜球",
-    "desc": "さつまいも粉の団子を揚げたおやつ。外はかりっと、中はもちもち。",
-    "photo": {
-     "src": "data/features/img/nm-gongguan-sweetpotato.jpg",
-     "caption": "公館夜市の地瓜球",
-     "credit": "Maypollyanna",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "source_url": "https://commons.wikimedia.org/wiki/File:公館夜市地瓜球_2019.jpg"
-    }
-   },
-   {
-    "name": "焼きトウモロコシ",
-    "name_zh": "烤玉米",
-    "desc": "炭火で焼いてたれをぬる。甘じょっぱい匂いに釣られる。",
-    "photo": {
-     "src": "data/features/img/nm-raohe-corn.jpg",
-     "caption": "饒河街の焼きトウモロコシ",
-     "credit": "Banzai Hiroaki",
-     "license": "CC BY 2.0",
-     "license_url": "https://creativecommons.org/licenses/by/2.0",
-     "source_url": "https://commons.wikimedia.org/wiki/File:A_corn_vendor_at_the_Raohe_Street_Night_Market_20090320.jpg"
-    }
-   },
-   {
-    "name": "焼きエリンギ",
-    "name_zh": "烤杏鮑菇",
-    "desc": "太いエリンギを厚切りにして焼き、たれと香辛料をつける。肉のような歯ごたえ。"
    },
    {
     "name": "葱油餅",
@@ -1022,37 +944,6 @@
     "name_zh": "割包",
     "desc": "蒸した白いパンに煮豚、高菜、ピーナッツ粉をはさむ。台湾のハンバーガー。",
     "dish": "guabao"
-   },
-   {
-    "name": "芋頭の揚げ菓子",
-    "name_zh": "芋仔",
-    "desc": "タロイモのペーストに卵黄や肉でんぶを包んで揚げる。寧夏夜市のビブグルマンの店が有名。"
-   },
-   {
-    "name": "滷味",
-    "name_zh": "滷味",
-    "desc": "好きな具（練り物、野菜、肉）を選び、甘辛い煮汁で煮るか、冷やしてあえる。量り売り。",
-    "photo": {
-     "src": "data/features/img/nm-food-luwei.jpg",
-     "caption": "滷味",
-     "credit": "Jonathan Lin",
-     "license": "CC BY-SA 2.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-     "source_url": "https://commons.wikimedia.org/wiki/File:Lu_Wei_滷味.jpg"
-    }
-   },
-   {
-    "name": "花生捲冰淇淋",
-    "name_zh": "花生捲冰淇淋",
-    "desc": "薄い皮に、削ったピーナッツ菓子とアイスと香菜を巻く。夜市や九份で人気。",
-    "photo": {
-     "src": "data/features/img/nm-food-peanut.jpg",
-     "caption": "花生捲冰淇淋",
-     "credit": "阿道",
-     "license": "CC BY-SA 4.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-     "source_url": "https://commons.wikimedia.org/wiki/File:A-Zhu_Peanut_Ice_Cream_Roll_20250814.jpg"
-    }
    },
    {
     "name": "胡椒餅",
@@ -1073,16 +964,91 @@
     "dish": "choudoufu"
    },
    {
-    "name": "蚵仔煎",
-    "name_zh": "蚵仔煎",
-    "desc": "牡蠣、卵、青菜、でんぷん生地を焼いた物。甘いたれをかける。",
-    "dish": "oa"
+    "name": "滷味",
+    "name_zh": "滷味",
+    "desc": "好きな具（練り物、野菜、肉）を選び、甘辛い煮汁で煮るか、冷やしてあえる。量り売り。",
+    "photo": {
+     "src": "data/features/img/nm-food-luwei.jpg",
+     "caption": "滷味",
+     "credit": "Jonathan Lin（切り抜き・縮小あり）",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Lu_Wei_滷味.jpg"
+    }
+   },
+   {
+    "name": "地瓜球",
+    "name_zh": "地瓜球",
+    "desc": "さつまいも粉の団子を揚げたおやつ。外はかりっと、中はもちもち。",
+    "photo": {
+     "src": "data/features/img/nm-gongguan-sweetpotato.jpg",
+     "caption": "公館夜市の地瓜球",
+     "credit": "Maypollyanna（切り抜き・縮小あり）",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:公館夜市地瓜球_2019.jpg"
+    }
+   },
+   {
+    "name": "焼きトウモロコシ",
+    "name_zh": "烤玉米",
+    "desc": "炭火で焼いてたれをぬる。甘じょっぱい匂いに釣られる。",
+    "photo": {
+     "src": "data/features/img/nm-raohe-corn.jpg",
+     "caption": "饒河街の焼きトウモロコシ",
+     "credit": "Banzai Hiroaki（切り抜き・縮小あり）",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:A_corn_vendor_at_the_Raohe_Street_Night_Market_20090320.jpg"
+    }
+   },
+   {
+    "name": "豆花",
+    "name_zh": "豆花",
+    "desc": "やわらかい豆腐のデザート。甘いシロップや、落花生・小豆・タピオカをのせる。",
+    "dish": "douhua"
+   },
+   {
+    "name": "花生捲冰淇淋",
+    "name_zh": "花生捲冰淇淋",
+    "desc": "薄い皮に、削ったピーナッツ菓子とアイスと香菜を巻く。夜市や九份で人気。",
+    "photo": {
+     "src": "data/features/img/nm-food-peanut.jpg",
+     "caption": "花生捲冰淇淋",
+     "credit": "阿道（切り抜き・縮小あり）",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:A-Zhu_Peanut_Ice_Cream_Roll_20250814.jpg"
+    }
+   },
+   {
+    "name": "フルーツジュース",
+    "name_zh": "果汁",
+    "desc": "台湾はパパイヤ、スイカ、マンゴーなどの生ジュースの店が多い。パパイヤミルクが名物。",
+    "photo": {
+     "src": "data/features/img/nm-food-juice.jpg",
+     "caption": "パパイヤミルクなどの果汁店",
+     "credit": "bryan... from Taipei, Taiwan（切り抜き・縮小あり）",
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Food_木瓜牛奶,_哈密瓜牛奶,_光華木瓜牛奶大王,_光華夜市,_高雄_(15747947605).jpg"
+    }
    },
    {
     "name": "珍珠奶茶",
     "name_zh": "珍珠奶茶",
     "desc": "タピオカ入りのミルクティー。甘さと氷の量を選ぶ。",
     "dish": "tapioca"
+   },
+   {
+    "name": "焼きエリンギ",
+    "name_zh": "烤杏鮑菇",
+    "desc": "太いエリンギを厚切りにして焼き、たれと香辛料をつける。肉のような歯ごたえ。"
+   },
+   {
+    "name": "芋頭の揚げ菓子",
+    "name_zh": "芋仔",
+    "desc": "タロイモのペーストに卵黄や肉でんぶを包んで揚げる。寧夏夜市のビブグルマンの店が有名。"
    }
   ]
  }

@@ -1522,6 +1522,20 @@
       secBlocks();
       var ih = el('h3', 'f-items-h', '行く順のおすすめ（' + pins.length + '）');
       box.appendChild(ih);
+      var toc = el('nav', 'f-toc');
+      toc.setAttribute('aria-label', '夜市へ移動');
+      pins.forEach(function (p) {
+        var t = el('button', 'f-toc-b');
+        t.type = 'button';
+        t.appendChild(el('span', 'f-toc-n', String(p._n)));
+        t.appendChild(document.createTextNode(p.short || p.name));
+        t.onclick = function () {
+          var target = document.getElementById('fi-' + p._n);
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        };
+        toc.appendChild(t);
+      });
+      box.appendChild(toc);
       pins.forEach(function (p) { box.appendChild(itemArticle(p)); });
     }
     var photos = (f.photos || []).filter(function (x) { return x && x.src; });
