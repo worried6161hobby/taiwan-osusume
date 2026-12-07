@@ -1332,6 +1332,120 @@
     'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/',
     'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/'
   };
+
+  // ---------- 特集の図鑑・イチオシ・夜市の誌面 ----------
+  function placeById(id) { return state.all.filter(function (p) { return p.id === id; })[0]; }
+  // イチオシ: その店のカード（写真・★・行った・一言。押すと既存の詳細シート）を目立たせて並べる
+  function picksBox(ids, label) {
+    var list = (ids || []).map(placeById).filter(Boolean);
+    if (!list.length) return null;
+    var box = el('div', 'f-picks');
+    var h = el('div', 'f-picks-h');
+    h.appendChild(ic('stamp'));
+    h.appendChild(document.createTextNode(label || 'イチオシ'));
+    box.appendChild(h);
+    var ul = el('ul', 'f-picks-l');
+    list.forEach(function (p) { ul.appendChild(cardEl(p, false, 0, 'li')); });
+    box.appendChild(ul);
+    return box;
+  }
+  function creditLine(x) {
+    var c = el('div', 'g-cr');
+    c.appendChild(document.createTextNode(x.credit || ''));
+    if (x.license) {
+      c.appendChild(document.createTextNode(' ／ '));
+      var la = el(httpUrl(x.license_url || LICENSE_URL[x.license]) ? 'a' : 'span', null, x.license);
+      var lu = x.license_url || LICENSE_URL[x.license];
+      if (httpUrl(lu)) { la.href = lu; la.target = '_blank'; la.rel = 'noopener'; }
+      c.appendChild(la);
+    }
+    if (httpUrl(x.source_url)) {
+      c.appendChild(document.createTextNode(' ／ '));
+      var sa = el('a', null, '元ページ');
+      sa.href = x.source_url; sa.target = '_blank'; sa.rel = 'noopener';
+      c.appendChild(sa);
+    }
+    return c;
+  }
+  // 図鑑: 写真・名前・中国語・説明の2列グリッド。写真は photo、無ければ dish（data/dishes.json の id）の1枚目
+  function glossaryBox(g) {
+    if (!g || !Array.isArray(g.items) || !g.items.length) return null;
+    var box = el('section', 'f-gloss');
+    box.appendChild(el('h3', 'f-gloss-h', g.title || '図鑑'));
+    var ul = el('ul', 'f-gloss-l');
+    g.items.forEach(function (it) {
+      if (!it || !it.name) return;
+      var li = el('li', 'g-it');
+      var ph = it.photo && it.photo.src ? it.photo : photosOf(it.dish ? dishById(it.dish) : null)[0];
+      if (ph) {
+        var fig = el('div', 'g-ph');
+        fig.appendChild(photoImg(ph, true, it.name));
+        li.appendChild(fig);
+      }
+      li.appendChild(el('div', 'g-nm', it.name));
+      if (it.name_zh) { var z = el('div', 'zh', it.name_zh); z.lang = 'zh-Hant'; li.appendChild(z); }
+      if (it.desc) li.appendChild(el('p', 'g-ds', it.desc));
+      if (ph) li.appendChild(creditLine(ph));
+      ul.appendChild(li);
+    });
+    box.appendChild(ul);
+    return box;
+  }
+  function foodsBox(foods) {
+    var list = (foods || []).filter(function (x) { return x && x.name; });
+    if (!list.length) return null;
+    var box = el('div', 'f-foods');
+    var h = el('div', 'f-foods-h');
+    h.appendChild(ic('utensils'));
+    h.appendChild(document.createTextNode('食べたい物'));
+    box.appendChild(h);
+    var ul = el('ul', 'f-foods-l');
+    list.forEach(function (x) {
+      var li = el('li', 'f-food');
+      var t = el('div', 'ff-t');
+      t.appendChild(el('span', 'ff-n', x.name));
+      if (x.name_zh && plain(x.name_zh) !== plain(x.name)) { var z = el('span', 'zh', x.name_zh); z.lang = 'zh-Hant'; t.appendChild(z); }
+      li.appendChild(t);
+      var m = [x.shop, x.price].filter(Boolean).join(' · ');
+      if (m) li.appendChild(el('div', 'ff-m', m));
+      if (x.desc) li.appendChild(el('p', 'ff-d', x.desc));
+      ul.appendChild(li);
+    });
+    box.appendChild(ul);
+    return box;
+  }
+  // 誌面の夜市1つ: 番号・写真・規模・本文・イチオシ・食べたい物・詳しい歩き方（折りたたみ）・Google マップ
+  function itemArticle(p) {
+    var a = el('article', 'f-item');
+    a.id = 'fi-' + p._n;
+    var hd = el('header', 'fi-h');
+    hd.appendChild(el('span', 'f-num rk', String(p._n)));
+    var tt = el('div', 'fi-t');
+    tt.appendChild(el('h3', 'fi-n', p.name));
+    if (p.name_zh && plain(p.name_zh) !== plain(p.name)) { var z = el('div', 'zh', p.name_zh); z.lang = 'zh-Hant'; tt.appendChild(z); }
+    hd.appendChild(tt);
+    a.appendChild(hd);
+    var ph = photosOf(p);
+    if (ph.length) a.appendChild(photoStrip(ph, p.name + 'の写真'));
+    var mt = [p.area, p.size_note].filter(Boolean).join(' · ');
+    if (mt) a.appendChild(el('div', 'f-rmeta', mt));
+    if (p.body) a.appendChild(mdBlock(p.body));
+    var pk = picksBox(p.picks);
+    if (pk) a.appendChild(pk);
+    var fd = foodsBox(p.foods);
+    if (fd) a.appendChild(fd);
+    if (p.detail) {
+      var d = el('details', 'f-sec f-detail');
+      d.appendChild(el('summary', null, 'この夜市の詳しい歩き方'));
+      d.appendChild(mdBlock(p.detail));
+      a.appendChild(d);
+    }
+    var g = el('a', 'btn', 'Google マップ');
+    g.appendChild(ic('external-link'));
+    g.href = featGmaps(p); g.target = '_blank'; g.rel = 'noopener';
+    a.appendChild(g);
+    return a;
+  }
   function renderFeature(f) {
     var box = $('feature');
     box.textContent = '';
@@ -1355,12 +1469,14 @@
         .map(function (x) { var o = {}; for (var k in x.p) o[k] = x.p[k]; o._n = x.r; o.note = o.size_note || ''; return o; })
       : (f.pins || []).filter(function (p) { return p && p.name; });
     function numOf(p, i) { return ranking ? p._n : i + 1; }
+    // 豪華版（sections・図鑑・写真・食べたい物・詳しい歩き方などがある ranking）は誌面で出す。無ければ今までの一覧
+    var mag = ranking && ((f.sections || []).length || f.glossary || pins.some(function (p) { return photosOf(p).length || (p.foods || []).length || p.detail || (p.picks || []).length; }));
     function leadBox() { var lb = el('div', 'f-lead'); lb.appendChild(mdBlock(f.lead)); return lb; }
     if (ranking && f.lead) box.appendChild(leadBox());
     var mapDiv = el('div', 'f-map');
     box.appendChild(mapDiv);
     var list = el('ol', 'f-pins');
-    pins.forEach(function (p, i) {
+    if (!mag) pins.forEach(function (p, i) {
       var li = el('li');
       li.appendChild(el('span', 'f-num' + (ranking ? ' rk' : ''), String(numOf(p, i))));
       var b = el('div', 'f-pbody');
@@ -1379,12 +1495,33 @@
       list.appendChild(li);
     });
     // 場所の一覧は地図のすぐ下に開いて置く（地図の番号と名前が離れないように）
-    var pl = el('details', 'f-sec');
-    pl.open = true;
-    pl.appendChild(el('summary', null, (ranking ? '行く順のおすすめ（' : '場所の一覧（') + pins.length + '）'));
-    pl.appendChild(list);
-    box.appendChild(pl);
+    if (!mag) {
+      var pl = el('details', 'f-sec');
+      pl.open = true;
+      pl.appendChild(el('summary', null, (ranking ? '行く順のおすすめ（' : '場所の一覧（') + pins.length + '）'));
+      pl.appendChild(list);
+      box.appendChild(pl);
+    }
 
+    function secBlocks() {
+      (f.sections || []).forEach(function (sec, i) {
+        var d = el('details', 'f-sec');
+        if (i === 0) d.open = true;
+        d.appendChild(el('summary', null, sec.title));
+        d.appendChild(mdBlock(sec.body));
+        var spk = picksBox(sec.picks);
+        if (spk) d.appendChild(spk);
+        box.appendChild(d);
+      });
+      var gl = glossaryBox(f.glossary);
+      if (gl) box.appendChild(gl);
+    }
+    if (mag) {
+      secBlocks();
+      var ih = el('h3', 'f-items-h', '行く順のおすすめ（' + pins.length + '）');
+      box.appendChild(ih);
+      pins.forEach(function (p) { box.appendChild(itemArticle(p)); });
+    }
     var photos = (f.photos || []).filter(function (x) { return x && x.src; });
     if (photos.length) {
       var ph = el('div', 'f-photos');
@@ -1406,13 +1543,7 @@
       });
       box.appendChild(ph);
     }
-    (f.sections || []).forEach(function (sec, i) {
-      var d = el('details', 'f-sec');
-      if (i === 0) d.open = true;
-      d.appendChild(el('summary', null, sec.title));
-      d.appendChild(mdBlock(sec.body));
-      box.appendChild(d);
-    });
+    if (!mag) secBlocks();
     // 出典の断り書きは末尾（参考ページの上）
     if (!ranking && f.lead) box.appendChild(leadBox());
     if ((f.refs || []).length) {
