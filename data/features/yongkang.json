@@ -2,7 +2,7 @@
   "id": "yongkang",
   "title": "永康街、食べ歩きとかわいい雑貨の通り",
   "title_zh": "永康街",
-  "subtitle": "東門駅から歩く。小籠包・ネギもち・かき氷・雑貨を1〜2時間でひと回り",
+  "subtitle": "東門駅から歩く。小籠包・ネギもち・かき氷・雑貨",
   "area": "台北",
   "center": [
     25.0322,
@@ -10,36 +10,33 @@
   ],
   "zoom": 16,
   "updated": "2026-12-07",
-  "lead": "永康街は、MRT 東門駅から歩いてすぐの短い通り。小籠包・ネギもち・かき氷・牛肉麺・お茶道具・雑貨が、信義路から南へ数百メートルの間に集まっている。食事どきは行列になるので、人気店は整理券や時間ずらしで回る。",
+  "lead": "永康街は、東門駅の南に延びる短い通り。小籠包、ネギもち、かき氷、牛肉麺、茶器と雑貨の店が、数百メートルの間に小さく並ぶ。食事どきは行列になるので、整理券をもらえる店は先に番号を取ってから歩く。",
   "sections": [
     {
       "title": "歩き方（東門駅から）",
-      "body": "- **最寄り駅:** MRT 東門駅（赤線・橙線の乗り換え駅）。永康街は駅から南へ歩いてすぐ\n- **歩く順の例:**\n  1. 東門駅 → 鼎泰豐 新生店（信義路二段277号・東門駅6番出口）で先に整理券をもらう\n  2. 待つ間に永康街へ入り、天津蔥抓餅で一つ買い歩き\n  3. 永康公園のまわりで雑貨・茶器の店をのぞく\n  4. 思慕昔でかき氷（人数で分ける）\n  5. 夕方は永康牛肉麺館か、小籠包の店で食事\n- **所要:** 食べ歩きと買い物で2〜3時間。通りは信義路から南へ数百メートルで、歩く距離は短い\n- **混む時間:** 昼どきと夕食どきは行列になる。整理券のある店は、先に番号をもらってから歩く\n> 永康街はスイーツを食べた後に、さらにスイーツを入れたくなる街。気ままに食べ歩ける。"
+      "body": "- **最寄り駅:** MRT 東門駅（赤線・橙線）。通りは信義路から南へ数百メートル\n- **歩く順の例:**\n  1. 東門駅6番出口の近くで、鼎泰豐 新生店の整理券をもらう\n  2. 呼ばれるまで永康街を南へ歩き、天津蔥抓餅を買って食べ歩く\n  3. 永康公園のまわりで、雑貨と茶器の店をのぞく\n  4. 戻って小籠包。そのあと思慕昔でかき氷、または永康牛肉麺館で締める\n- **所要:** 食べ歩きだけなら1〜2時間。座って食べる店を入れるなら2〜3時間\n> 永康街はスイーツを食べた後に、さらにスイーツを入れたくなる街。気ままに食べ歩ける。"
     },
     {
-      "title": "食べ歩きの店",
-      "body": "- **鼎泰豐（ディンタイフォン）:** 台湾の小籠包の名店。**2026年の今は、信義路二段194号の本店がテイクアウト専門**で、店内で食べるなら新生店（信義路二段277号）へ行く。営業は平日11:00〜20:30、土日祝10:00〜20:30。店頭で整理券をもらい、番号が表示されたら入る。公式サイトや専用アプリで待ち時間を見られる。2026年6月に約5%値上げし、小籠包は10個で290元（[Funliday](https://www.funliday.com/posts/?p=162457)、[公式サイト](https://www.dintaifung.com.tw/jp/index.php)）\n- **天津蔥抓餅（テンシンツォンジュアビン）:** ネギ入りの生地を鉄板で焼いた、外はさくっと中はもちもちのおやつ。テイクアウト専門で、卵・ハム・チーズなどを巻いてもらう。全部入りの「總匯」が一番人気。永康街6巷1号。小腹のすく時間は並ぶことが多い\n> スコーンのお店と、最後は天津葱抓餅。食べ歩きが止まらない。\n- **好公道金雞園（永康街28-1号）:** 庶民的な小籠包・焼売の店。1階はテイクアウト、**食事は2階**。1階の厨房を抜けた奥の階段から上がる\n- **杭州小籠湯包（杭州南路二段17・19号）:** 永康街の外だが東門駅から近い、小籠包専門店。ミシュランガイド台北に掲載されている（[ミシュランガイド](https://guide.michelin.com/tw/taipei/hang-zhou-xiao-long-bao-da-an/restaurant)）\n> 東門の杭州小籠湯包は、来客を案内する高級枠に入れていた。台湾に来た人にまず食べさせたい一軒。\n- 小籠包は薄い皮の中に熱いスープが入っている。レンゲにのせて皮を破り、先にスープを飲むとやけどしない",
+      "title": "小籠包を2軒",
+      "body": "- **鼎泰豐（ディンタイフォン）:** 台湾を代表する小籠包の店。信義路二段194号の本店はテイクアウト専門で、店内で食べるなら**新生店（信義路二段277号）**へ行く。平日は11:00〜20:30。土日祝の開店は10:00とも10:30とも書かれているので、公式サイトかアプリで見てから行く。店頭で番号の紙をもらい、掲示板に番号が出たら入る。2026年6月に約5%値上がりして、小籠包は10個で290元（[Funliday](https://www.funliday.com/posts/?p=162457)、[公式サイト](https://www.dintaifung.com.tw/jp/index.php)）\n- **杭州小籠湯包（杭州南路二段17・19号）:** 永康街から西へ歩く小籠包の専門店。ミシュランガイド台北に載っている（[ミシュランガイド](https://guide.michelin.com/tw/taipei/hang-zhou-xiao-long-bao-da-an/restaurant)）\n> 小籠包ならトップ5に入る。うまかった。\n- 小籠包は熱いスープが入っている。レンゲにのせて少し冷まし、皮をやぶってスープを先に飲む"
+    },
+    {
+      "title": "歩きながら食べる",
+      "body": "- **天津蔥抓餅:** 刻みネギを折り込んだ生地を焼く、屋台のパンケーキ。卵・ハム・チーズなどを足せて、全部のせは「總匯」。持ち帰り専門で、永康街6巷1号。小腹のすく時間は並ぶことが多い",
       "picks": [
         "tw028"
       ]
     },
     {
-      "title": "麺とごはん",
-      "body": "- **永康牛肉麺館（金山南路二段31巷17号）:** 永康公園のそばの屋台から始まった、60年以上の牛肉麺の店。辛い赤いスープの「紅燒牛肉麵」が看板で、辛いのが苦手なら澄んだスープの「清燉牛肉麵」。毎日11:00〜20:30。昼どきは並ぶが、席が多く回転は早い（[Funliday](https://www.funliday.com/posts/?p=46132)）\n> 牛肉麺は赤身の肉に熱いスープをかけて食べるタイプ。柔らかくて、また友達を連れて行きたいと思うほど美味しかった。\n- 牛肉麺の「牛肉」は肉入り、「牛筋」はすじ肉入り。両方食べたいなら「半筋半肉」",
+      "title": "麺とかき氷",
+      "body": "- **永康牛肉麺館（金山南路二段31巷17号）:** 永康公園のそばの屋台から始まった、60年以上の店。看板は、濃い色の辛口スープの紅燒牛肉麵で、辛さは頼むときに選べる。毎日11:00〜20:30。昼は混むが席が多い（[Funliday](https://www.funliday.com/posts/?p=46132)）\n> 牛肉麺は赤身の肉に熱いスープをかけて食べるタイプ。柔らかくて、また友達を連れて行きたいと思うほど美味しかった。\n- **思慕昔 二館（麗水街16号）:** マンゴーかき氷の店。看板の「超級雪酪芒果雪花冰」は、雪花氷にマンゴーとソルベがのる。1杯が大きいので、分け合う前提で頼む。日〜木10:30〜22:00、金土10:30〜22:30。マンゴーの旬は夏なので、12月は旬の外（[Funliday](https://www.funliday.com/posts/?p=46132)）",
       "picks": [
         "uv032"
       ]
     },
     {
-      "title": "かき氷・豆花・お茶",
-      "body": "- **思慕昔（スムージー・ハウス）:** 永康街で一番人気のマンゴーかき氷。看板は「超級雪酪芒果雪花冰」で、ふわふわの雪花氷にマンゴーとマンゴーソルベがのる。量が多く、2〜3人で1つ分けるのが向く。二館（麗水街16号）は日〜木10:30〜22:00、金土10:30〜22:30（[Funliday](https://www.funliday.com/posts/?p=46132)）\n- **マンゴーは夏が旬。** 12月に行くなら、マンゴー以外のかき氷や豆花も候補に入れる。メニューは店頭で見て決める\n- **白水豆花（永康街34号）:** 台湾東部の宜蘭で人気になった豆花の店。ピーナッツの麦芽糖固め・タピオカ・パクチーなど、変わったトッピングがある。行列ができる\n- 台湾茶を持ち帰りたい人は、次の「かわいい雑貨・お土産」の茶器の店ものぞく",
-      "picks": [
-        "uv006"
-      ]
-    },
-    {
-      "title": "かわいい雑貨・お土産",
-      "body": "- 永康街は雑貨・茶器・ソープなどの小さな店が多い。通りの中ほど（永康公園の周辺）に固まっている\n- **10/10 HOPE 永康店:** 雑貨の店\n- **宜龍茶器:** 台湾茶の茶器の店。鶯歌の店と同じブランドの品が入っている\n- 持ち歩きやすい物から選ぶ。茶器は割れやすいので、帰りの荷物に入れる前に包みを厚くしてもらう",
+      "title": "雑貨と茶器",
+      "body": "- **10/10 HOPE 永康店:** 雑貨を見たいという友達に付き合って入った店。買い物の寄り道に向く\n- **宜龍茶器:** 台湾茶の茶器の店。鶯歌の店と同じブランドの品が入っている\n- 茶器は割れやすい。帰りの荷物に入れる前に、包みを厚くしてもらう",
       "picks": [
         "tw3011",
         "tw3008"
@@ -64,28 +61,28 @@
       "name": "鼎泰豐 新生店",
       "name_zh": "鼎泰豐 新生店",
       "icon": "🥟",
-      "lat": null,
-      "lng": null,
-      "note": "店内で食べるならここ。信義路二段277号・東門駅6番出口。整理券を先にもらう",
+      "lat": 25.0338424,
+      "lng": 121.5320635,
+      "note": "店内で食べるならここ。信義路二段277号。整理券を先にもらう",
       "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%BC%8E%E6%B3%B0%E8%B1%90%20%E4%BF%A1%E7%BE%A9%E8%B7%AF%E4%BA%8C%E6%AE%B5277%E8%99%9F"
     },
     {
       "name": "天津蔥抓餅",
       "name_zh": "天津蔥抓餅",
       "icon": "🫓",
-      "lat": null,
-      "lng": null,
-      "note": "永康街6巷1号。テイクアウト。全部入りの總匯",
+      "lat": 25.03265,
+      "lng": 121.52969,
+      "note": "永康街6巷1号。持ち帰り専門。全部のせは總匯",
       "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E6%B4%A5%E8%94%A5%E6%8A%93%E9%A4%85%20%E6%B0%B8%E5%BA%B7%E8%A1%976%E5%B7%B71%E8%99%9F"
     },
     {
-      "name": "思慕昔 本館",
-      "name_zh": "思慕昔 本館",
+      "name": "思慕昔 二館",
+      "name_zh": "思慕昔二館",
       "icon": "🍧",
-      "lat": 25.032391,
-      "lng": 121.529773,
-      "note": "マンゴーかき氷。量が多いので分ける",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%80%9D%E6%85%95%E6%98%94%20%E6%B0%B8%E5%BA%B7%E8%A1%97"
+      "lat": 25.031969,
+      "lng": 121.5287988,
+      "note": "マンゴーかき氷。麗水街16号。1杯が大きい",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%80%9D%E6%85%95%E6%98%94%20%E9%BA%97%E6%B0%B4%E8%A1%9716%E8%99%9F"
     },
     {
       "name": "永康公園",
@@ -115,15 +112,6 @@
       "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%9C%E9%BE%8D%E8%8C%B6%E5%99%A8"
     },
     {
-      "name": "好公道金雞園",
-      "name_zh": "好公道金雞園",
-      "icon": "🥟",
-      "lat": 25.030744,
-      "lng": 121.529442,
-      "note": "庶民的な小籠包。食事は2階",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E5%85%AC%E9%81%93%E9%87%91%E9%9B%9E%E5%9C%92%20%E6%B0%B8%E5%BA%B7%E8%A1%97"
-    },
-    {
       "name": "永康牛肉麺館",
       "name_zh": "永康牛肉麵",
       "icon": "🍜",
@@ -136,9 +124,9 @@
       "name": "杭州小籠湯包",
       "name_zh": "杭州小籠湯包",
       "icon": "🥟",
-      "lat": null,
-      "lng": null,
-      "note": "杭州南路二段17・19号。東門駅から近い小籠包専門店",
+      "lat": 25.0340787,
+      "lng": 121.5237494,
+      "note": "杭州南路二段17・19号。小籠包の専門店",
       "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%AD%E5%B7%9E%E5%B0%8F%E7%B1%A0%E6%B9%AF%E5%8C%85%20%E6%9D%AD%E5%B7%9E%E5%8D%97%E8%B7%AF%E4%BA%8C%E6%AE%B5"
     }
   ],
@@ -148,32 +136,26 @@
       {
         "name": "小籠包",
         "name_zh": "小籠湯包",
-        "desc": "薄い皮に肉あんとスープを閉じ込めた小さな蒸し餃子。レンゲにのせて皮を破り、まずスープを飲む。",
+        "desc": "皮の中に肉あんとスープが入った蒸しもの。熱いので、レンゲの上で冷ましてから食べる。",
         "dish": "xiaolongbao"
       },
       {
         "name": "葱抓餅",
         "name_zh": "蔥抓餅",
-        "desc": "葱入りの生地を焼いた、外はさくっと中はもちもちの軽食。卵やハムを巻いてもらう。",
+        "desc": "刻みネギ入りの生地を何層にも折って焼いた、屋台のパンケーキ。卵やチーズを足す。",
         "dish": "congzhua"
       },
       {
         "name": "牛肉麺",
         "name_zh": "牛肉麵",
-        "desc": "煮込んだ牛肉がのった麺。赤い辛いスープと、澄んだスープがある。",
+        "desc": "煮込んだ牛肉をのせた麺。醤油ベースの辛口が定番。",
         "dish": "niurou"
       },
       {
         "name": "マンゴーかき氷",
         "name_zh": "芒果雪花冰",
-        "desc": "ミルクの雪花氷にマンゴーをのせた物。夏が旬で、量が多い。",
+        "desc": "ミルク味の雪花氷にマンゴーをのせた物。夏が旬。",
         "dish": "mango"
-      },
-      {
-        "name": "豆花",
-        "name_zh": "豆花",
-        "desc": "やわらかい豆腐のデザート。シロップやタピオカ、豆などのトッピングを選ぶ。",
-        "dish": "douhua"
       }
     ]
   },
@@ -198,11 +180,11 @@
   "photos": [
     {
       "src": "data/features/img/yongkang-street.jpg",
-      "caption": "永康街のあたり",
-      "credit": "MAm ROFOW 022（縮小あり）",
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E5%A4%A7%E5%AE%89%E5%8D%80_Da%27An_%E6%B0%B8%E5%BA%B7%E8%A1%97_Yongkang_Street_March_2024_R12S_606.jpg"
+      "caption": "永康街の昼のにぎわい",
+      "credit": "David Baron（縮小あり）",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:People_visit_Yongkang_shopping_street_in_Taipei.jpg"
     },
     {
       "src": "data/features/img/yongkang-lane.jpg",
@@ -213,28 +195,28 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Green_pedestrian_lane_near_Yongkang_Street,_Taipei,_March_2026.jpg"
     },
     {
+      "src": "data/features/img/yongkang-quiet.jpg",
+      "caption": "永康街から1本入った細い路地",
+      "credit": "NevinThompson（縮小あり）",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quiet_back_lane_with_planters,_Yongkang_Street_area,_Taipei,_March_2026.jpg"
+    },
+    {
+      "src": "data/features/img/yongkang-xlb.jpg",
+      "caption": "鼎泰豐の小籠包（2009年撮影）",
+      "credit": "Banzai Hiroaki（縮小あり）",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Steamed_xiaolongbao_served_in_a_traditional_Chinese_steaming_basket_at_a_Din_Tai_Fung_restaurant_in_Taipei_20090321.jpg"
+    },
+    {
       "src": "data/features/img/yongkang-smoothie.jpg",
-      "caption": "かき氷の店・思慕昔の前",
+      "caption": "思慕昔の店先（2015年撮影）",
       "credit": "Sun Taro（縮小あり）",
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:2015-05-02_a_baobing_restaurant_at_Yongkang_Street,_Taipei.jpg"
-    },
-    {
-      "src": "data/features/img/yongkang-xlb.jpg",
-      "caption": "鼎泰豐の小籠包",
-      "credit": "MAm ROFOW 022（縮小あり）",
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E5%A4%A7%E5%AE%89%E5%8D%80_Da%27An_%E4%BF%A1%E7%BE%A9%E8%B7%AF%E4%BA%8C%E6%AE%B5_Xinyi_Road_%E9%BC%8E%E6%B3%B0%E8%B1%90_Din_Tai_Fung_Restaurant_food_March_2024_R12S_118.jpg"
-    },
-    {
-      "src": "data/features/img/yongkang-park.jpg",
-      "caption": "永康公園のそばの小道と豆花の店",
-      "credit": "MAm ROFOW 022（縮小あり）",
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E6%B0%B8%E5%BA%B7%E8%A1%97_YongKang_Street_Park_March_2024_R12S_228.jpg"
     }
   ]
 }
