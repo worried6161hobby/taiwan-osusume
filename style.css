@@ -474,3 +474,4 @@ span.ph-a{color:var(--sub);text-decoration:none}
 @media (min-width:900px){
   .f-gloss-l{grid-template-columns:repeat(3,1fr)}
 }
+.f-md .f-md-h{font-family:var(--serif);font-size:var(--t2);font-weight:700;margin:var(--s4) 0 var(--s2);color:var(--ink)}

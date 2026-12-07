@@ -1225,6 +1225,8 @@
     var box = el('div', 'f-md'), ul = null;
     String(text || '').split('\n').forEach(function (ln) {
       if (!ln.trim()) { ul = null; return; }
+      var hd = /^\s*#{2,4}\s+(.*)$/.exec(ln);
+      if (hd) { ul = null; var h = el('h4', 'f-md-h'); inlineMd(h, hd[1]); box.appendChild(h); return; }
       var v = /^\s*>\s+(.*)$/.exec(ln);
       if (v) {
         ul = null;
