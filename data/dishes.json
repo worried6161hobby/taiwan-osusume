@@ -99,14 +99,6 @@
         "license": "CC BY-SA 2.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:15_pan_fried_dumplings_of_Bafang_Yunji_20150305.jpg"
-      },
-      {
-        "src": "data/img/dish-guotie-2.jpg",
-        "caption": "焼き餃子",
-        "credit": "Ken Marshall",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Soy_milk_and_pan_fried_dumplings_of_Bafang_Yunji_20130827.jpg"
       }
     ]
   },
@@ -715,14 +707,6 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:DSCF0604_Skewers_of_grilled_meatballs_and_sausages_sizzling_in_a_savory_sauce_at_a_bustling_night_market_food_stall.jpg"
-      },
-      {
-        "src": "data/img/dish-skewer-2.jpg",
-        "caption": "串焼き",
-        "credit": "Fred Hsu on en.wikipedia",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Taipei_GongGuan_Night_Market_Yakitori_FRD_8580.jpg"
       }
     ]
   },
@@ -1023,14 +1007,6 @@
         "license": "CC BY-SA 2.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Roastedgoose.jpg"
-      },
-      {
-        "src": "data/img/dish-goose-2.jpg",
-        "caption": "ガチョウ",
-        "credit": "Sengkang",
-        "license": "CC BY-SA 3.0",
-        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Ximending_20,_Dec_06.JPG"
       }
     ]
   },
@@ -1307,10 +1283,10 @@
       {
         "src": "data/img/dish-yuyuan-1.jpg",
         "caption": "芋圓",
-        "credit": "KQuhen",
+        "credit": "SIA YANG",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lai_A-Po_Taro_Balls_Jiufen_taro_balls.jpg"
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taro_ball.jpg"
       },
       {
         "src": "data/img/dish-yuyuan-2.jpg",
@@ -1458,11 +1434,11 @@
       },
       {
         "src": "data/img/dish-castella-2.jpg",
-        "caption": "台湾カステラ",
-        "credit": "bryan... from Taipei, Taiwan",
+        "caption": "カステラ",
+        "credit": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
         "license": "CC BY-SA 2.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8A%A0%E5%A3%BD%E6%89%8B%E4%BB%A5%E7%BE%85,_%E5%88%9D%E5%BF%83%E8%8F%93%E5%AF%AE,_%E5%8F%B0%E5%8C%97_(21196452819).jpg"
+        "source_url": "https://commons.wikimedia.org/wiki/File:20200204_TivoliCoimbra_5953_(49655944622).jpg"
       }
     ]
   },
@@ -1605,10 +1581,10 @@
       {
         "src": "data/img/dish-milktea-1.jpg",
         "caption": "ミルクティー",
-        "credit": "Rory Finneren",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:50_Lan_Bubble_Tea_in_Taichung_20141201.jpg"
+        "credit": "Toby Oxborrow",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:50_Lan_Bubble_Tea%27s_Bubbles_20061226.jpg"
       },
       {
         "src": "data/img/dish-milktea-2.jpg",
@@ -1665,18 +1641,18 @@
       {
         "src": "data/img/dish-coffee-1.jpg",
         "caption": "コーヒー",
-        "credit": "Solomon203",
+        "credit": "User: (WT-shared) Shoestring at  wts wikivoyage",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_ice_coffee_from_85C_Bakery_Cafe_20151120.jpg"
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lightness_restaurant_and_cafe_002,_Tainan,_Taiwan.JPG"
       },
       {
         "src": "data/img/dish-coffee-2.jpg",
         "caption": "コーヒー",
-        "credit": "Solomon203",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_ice_coffee_from_City_Cafe_20151222.jpg"
+        "credit": "fullfen666",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E6%96%B0%E7%AB%B9%E6%99%AF%E9%BB%9E%E3%80%91%E8%A1%97%E8%A7%92%E8%B2%A8%E6%AB%83%E5%B1%8B_(31741490531).jpg"
       },
       {
         "src": "data/img/dish-coffee-3.jpg",
