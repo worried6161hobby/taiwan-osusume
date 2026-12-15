@@ -501,3 +501,9 @@ span.ph-a{color:var(--sub);text-decoration:none}
 .near-back{margin-bottom:var(--s1)}
 .near-panel{max-height:56vh}
 @media (min-width:900px){.near-panel{max-height:calc(100vh - 32px)}}
+/* 特集: 名前から Google マップへ */
+.f-gl{color:inherit;text-decoration:underline;text-decoration-color:var(--edge);text-underline-offset:3px;display:inline-flex;align-items:center;gap:var(--s1)}
+.f-gl .ic,.f-gl svg,.f-gl img{width:14px;height:14px;opacity:.7;flex:none}
+.f-gl-ic{min-width:44px;min-height:44px;justify-content:center;text-decoration:none;margin-left:var(--s1);vertical-align:middle}
+.f-pin.pk{background:var(--shu);color:var(--white)}
+.f-pin-n{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:var(--shu);color:var(--white);font-size:var(--t0);font-weight:700;margin-right:var(--s2);vertical-align:middle}

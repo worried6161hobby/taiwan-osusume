@@ -74,8 +74,8 @@
    "name": "貓空茶屋",
    "name_zh": "貓空茶屋",
    "icon": "🍦",
-   "lat": null,
-   "lng": null,
+   "lat": 24.96905,
+   "lng": 121.58835,
    "note": "猫空駅から徒歩1分。猫の形のソフトクリーム。猫はいない",
    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%B2%93%E7%A9%BA%E8%8C%B6%E5%B1%8B"
   }

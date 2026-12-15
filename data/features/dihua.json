@@ -1,244 +1,271 @@
 {
-  "id": "dihua",
-  "title": "迪化街、問屋街の古い街並みを歩く",
-  "title_zh": "迪化街",
-  "subtitle": "乾物・布・お茶の街。古い建物の雑貨店、縁結びの廟",
-  "area": "台北",
-  "center": [
-    25.0585,
-    121.51
-  ],
-  "zoom": 15,
-  "updated": "2026-12-07",
-  "lead": "迪化街は、台北で一番古い問屋街の一つ。このあたりは「大稲埕」と呼ばれ、1860年の開港以来、川の貿易で栄えた。今も乾物・漢方・布の店が並び、古い建物を直したカフェや雑貨店が増えている。北の大橋頭駅から南の北門駅へ、1本の通りを下って歩く。",
-  "sections": [
-    {
-      "title": "歩き方（大橋頭駅から北門駅へ）",
-      "body": "- **入口:** MRT 大橋頭駅（橙線）の1・2番出口から、迪化街の北端まで徒歩約5分\n- **出口:** 通りを南まで歩ききると、MRT 北門駅（緑線）の2・3番出口まで約7分（[Funliday](https://www.funliday.com/posts/dihua-street/)）\n- **歩く順（北から南へ。番号は迪化街一段の番地）:**\n  1. 十連棟（362号）で古い建物を見る\n  2. 李日勝（203号）、導演的豆花店（224巷24号）。豆花で一休み\n  3. 新芳春茶行（民生西路309号）で台湾茶の歴史を見る\n  4. 霞海城隍廟（61号）でお参り\n  5. 永樂市場（21号）と小藝埕（34号）を見て、北門駅へ\n- **所要:** 買い物と休憩を入れて2〜3時間\n- 月曜は休みの店が多い（永樂市場の1階、導演的豆花店など）。歩道が狭い所があるので、荷物は小さくする"
-    },
-    {
-      "title": "古い建物と廟",
-      "body": "- **十連棟（迪化街一段362号）:** バロック風の2階部分が10棟つながった建物。1912年から建つ。通りの一番北で、写真映えする\n- **霞海城隍廟（迪化街一段61号）:** 縁結びで知られる、小さな廟。恋愛成就を祈る人が多い。参拝は無料で、**6:16〜19:47**。線香と金紙のセットは廟内で買う。日本語の説明がある（[Funliday](https://www.funliday.com/posts/dihua-street/)）\n- **永樂市場（迪化街一段21号）:** 台湾で一番大きな布の市場。1階は食品・惣菜の市場（8〜18時・月曜休）、2〜3階が布や仕立ての店（9〜19時・日曜休）。1階の油飯（おこわ）の店は行列ができる\n- **小藝埕（迪化街一段34号）:** 1917年に建てられた旧薬局の洋館。外壁の店名のレリーフが目印。書店・カフェ・ギフトショップが入っている\n- **大稲埕ビジターセンター（迪化街一段44号）:** チャイナドレスを着て街歩きができる。無料で、**ネットで事前予約が要る**。予約は申込日の11日後から31日後の日が対象で、出発の直前には取れない。見学だけなら予約は要らない（[予約ページ](https://travel.taipei/vintage-clothing/ja)）",
-      "picks": [
-        "classic-xiahai"
-      ]
-    },
-    {
-      "title": "お茶・豆花・買い物",
-      "body": "- **導演的豆花店（迪化街一段224巷24号）:** 通りの西側の路地にある、古い家の豆花の店。見た目もおしゃれ。月・火は休みとする記事が多く、営業は昼から夕方までなので、行く前に Google マップで見る\n> ここの豆花もオシャレ。\n- **新芳春茶行（民生西路309号）:** 台湾茶の歴史を伝える博物館。入場無料で、2階が茶館。水〜日10〜18時\n- **李日勝（迪化街一段203号）:** からすみの専門店。ひと口サイズの個包装は、値段も大きさも土産向き\n- **永樂市場の布:** 2階以上で、日本にない柄の布が見つかる。気に入った布で服やバッグを仕立ててもらえる店もある",
-      "picks": [
-        "tw3033"
-      ]
-    },
-    {
-      "title": "昼ごはん",
-      "body": "- **賣麵炎仔 金泉小吃店（安西街106号）:** 80年以上続く庶民の麺の店。乾麺（汁なし）と紅燒肉が人気。8〜15時で、売り切れたら閉まる。迪化街と並行する安西街にあるので、歩く順の2〜3の間に寄れる（[Funliday](https://www.funliday.com/posts/dihua-street/)）"
-    },
-    {
-      "title": "別行動：雙連駅のそば",
-      "body": "- 迪化街の歩きとは別に、MRT 雙連駅（赤線）から歩く店。迪化街の中ほどまでは歩いて約20分\n- **冰讚（雙連街2号）:** マンゴーかき氷で一番有名な店。**営業は毎年4月中旬から10月末ごろまで**で、2026年は4月29日に開いた。マンゴー雪花冰は200元。現金を用意しておく。**12月は閉まっている**ので、夏に行く人向け（[台北ナビ](https://www.taipeinavi.com/special/80018343)）\n> マンゴーかき氷でいちばん有名な店。\n- **雙連圓仔湯（民生西路136号）:** 手作りの湯圓と豆花の店。冬至（12月下旬）のころは湯圓を食べる習慣がある（[TVBS](https://news.tvbs.com.tw/travel/4053841)）",
-      "picks": [
-        "tw013",
-        "tw3032"
-      ]
-    }
-  ],
-  "pins": [
-    {
-      "name": "大橋頭駅（MRT）",
-      "name_zh": "大橋頭站",
-      "icon": "🚇",
-      "lat": 25.0632,
-      "lng": 121.51269,
-      "note": "橙線。迪化街の北端まで徒歩約5分",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%A9%8B%E9%A0%AD%E7%AB%99%20%E6%8D%B7%E9%81%8B"
-    },
-    {
-      "name": "北門駅（MRT）",
-      "name_zh": "北門站",
-      "icon": "🚇",
-      "lat": 25.0494,
-      "lng": 121.51033,
-      "note": "緑線。迪化街の南の出口",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E9%96%80%E7%AB%99%20%E6%8D%B7%E9%81%8B"
-    },
-    {
-      "name": "雙連駅（MRT）",
-      "name_zh": "雙連站",
-      "icon": "🚇",
-      "lat": 25.05763,
-      "lng": 121.5207,
-      "note": "赤線。冰讚・雙連圓仔湯が近い",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%99%E9%80%A3%E7%AB%99%20%E6%8D%B7%E9%81%8B"
-    },
-    {
-      "name": "十連棟",
-      "name_zh": "迪化街十連棟",
-      "icon": "📷",
-      "lat": 25.06279,
-      "lng": 121.50919,
-      "note": "バロック風の古い建物。迪化街一段362号",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B5362%E8%99%9F"
-    },
-    {
-      "name": "李日勝",
-      "name_zh": "李日勝",
-      "icon": "🛍️",
-      "lat": 25.0594357,
-      "lng": 121.5095252,
-      "note": "からすみの専門店。迪化街一段203号",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E6%97%A5%E5%8B%9D%20%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B5203%E8%99%9F"
-    },
-    {
-      "name": "導演的豆花店",
-      "name_zh": "導演的豆花店",
-      "icon": "🍮",
-      "lat": 25.0595,
-      "lng": 121.509,
-      "note": "古い家の豆花の店。迪化街一段224巷24号",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8E%E6%BC%94%E7%9A%84%E8%B1%86%E8%8A%B1%E5%BA%97%20%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B5224%E5%B7%B724%E8%99%9F"
-    },
-    {
-      "name": "霞海城隍廟",
-      "name_zh": "台北霞海城隍廟",
-      "icon": "⛩️",
-      "lat": 25.0556263,
-      "lng": 121.5102099,
-      "note": "縁結びの廟。6:16〜19:47・参拝無料",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F"
-    },
-    {
-      "name": "永樂市場",
-      "name_zh": "永樂布業商場",
-      "icon": "🧵",
-      "lat": 25.0548691,
-      "lng": 121.5105511,
-      "note": "布の市場。1階は食品・惣菜",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B8%E6%A8%82%E5%B8%83%E6%A5%AD%E5%95%86%E5%A0%B4%20%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B521%E8%99%9F"
-    },
-    {
-      "name": "小藝埕",
-      "name_zh": "小藝埕",
-      "icon": "🏛️",
-      "lat": 25.0546549,
-      "lng": 121.5100183,
-      "note": "旧薬局の洋館。書店・カフェ・雑貨。迪化街一段34号",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E8%97%9D%E5%9F%95%20%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B534%E8%99%9F"
-    },
-    {
-      "name": "冰讚",
-      "name_zh": "冰讚",
-      "icon": "🥭",
-      "lat": 25.057883,
-      "lng": 121.519035,
-      "note": "マンゴーかき氷。4月中旬〜10月末のみ",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%86%B0%E8%AE%9A%20%E9%9B%99%E9%80%A3%E8%A1%972%E8%99%9F"
-    },
-    {
-      "name": "雙連圓仔湯",
-      "name_zh": "雙連圓仔湯",
-      "icon": "🍡",
-      "lat": 25.057344,
-      "lng": 121.518903,
-      "note": "湯圓と豆花。民生西路136号",
-      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%99%E9%80%A3%E5%9C%93%E4%BB%94%E6%B9%AF%20%E6%B0%91%E7%94%9F%E8%A5%BF%E8%B7%AF136%E8%99%9F"
-    }
-  ],
-  "glossary": {
-    "title": "迪化街で食べる物・飲む物",
-    "items": [
-      {
-        "name": "豆花",
-        "name_zh": "豆花",
-        "desc": "やわらかい豆腐のデザート。シロップや豆、タピオカなどのトッピングを選ぶ。",
-        "dish": "douhua"
-      },
-      {
-        "name": "湯圓",
-        "name_zh": "湯圓（圓仔湯）",
-        "desc": "もち米の団子を甘い汁に入れたデザート。冬至に食べる習慣がある。",
-        "dish": "tangyuan"
-      },
-      {
-        "name": "マンゴーかき氷",
-        "name_zh": "芒果雪花冰",
-        "desc": "ミルクの雪花氷にマンゴーをのせた物。夏が旬。",
-        "dish": "mango"
-      },
-      {
-        "name": "烏龍茶",
-        "name_zh": "烏龍茶",
-        "desc": "台湾の代表的なお茶。迪化街には茶荘や茶葉の店がある。",
-        "dish": "oolong"
-      }
-    ]
+ "id": "dihua",
+ "title": "迪化街、問屋街の古い街並みを歩く",
+ "title_zh": "迪化街",
+ "subtitle": "乾物・布・お茶の街。古い建物の雑貨店、縁結びの廟",
+ "area": "台北",
+ "center": [
+  25.0585,
+  121.51
+ ],
+ "zoom": 15,
+ "updated": "2026-12-07",
+ "lead": "迪化街は、台北で一番古い問屋街の一つ。このあたりは「大稲埕」と呼ばれ、1860年の開港以来、川の貿易で栄えた。今も乾物・漢方・布の店が並び、古い建物を直したカフェや雑貨店が増えている。北の大橋頭駅から南の北門駅へ、1本の通りを下って歩く。",
+ "sections": [
+  {
+   "title": "歩き方（大橋頭駅から北門駅へ）",
+   "body": "- **入口:** MRT 大橋頭駅（橙線）の1・2番出口から、迪化街の北端まで徒歩約5分\n- **出口:** 通りを南まで歩ききると、MRT 北門駅（緑線）の2・3番出口まで約7分（[Funliday](https://www.funliday.com/posts/dihua-street/)）\n- **歩く順（北から南へ。番号は迪化街一段の番地）:**\n  1. 十連棟（362号）で古い建物を見る\n  2. 李日勝（203号）、導演的豆花店（224巷24号）。豆花で一休み\n  3. 新芳春茶行（民生西路309号）で台湾茶の歴史を見る\n  4. 霞海城隍廟（61号）でお参り\n  5. 永樂市場（21号）と小藝埕（34号）を見て、北門駅へ\n- **所要:** 買い物と休憩を入れて2〜3時間\n- 月曜は休みの店が多い（永樂市場の1階、導演的豆花店など）。歩道が狭い所があるので、荷物は小さくする"
   },
-  "refs": [
-    {
-      "title": "Funliday「台北・迪化街ディープガイド」",
-      "url": "https://www.funliday.com/posts/dihua-street/"
-    },
-    {
-      "title": "台北市「大稲埕ビジターセンター」チャイナドレス貸衣装の予約",
-      "url": "https://travel.taipei/vintage-clothing/ja"
-    },
-    {
-      "title": "台北ナビ「冰讚 2026年オープン」",
-      "url": "https://www.taipeinavi.com/special/80018343"
-    },
-    {
-      "title": "TVBS「冬至湯圓必吃榜」",
-      "url": "https://news.tvbs.com.tw/travel/4053841"
-    }
-  ],
-  "photos": [
-    {
-      "src": "data/features/img/dihua-facade.jpg",
-      "caption": "迪化街の古い洋風の建物",
-      "credit": "Adam Jones（縮小あり）",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Historic_Facades_on_Dihua_Street_-_Taipei_-_Taiwan_(33996547268).jpg"
-    },
-    {
-      "src": "data/features/img/dihua-brick.jpg",
-      "caption": "迪化街のレンガの建物",
-      "credit": "MiNe（縮小あり）",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dihua_Street_MiNe-5DII_103-2651UG_(8409465243).jpg"
-    },
-    {
-      "src": "data/features/img/dihua-corner.jpg",
-      "caption": "迪化街一段と永昌街の角",
-      "credit": "Kiyoteru Awaji（縮小あり）",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:YongChang_Street_at_DiHua_Street_Sec.1,_Taipei.jpg"
-    },
-    {
-      "src": "data/features/img/dihua-temple.jpg",
-      "caption": "霞海城隍廟",
-      "credit": "寺人孟子（縮小あり）",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F.jpg"
-    },
-    {
-      "src": "data/features/img/dihua-yongle-west.jpg",
-      "caption": "永樂市場の西側",
-      "credit": "毛貓大少爺（縮小あり）",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Yongle_Market_west_side_20200616.jpg"
-    },
-    {
-      "src": "data/features/img/dihua-yongle.jpg",
-      "caption": "永樂市場の正面",
-      "credit": "Supanut Arunoprayote（縮小あり）",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Yongle_Market_07.23.jpg"
-    }
+  {
+   "title": "古い建物と廟",
+   "body": "- **十連棟（迪化街一段362号）:** バロック風の2階部分が10棟つながった建物。1912年から建つ。通りの一番北で、写真映えする\n- **霞海城隍廟（迪化街一段61号）:** 縁結びで知られる、小さな廟。恋愛成就を祈る人が多い。参拝は無料で、**6:16〜19:47**。線香と金紙のセットは廟内で買う。日本語の説明がある（[Funliday](https://www.funliday.com/posts/dihua-street/)）\n- **永樂市場（迪化街一段21号）:** 台湾で一番大きな布の市場。1階は食品・惣菜の市場（8〜18時・月曜休）、2〜3階が布や仕立ての店（9〜19時・日曜休）。1階の油飯（おこわ）の店は行列ができる\n- **小藝埕（迪化街一段34号）:** 1917年に建てられた旧薬局の洋館。外壁の店名のレリーフが目印。書店・カフェ・ギフトショップが入っている\n- **大稲埕ビジターセンター（迪化街一段44号）:** チャイナドレスを着て街歩きができる。無料で、**ネットで事前予約が要る**。予約は申込日の11日後から31日後の日が対象で、出発の直前には取れない。見学だけなら予約は要らない（[予約ページ](https://travel.taipei/vintage-clothing/ja)）",
+   "picks": [
+    "classic-xiahai"
+   ]
+  },
+  {
+   "title": "お茶・豆花・買い物",
+   "body": "- **導演的豆花店（迪化街一段224巷24号）:** 通りの西側の路地にある、古い家の豆花の店。見た目もおしゃれ。月・火は休みとする記事が多く、営業は昼から夕方までなので、行く前に Google マップで見る\n> ここの豆花もオシャレ。\n- **新芳春茶行（民生西路309号）:** 台湾茶の歴史を伝える博物館。入場無料で、2階が茶館。水〜日10〜18時\n- **李日勝（迪化街一段203号）:** からすみの専門店。ひと口サイズの個包装は、値段も大きさも土産向き\n- **永樂市場の布:** 2階以上で、日本にない柄の布が見つかる。気に入った布で服やバッグを仕立ててもらえる店もある",
+   "picks": [
+    "tw3033"
+   ]
+  },
+  {
+   "title": "昼ごはん",
+   "body": "- **賣麵炎仔 金泉小吃店（安西街106号）:** 80年以上続く庶民の麺の店。乾麺（汁なし）と紅燒肉が人気。8〜15時で、売り切れたら閉まる。迪化街と並行する安西街にあるので、歩く順の2〜3の間に寄れる（[Funliday](https://www.funliday.com/posts/dihua-street/)）"
+  },
+  {
+   "title": "別行動：雙連駅のそば",
+   "body": "- 迪化街の歩きとは別に、MRT 雙連駅（赤線）から歩く店。迪化街の中ほどまでは歩いて約20分\n- **冰讚（雙連街2号）:** マンゴーかき氷で一番有名な店。**営業は毎年4月中旬から10月末ごろまで**で、2026年は4月29日に開いた。マンゴー雪花冰は200元。現金を用意しておく。**12月は閉まっている**ので、夏に行く人向け（[台北ナビ](https://www.taipeinavi.com/special/80018343)）\n> マンゴーかき氷でいちばん有名な店。\n- **雙連圓仔湯（民生西路136号）:** 手作りの湯圓と豆花の店。冬至（12月下旬）のころは湯圓を食べる習慣がある（[TVBS](https://news.tvbs.com.tw/travel/4053841)）",
+   "picks": [
+    "tw013",
+    "tw3032"
+   ]
+  }
+ ],
+ "pins": [
+  {
+   "name": "大橋頭駅（MRT）",
+   "name_zh": "大橋頭站",
+   "icon": "🚇",
+   "lat": 25.0632,
+   "lng": 121.51269,
+   "note": "橙線。迪化街の北端まで徒歩約5分",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%A9%8B%E9%A0%AD%E7%AB%99%20%E6%8D%B7%E9%81%8B"
+  },
+  {
+   "name": "北門駅（MRT）",
+   "name_zh": "北門站",
+   "icon": "🚇",
+   "lat": 25.0494,
+   "lng": 121.51033,
+   "note": "緑線。迪化街の南の出口",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E9%96%80%E7%AB%99%20%E6%8D%B7%E9%81%8B"
+  },
+  {
+   "name": "雙連駅（MRT）",
+   "name_zh": "雙連站",
+   "icon": "🚇",
+   "lat": 25.05763,
+   "lng": 121.5207,
+   "note": "赤線。冰讚・雙連圓仔湯が近い",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%99%E9%80%A3%E7%AB%99%20%E6%8D%B7%E9%81%8B"
+  },
+  {
+   "name": "十連棟",
+   "name_zh": "迪化街十連棟",
+   "icon": "📷",
+   "lat": 25.06279,
+   "lng": 121.50919,
+   "note": "バロック風の古い建物。迪化街一段362号",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B5362%E8%99%9F"
+  },
+  {
+   "name": "李日勝",
+   "name_zh": "李日勝",
+   "icon": "🛍️",
+   "lat": 25.0594357,
+   "lng": 121.5095252,
+   "note": "からすみの専門店。迪化街一段203号",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E6%97%A5%E5%8B%9D%20%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B5203%E8%99%9F"
+  },
+  {
+   "name": "導演的豆花店",
+   "name_zh": "導演的豆花店",
+   "icon": "🍮",
+   "lat": 25.0595,
+   "lng": 121.509,
+   "note": "古い家の豆花の店。迪化街一段224巷24号",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8E%E6%BC%94%E7%9A%84%E8%B1%86%E8%8A%B1%E5%BA%97%20%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B5224%E5%B7%B724%E8%99%9F"
+  },
+  {
+   "name": "霞海城隍廟",
+   "name_zh": "台北霞海城隍廟",
+   "icon": "⛩️",
+   "lat": 25.0556263,
+   "lng": 121.5102099,
+   "note": "縁結びの廟。6:16〜19:47・参拝無料",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F"
+  },
+  {
+   "name": "永樂市場",
+   "name_zh": "永樂布業商場",
+   "icon": "🧵",
+   "lat": 25.0548691,
+   "lng": 121.5105511,
+   "note": "布の市場。1階は食品・惣菜",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B8%E6%A8%82%E5%B8%83%E6%A5%AD%E5%95%86%E5%A0%B4%20%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B521%E8%99%9F"
+  },
+  {
+   "name": "小藝埕",
+   "name_zh": "小藝埕",
+   "icon": "🏛️",
+   "lat": 25.0546549,
+   "lng": 121.5100183,
+   "note": "旧薬局の洋館。書店・カフェ・雑貨。迪化街一段34号",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E8%97%9D%E5%9F%95%20%E8%BF%AA%E5%8C%96%E8%A1%97%E4%B8%80%E6%AE%B534%E8%99%9F"
+  },
+  {
+   "name": "冰讚",
+   "name_zh": "冰讚",
+   "icon": "🥭",
+   "lat": 25.057883,
+   "lng": 121.519035,
+   "note": "マンゴーかき氷。4月中旬〜10月末のみ",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%86%B0%E8%AE%9A%20%E9%9B%99%E9%80%A3%E8%A1%972%E8%99%9F"
+  },
+  {
+   "name": "雙連圓仔湯",
+   "name_zh": "雙連圓仔湯",
+   "icon": "🍡",
+   "lat": 25.057344,
+   "lng": 121.518903,
+   "note": "湯圓と豆花。民生西路136号",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9B%99%E9%80%A3%E5%9C%93%E4%BB%94%E6%B9%AF%20%E6%B0%91%E7%94%9F%E8%A5%BF%E8%B7%AF136%E8%99%9F"
+  },
+  {
+   "name": "大稲埕ビジターセンター",
+   "name_zh": "大稻埕遊客中心",
+   "icon": "🏛️",
+   "lat": 25.0551,
+   "lng": 121.51,
+   "note": "迪化街一段44号。チャイナドレスの体験は予約制",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A8%BB%E5%9F%95%E9%81%8A%E5%AE%A2%E4%B8%AD%E5%BF%83"
+  },
+  {
+   "name": "新芳春茶行",
+   "name_zh": "新芳春茶行",
+   "icon": "🍵",
+   "lat": 25.0574,
+   "lng": 121.5105,
+   "note": "民生西路309号。古い茶行の建物",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E8%8A%B3%E6%98%A5%E8%8C%B6%E8%A1%8C"
+  },
+  {
+   "name": "賣麵炎仔 金泉小吃店",
+   "name_zh": "賣麵炎仔 金泉小吃店",
+   "icon": "🍜",
+   "lat": 25.0618,
+   "lng": 121.5108,
+   "note": "安西街106号。古い食堂",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%B3%A3%E9%BA%B5%E7%82%8E%E4%BB%94%20%E9%87%91%E6%B3%89%E5%B0%8F%E5%90%83%E5%BA%97"
+  }
+ ],
+ "glossary": {
+  "title": "迪化街で食べる物・飲む物",
+  "items": [
+   {
+    "name": "豆花",
+    "name_zh": "豆花",
+    "desc": "やわらかい豆腐のデザート。シロップや豆、タピオカなどのトッピングを選ぶ。",
+    "dish": "douhua"
+   },
+   {
+    "name": "湯圓",
+    "name_zh": "湯圓（圓仔湯）",
+    "desc": "もち米の団子を甘い汁に入れたデザート。冬至に食べる習慣がある。",
+    "dish": "tangyuan"
+   },
+   {
+    "name": "マンゴーかき氷",
+    "name_zh": "芒果雪花冰",
+    "desc": "ミルクの雪花氷にマンゴーをのせた物。夏が旬。",
+    "dish": "mango"
+   },
+   {
+    "name": "烏龍茶",
+    "name_zh": "烏龍茶",
+    "desc": "台湾の代表的なお茶。迪化街には茶荘や茶葉の店がある。",
+    "dish": "oolong"
+   }
   ]
+ },
+ "refs": [
+  {
+   "title": "Funliday「台北・迪化街ディープガイド」",
+   "url": "https://www.funliday.com/posts/dihua-street/"
+  },
+  {
+   "title": "台北市「大稲埕ビジターセンター」チャイナドレス貸衣装の予約",
+   "url": "https://travel.taipei/vintage-clothing/ja"
+  },
+  {
+   "title": "台北ナビ「冰讚 2026年オープン」",
+   "url": "https://www.taipeinavi.com/special/80018343"
+  },
+  {
+   "title": "TVBS「冬至湯圓必吃榜」",
+   "url": "https://news.tvbs.com.tw/travel/4053841"
+  }
+ ],
+ "photos": [
+  {
+   "src": "data/features/img/dihua-facade.jpg",
+   "caption": "迪化街の古い洋風の建物",
+   "credit": "Adam Jones（縮小あり）",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Historic_Facades_on_Dihua_Street_-_Taipei_-_Taiwan_(33996547268).jpg"
+  },
+  {
+   "src": "data/features/img/dihua-brick.jpg",
+   "caption": "迪化街のレンガの建物",
+   "credit": "MiNe（縮小あり）",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dihua_Street_MiNe-5DII_103-2651UG_(8409465243).jpg"
+  },
+  {
+   "src": "data/features/img/dihua-corner.jpg",
+   "caption": "迪化街一段と永昌街の角",
+   "credit": "Kiyoteru Awaji（縮小あり）",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:YongChang_Street_at_DiHua_Street_Sec.1,_Taipei.jpg"
+  },
+  {
+   "src": "data/features/img/dihua-temple.jpg",
+   "caption": "霞海城隍廟",
+   "credit": "寺人孟子（縮小あり）",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F.jpg"
+  },
+  {
+   "src": "data/features/img/dihua-yongle-west.jpg",
+   "caption": "永樂市場の西側",
+   "credit": "毛貓大少爺（縮小あり）",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yongle_Market_west_side_20200616.jpg"
+  },
+  {
+   "src": "data/features/img/dihua-yongle.jpg",
+   "caption": "永樂市場の正面",
+   "credit": "Supanut Arunoprayote（縮小あり）",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yongle_Market_07.23.jpg"
+  }
+ ]
 }

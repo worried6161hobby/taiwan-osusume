@@ -145,6 +145,33 @@
    "lng": 121.5531894,
    "note": "かわいいバー。東区。行く前に Google マップで確かめて",
    "gmaps_url": "https://www.google.com/maps/search/?api=1&query=OMAR%20Bistro%20%E5%8F%B0%E5%8C%97"
+  },
+  {
+   "name": "西門の紅楼の裏",
+   "name_zh": "西門紅樓 南廣場",
+   "icon": "🍸",
+   "lat": 25.04195,
+   "lng": 121.506,
+   "note": "LGBTQ フレンドリーなバーやテラスが集まる一角。誰でも入れる",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E9%96%80%E7%B4%85%E6%A8%93%20%E5%8D%97%E5%BB%A3%E5%A0%B4"
+  },
+  {
+   "name": "林森北路",
+   "name_zh": "林森北路 條通",
+   "icon": "🍸",
+   "lat": 25.053,
+   "lng": 121.5255,
+   "note": "日本語の看板の居酒屋やバーが多い。接待を伴う店も混ざる",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF%20%E6%A2%9D%E9%80%9A"
+  },
+  {
+   "name": "東区（忠孝敦化駅のあたり）",
+   "name_zh": "忠孝敦化站",
+   "icon": "🍸",
+   "lat": 25.04148,
+   "lng": 121.5506,
+   "note": "バーやカフェの多い東区の中心",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E5%AD%9D%E6%95%A6%E5%8C%96%E7%AB%99"
   }
  ],
  "refs": [

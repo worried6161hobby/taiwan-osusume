@@ -1323,7 +1323,17 @@
     var re = /\*\*([^*]+)\*\*|\[([^\]]+)\]\((https?:\/\/[^)\s]+|#[\w=-]+)\)/g, last = 0, m;
     while ((m = re.exec(text))) {
       if (m.index > last) parent.appendChild(document.createTextNode(text.slice(last, m.index)));
-      if (m[1] != null) parent.appendChild(el('strong', null, m[1]));
+      if (m[1] != null) {
+        var hit = featNameHit(m[1]);
+        if (hit) {
+          var ga = el('a', 'f-gl');
+          ga.appendChild(el('strong', null, m[1]));
+          ga.appendChild(ic('external-link'));
+          ga.href = hit.url; ga.target = '_blank'; ga.rel = 'noopener';
+          ga.title = 'Google マップで開く';
+          parent.appendChild(ga);
+        } else parent.appendChild(el('strong', null, m[1]));
+      }
       else {
         var a = el('a', null, m[2]);
         a.href = m[3];
@@ -1358,6 +1368,25 @@
       }
     });
     return box;
+  }
+  // 特集の中で名前が出てくる店・場所の索引（本文の太字の名前を Google マップへのリンクにする）
+  var featNames = null;
+  function nameKey(t) { return plain(String(t || '').replace(/[:：]\s*$/, '').replace(/[（(][^）)]*[）)]/g, '')); }
+  function featNameAdd(name, url, n) {
+    if (!featNames || !name) return;
+    var k = nameKey(name);
+    if (k && k.length >= 2 && !featNames[k]) featNames[k] = { url: url, n: n };
+  }
+  function featNameHit(text) {
+    if (!featNames) return null;
+    var k = nameKey(text);
+    if (!k || k.length < 2) return null;
+    if (featNames[k]) return featNames[k];
+    var best = null;
+    Object.keys(featNames).forEach(function (n) {
+      if (n.length >= 3 && (k.indexOf(n) === 0 || n.indexOf(k) === 0) && (!best || n.length > best.length)) best = n;
+    });
+    return best ? featNames[best] : null;
   }
   function featGmaps(p) {
     return (p.gmaps_url && /^https?:\/\//i.test(p.gmaps_url)) ? p.gmaps_url
@@ -1460,7 +1489,21 @@
     h.appendChild(document.createTextNode(label || 'イチオシ'));
     box.appendChild(h);
     var ul = el('ul', 'f-picks-l');
-    list.forEach(function (p) { ul.appendChild(cardEl(p, false, 0, 'li')); });
+    list.forEach(function (p) {
+      var li = cardEl(p, false, 0, 'li');
+      var nm = li.querySelector('.name');
+      if (nm) {
+        var hit = featNameHit(p.name);
+        if (hit && hit.n) { var badge = el('span', 'f-pin-n', String(hit.n)); nm.insertBefore(badge, nm.firstChild); }
+        var gl = el('a', 'f-gl f-gl-ic');
+        gl.appendChild(ic('external-link'));
+        gl.href = featGmaps(p); gl.target = '_blank'; gl.rel = 'noopener';
+        gl.title = 'Google マップで開く'; gl.setAttribute('aria-label', p.name + 'を Google マップで開く');
+        gl.onclick = function (e) { e.stopPropagation(); };
+        nm.appendChild(gl);
+      }
+      ul.appendChild(li);
+    });
     box.appendChild(ul);
     return box;
   }
@@ -1584,19 +1627,38 @@
         .map(function (x) { var o = {}; for (var k in x.p) o[k] = x.p[k]; o._n = x.r; o.note = o.size_note || ''; return o; })
       : (f.pins || []).filter(function (p) { return p && p.name; });
     function numOf(p, i) { return ranking ? p._n : i + 1; }
+    // 本文の『イチオシ』（picks）に出てくる店も、上の地図にピンを立てる（同じ場所のピンがあれば足さない）
+    var pickIds = [];
+    (f.sections || []).forEach(function (sec) { (sec.picks || []).forEach(function (id) { if (pickIds.indexOf(id) < 0) pickIds.push(id); }); });
+    if (ranking) (f.items || []).forEach(function (it) { (it.picks || []).forEach(function (id) { if (pickIds.indexOf(id) < 0) pickIds.push(id); }); });
+    var near = function (a, b) { return Math.abs(a.lat - b.lat) < 0.0004 && Math.abs(a.lng - b.lng) < 0.0004; };
+    var baseN = pins.reduce(function (mx, p, i) { return Math.max(mx, numOf(p, i)); }, 0);
+    var extra = [];
+    pickIds.map(placeById).filter(function (q) { return q && typeof q.lat === 'number' && typeof q.lng === 'number'; }).forEach(function (q) {
+      var same = pins.some(function (p) { return typeof p.lat === 'number' && near(p, q) && nameKey(p.name).slice(0, 2) === nameKey(q.name).slice(0, 2); });
+      if (!same) extra.push({ p: q, n: baseN + extra.length + 1 });
+    });
+    featNames = {};
+    pins.forEach(function (p, i) { featNameAdd(p.name, featGmaps(p), numOf(p, i)); featNameAdd(p.name_zh, featGmaps(p), numOf(p, i)); });
+    extra.forEach(function (x) { featNameAdd(x.p.name, featGmaps(x.p), x.n); featNameAdd(x.p.name_zh, featGmaps(x.p), x.n); });
+    pickIds.map(placeById).filter(Boolean).forEach(function (q) { featNameAdd(q.name, featGmaps(q), null); featNameAdd(q.name_zh, featGmaps(q), null); });
     // 豪華版（sections・図鑑・写真・食べたい物・詳しい歩き方などがある ranking）は誌面で出す。無ければ今までの一覧
     var mag = ranking && ((f.sections || []).length || f.glossary || pins.some(function (p) { return photosOf(p).length || (p.foods || []).length || p.detail || (p.picks || []).length; }));
     function leadBox() { var lb = el('div', 'f-lead'); lb.appendChild(mdBlock(f.lead)); return lb; }
     if (ranking && f.lead) box.appendChild(leadBox());
     var mapDiv = el('div', 'f-map');
     // ピンが1つも無い特集（旅の準備など）は地図の枠を出さない
-    if (pins.some(function (p) { return p.lat != null && p.lng != null; })) box.appendChild(mapDiv);
+    if (pins.some(function (p) { return p.lat != null && p.lng != null; }) || extra.length) box.appendChild(mapDiv);
     var list = el('ol', 'f-pins');
     if (!mag) pins.forEach(function (p, i) {
       var li = el('li');
       li.appendChild(el('span', 'f-num' + (ranking ? ' rk' : ''), String(numOf(p, i))));
       var b = el('div', 'f-pbody');
-      b.appendChild(el('div', 'name', p.name));
+      var pnm = el('a', 'name f-gl');
+      pnm.appendChild(document.createTextNode(p.name));
+      pnm.appendChild(ic('external-link'));
+      pnm.href = featGmaps(p); pnm.target = '_blank'; pnm.rel = 'noopener';
+      b.appendChild(pnm);
       if (p.name_zh && plain(p.name_zh) !== plain(p.name)) { var pz = el('div', 'zh', p.name_zh); pz.lang = 'zh-Hant'; b.appendChild(pz); }
       if (ranking) {
         var mt = [p.area, p.size_note].filter(Boolean).join(' · ');
@@ -1688,6 +1750,7 @@
     }
     if (f.updated) box.appendChild(el('div', 'f-upd', '更新: ' + f.updated));
 
+    featNames = null; // 本文を組み終えたら索引を外す（ほかの画面の太字に効かせない）
     if (!mapDiv.isConnected) return;
     if (typeof L === 'undefined') { mapDiv.textContent = '地図ライブラリを読み込めませんでした。'; return; }
     featMap = L.map(mapDiv, { zoomControl: true, minZoom: 5, maxZoom: 19, scrollWheelZoom: false, zoomSnap: 0.25 });
@@ -1706,6 +1769,13 @@
       var mk = L.marker([p.lat, p.lng], { icon: ic, title: p.name }).addTo(featMap).bindPopup(featPopup(p, numOf(p, i)), { minWidth: 200 });
       fmarks.push({ m: mk, n: numOf(p, i) });
     });
+    extra.forEach(function (x) {
+      pts.push([x.p.lat, x.p.lng]);
+      var ic2 = L.divIcon({ className: '', html: '<div class="f-pin pk">' + x.n + '</div>', iconSize: [24, 24], iconAnchor: [12, 12] });
+      var mk2 = L.marker([x.p.lat, x.p.lng], { icon: ic2, title: x.p.name }).addTo(featMap).bindPopup(featPopup(x.p, x.n), { minWidth: 200 });
+      fmarks.push({ m: mk2, n: x.n, pk: true });
+    });
+    if (pts.length === 1) featMap.setView(pts[0], 16);
     if (pts.length > 1) featMap.fitBounds(L.latLngBounds(pts), { padding: [48, 48], maxZoom: 16 });
     // 近いピンどうしは、画面上で少しだけ離して重ならないようにする
     function spreadPins() {
@@ -1721,7 +1791,7 @@
         }
       }
       fmarks.forEach(function (x, i) {
-        x.m.setIcon(L.divIcon({ className: '', html: '<div class="f-pin">' + x.n + '</div>', iconSize: [24, 24], iconAnchor: [12 - off[i][0], 12 - off[i][1]] }));
+        x.m.setIcon(L.divIcon({ className: '', html: '<div class="f-pin' + (x.pk ? ' pk' : '') + '">' + x.n + '</div>', iconSize: [24, 24], iconAnchor: [12 - off[i][0], 12 - off[i][1]] }));
       });
     }
     featMap.on('zoomend', spreadPins);
