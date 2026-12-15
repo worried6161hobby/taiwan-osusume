@@ -252,7 +252,7 @@
     $('q').value = ''; $('sel-stars').value = '0';
     document.body.classList.remove('fopen');
     $('btn-fopen').setAttribute('aria-expanded', 'false');
-    closeSheet(); closeWarp(); closeSpotStory();
+    closeNear(); closeSheet(); closeWarp(); closeSpotStory();
     if (location.hash) history.replaceState(null, '', location.pathname + location.search);
     buildFilters();
     showList();
@@ -650,6 +650,17 @@
       return d;
     };
     ctl.addTo(map);
+    var lc = L.control({ position: 'topright' });
+    lc.onAdd = function () {
+      var d = L.DomUtil.create('div', 'leaflet-bar loc-bar');
+      var a = L.DomUtil.create('a', 'loc-btn', d);
+      a.href = '#'; a.setAttribute('role', 'button'); a.title = '現在地'; a.setAttribute('aria-label', '現在地と近くのおすすめ');
+      a.appendChild(ic('locate-fixed'));
+      L.DomEvent.on(a, 'click', function (e) { L.DomEvent.preventDefault(e); locateMe(); });
+      L.DomEvent.disableClickPropagation(d);
+      return d;
+    };
+    lc.addTo(map);
     map.on('click', closeSheet);
     map.on('zoomend', function () {
       applyMetro(); zoomClass();
@@ -744,7 +755,7 @@
   }
   function closeWarp() { $('warp').hidden = true; $('warp-back').hidden = true; }
   function warpTo(s) {
-    closeWarp();
+    closeWarp(); closeNear();
     if (state.view !== 'map') showMap(true);
     if (!map) return;
     closeSheet();
@@ -787,18 +798,118 @@
     openSheet(p);
   }
 
+  // ---------- 現在地と近くのおすすめ（位置は端末の中だけで使う。送らない・保存しない） ----------
+  var NEAR_MAX = 20, NEAR_WALK = 2000, NEAR_RANGE = 50000, WALK_SPEED = 80;
+  var userPos = null, userDot = null, userCircle = null, locBusy = false, fromNear = false;
+  function distM(a, b) {
+    var R = 6371000, r = Math.PI / 180;
+    var dl = (b[0] - a[0]) * r, dg = (b[1] - a[1]) * r;
+    var x = Math.sin(dl / 2) * Math.sin(dl / 2) + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dg / 2) * Math.sin(dg / 2);
+    return 2 * R * Math.asin(Math.min(1, Math.sqrt(x)));
+  }
+  function fmtDist(d) { return d < 1000 ? Math.round(d) + 'm' : (d / 1000).toFixed(1) + 'km'; }
+  function fmtWalk(d) { return d > NEAR_WALK ? fmtDist(d) : fmtDist(d) + '・徒歩約' + Math.max(1, Math.round(d / WALK_SPEED)) + '分'; }
+  // 2km 以内は イチオシ・★5 を先に、同じ組の中は距離順。2km より先は距離順
+  function nearList(pos) {
+    return state.all.map(function (p) { return { p: p, d: distM(pos, [p.lat, p.lng]) }; })
+      .filter(function (x) { return x.d <= NEAR_RANGE; })
+      .map(function (x) { x.g = x.d <= NEAR_WALK ? ((x.p.line_pick || (+x.p.stars || 0) >= 5) ? 0 : 1) : 2; return x; })
+      .sort(function (a, b) { return a.g - b.g || a.d - b.d; })
+      .slice(0, NEAR_MAX);
+  }
+  function nearBody() { return $('near-body'); }
+  function nearMsg(text, cls) {
+    var b = nearBody();
+    b.textContent = '';
+    b.appendChild(el('p', 'near-msg' + (cls ? ' ' + cls : ''), text));
+  }
+  function showNear() { $('near').hidden = false; $('near').scrollTop = 0; closeSheet(true); }
+  function closeNear() { $('near').hidden = true; fromNear = false; }
+  function renderNear(items) {
+    var b = nearBody();
+    b.textContent = '';
+    if (!items.length) { b.appendChild(el('p', 'near-msg', '近くに登録した場所がありません')); return; }
+    var ul = el('ul', 'near-list');
+    items.forEach(function (x) {
+      var li = cardEl(x.p, false);
+      var dist = el('div', 'dist');
+      dist.appendChild(ic('navigation'));
+      dist.appendChild(document.createTextNode(fmtWalk(x.d)));
+      var body = li.querySelector('.body'), meta = li.querySelector('.meta');
+      if (body && meta) body.insertBefore(dist, meta.nextSibling);
+      li.onclick = function () { openSheet(x.p, false, true); };
+      var nb = li.querySelector('.name-btn');
+      if (nb) nb.onclick = function (e) { e.stopPropagation(); openSheet(x.p, false, true); };
+      ul.appendChild(li);
+    });
+    b.appendChild(ul);
+  }
+  function showUser(pos, acc) {
+    if (!map) return;
+    var ll = [pos[0], pos[1]];
+    if (userCircle) { userCircle.setLatLng(ll).setRadius(acc); } else {
+      userCircle = L.circle(ll, { radius: acc, color: '#1a73e8', weight: 1, opacity: .5, fillColor: '#1a73e8', fillOpacity: .12, interactive: false }).addTo(map);
+    }
+    if (userDot) { userDot.setLatLng(ll); } else {
+      userDot = L.circleMarker(ll, { radius: 8, color: '#fff', weight: 3, fillColor: '#1a73e8', fillOpacity: 1, interactive: false }).addTo(map);
+    }
+  }
+  function locateMe() {
+    if (locBusy) return;
+    $('near-title').textContent = '近くのおすすめ';
+    showNear();
+    var geo = navigator.geolocation;
+    if (!geo) { nearMsg('位置情報が使えませんでした。設定で位置情報を許可すると、近くのおすすめが出ます', 'err'); return; }
+    locBusy = true;
+    nearMsg('現在地を調べています…');
+    // 押した操作の中で呼ぶ（iOS の Safari はこの形でないと許可を求められない）
+    geo.getCurrentPosition(function (r) {
+      locBusy = false;
+      var pos = [r.coords.latitude, r.coords.longitude], acc = Math.max(5, +r.coords.accuracy || 50);
+      userPos = pos;
+      showUser(pos, acc);
+      var items = nearList(pos);
+      // 台湾の外など、近くに何も無い時は地図を動かさない
+      if (items.length) { map.setView(pos, 15, { animate: false }); map.panBy(isWide() ? [-170, 0] : [0, 130], { animate: false }); }
+      renderNear(items);
+    }, function (e) {
+      locBusy = false;
+      nearMsg(e && e.code === 3 ? '位置を取れませんでした。少し待ってもう一度押してください' : '位置情報が使えませんでした。設定で位置情報を許可すると、近くのおすすめが出ます', 'err');
+    }, { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
+  }
+
   // ---------- 下から出るカード ----------
-  function openSheet(p, withMap) {
+  function openSheet(p, withMap, viaNear) {
+    if (viaNear) { fromNear = true; $('near').hidden = true; } else if (!$('near').hidden) { fromNear = true; $('near').hidden = true; }
     var b = $('sheet-body');
     b.textContent = '';
     var sp = photosOf(p);
     $('sheet').classList.toggle('has-ph', sp.length > 0);
     if (sp.length) b.appendChild(photoStrip(sp, p.name + 'の写真'));
-    b.appendChild(cardEl(p, !!withMap && !mapShown(), 0, 'div', true));
+    var cd = cardEl(p, !!withMap && !mapShown(), 0, 'div', true);
+    var acts = cd.querySelector('.actions');
+    if (userPos && acts) {
+      var nv = el('a', 'btn', 'Google マップで道案内');
+      nv.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(p.lat + ',' + p.lng) + '&travelmode=walking';
+      nv.target = '_blank'; nv.rel = 'noopener noreferrer';
+      nv.insertBefore(ic('navigation'), nv.firstChild);
+      acts.insertBefore(nv, acts.children[1] || null);
+    }
+    if (fromNear) {
+      var back = el('button', 'link near-back');
+      back.appendChild(ic('arrow-left')); back.appendChild(document.createTextNode('近くの一覧に戻る'));
+      back.onclick = function () { closeSheet(); };
+      b.appendChild(back);
+    }
+    b.appendChild(cd);
     $('sheet').hidden = false;
     $('sheet').scrollTop = 0;
   }
-  function closeSheet() { $('sheet').hidden = true; }
+  function closeSheet(keep) {
+    $('sheet').hidden = true;
+    if (keep === true) return;
+    if (fromNear) { fromNear = false; $('near').hidden = false; }
+  }
 
   // ---------- 表示切替 ----------
   // 幅900px以上: 左に一覧・右に地図（地図は特集以外いつも見える）。狭い時は今まで通り1画面ずつ
@@ -1683,7 +1794,8 @@
     $('s-q').oninput = function () { state.sq = this.value; searchLimit = SHOW_MAX; renderSearch(); };
     $('s-clear').onclick = function () { state.sq = ''; state.moods = []; $('s-q').value = ''; syncMoodChips(); searchLimit = SHOW_MAX; renderSearch(); };
     $('spot-story-close').onclick = closeSpotStory;
-    $('sheet-close').onclick = closeSheet;
+    $('sheet-close').onclick = function () { closeSheet(); };
+    $('near-close').onclick = closeNear;
     $('btn-warp').onclick = function () { closeWarp(); openWarp(); };
     $('btn-fopen').onclick = function () {
       var on = document.body.classList.toggle('fopen');
