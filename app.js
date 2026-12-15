@@ -1478,7 +1478,8 @@
     function leadBox() { var lb = el('div', 'f-lead'); lb.appendChild(mdBlock(f.lead)); return lb; }
     if (ranking && f.lead) box.appendChild(leadBox());
     var mapDiv = el('div', 'f-map');
-    box.appendChild(mapDiv);
+    // ピンが1つも無い特集（旅の準備など）は地図の枠を出さない
+    if (pins.some(function (p) { return p.lat != null && p.lng != null; })) box.appendChild(mapDiv);
     var list = el('ol', 'f-pins');
     if (!mag) pins.forEach(function (p, i) {
       var li = el('li');
@@ -1499,7 +1500,7 @@
       list.appendChild(li);
     });
     // 場所の一覧は地図のすぐ下に開いて置く（地図の番号と名前が離れないように）
-    if (!mag) {
+    if (!mag && pins.length) {
       var pl = el('details', 'f-sec');
       pl.open = true;
       pl.appendChild(el('summary', null, (ranking ? '行く順のおすすめ（' : '場所の一覧（') + pins.length + '）'));
@@ -1576,6 +1577,7 @@
     }
     if (f.updated) box.appendChild(el('div', 'f-upd', '更新: ' + f.updated));
 
+    if (!mapDiv.isConnected) return;
     if (typeof L === 'undefined') { mapDiv.textContent = '地図ライブラリを読み込めませんでした。'; return; }
     featMap = L.map(mapDiv, { zoomControl: true, minZoom: 5, maxZoom: 19, scrollWheelZoom: false, zoomSnap: 0.25 });
     var c = f.center || [25.04, 121.54];
