@@ -1,176 +1,176 @@
 {
-  "id": "souvenirs",
-  "title": "お土産リスト",
-  "title_zh": "伴手禮",
-  "icon": "🎁",
-  "subtitle": "定番の土産と、買える場所、日本に持ち込めない物",
-  "area": "台北",
-  "center": [
-    25.0478,
-    121.517
-  ],
-  "zoom": 12,
-  "updated": "2026-12-15",
-  "lead": "台湾の土産は、パイナップルケーキ・ヌガー・台湾茶が定番。配る物はスーパーで、自分用の茶や茶器は迪化街や永康街で買う。帰国前に、日本に持ち込めない物だけは先に読んでおく。",
-  "sections": [
-    {
-      "title": "どこで買えるか",
-      "body": "- **スーパー（樂家康・全聯）:** 袋菓子・インスタント麺・茶葉が安く並ぶ。ばらまき土産はここで一度に買える\n> 樂家康と全聯は、よく行っていたスーパー。お土産もそろう。\n- **菓子の名店:** パイナップルケーキは微熱山丘・佳德・犁記。ヌガーは糖村\n> 糖村のお菓子は、いちばん美味しいと思った。台湾土産ならここ。\n- **迪化街:** 乾物・茶・カラスミの問屋街。カラスミ専門の李日勝がある。[迪化街の特集](#feature=dihua)\n- **永康街:** 茶器と雑貨の店が並ぶ。[永康街の特集](#feature=yongkang)",
-      "picks": [
-        "lp-lejiakang",
-        "lp-pxmart",
-        "tw002",
-        "tw3013",
-        "tw3008",
-        "classic-yongkang",
-        "uv111"
-      ]
-    },
-    {
-      "title": "日本に持ち込めない物",
-      "body": "- **肉製品（ビーフジャーキー・豚肉の加工品・肉まん・ソーセージなど）:** 動物検疫所のページに、おみやげや個人消費用であっても、輸出国の政府機関が発行する検査証明書のないものは日本へ持ち込めないとある。真空パックでも、加熱済みでも、少量でも同じ（[動物検疫所：肉製品などのおみやげ](https://www.maff.go.jp/aqs/tetuzuki/product/aq2.html)、[よくある質問](https://www.maff.go.jp/aqs/tetuzuki/qanda/souvenir.html)）\n- **台湾の肉製品:** 動物検疫所の輸入禁止地域の表（2026年7月22日更新）で、牛・豚の肉製品を輸入できる地域の一覧に台湾は載っておらず、その他の地域は輸入禁止の扱い（[輸入禁止地域と物](https://www.maff.go.jp/aqs/hou/43.html)）。肉入りの月餅や、肉の具が入るインスタント麺は買わない\n- **罰則:** 違法な持ち込みには、300万円以下の罰金または3年以下の拘禁刑とある（動物検疫所の同ページ）\n- **果物（生）:** 植物防疫所の台湾の案内で、マンゴーは持ち込めず、パイナップルは検査証明書と入国時の検査が必要。かんきつ類・バナナ・ライチ・ドラゴンフルーツなども持ち込めない（[植物防疫所：台湾からの持ち込み](https://www.maff.go.jp/pps/j/search/ikuni/tw.html)）\n- **茶葉:** 同じページで「緑茶・紅茶・中国茶」は検査なしで持ち込めるとある\n- **カラスミ:** 動物検疫所のよくある質問に、魚の干物は動物検疫の対象ではないとある。カラスミそのものの記載は、このページにはない\n- **植物・土・種:** 植物は税関検査の前に植物検疫カウンターへ寄る（[植物防疫所：旅行者（携行品）](https://www.maff.go.jp/pps/j/trip/keikouhin.html)）"
-    }
-  ],
-  "pins": [],
-  "glossary": {
-    "title": "お土産図鑑",
-    "items": [
-      {
-        "name": "パイナップルケーキ",
-        "name_zh": "鳳梨酥",
-        "desc": "バター生地でパイナップルあんを包んだ、ひと口サイズの焼き菓子。台湾土産の定番。名店は微熱山丘、佳德（佳德糕餅）、犁記（台北犁記）。店ごとに酸味の強さや生地のしっとり感が違うので、店で試食できる所は食べ比べる。",
-        "photo": {
-          "src": "data/features/img/souv-pineapple.jpg",
-          "caption": "パイナップルケーキ",
-          "credit": "Fumikas Sagisavas（縮小あり）",
-          "license": "CC0",
-          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Pineapple_cake_bricks.jpg"
-        }
-      },
-      {
-        "name": "ヌガー",
-        "name_zh": "牛軋糖",
-        "desc": "ミルク味の柔らかいキャンディ。ナッツやクランベリー入りがある。個包装で配りやすい。糖村（Sugar & Spice）が名店。",
-        "photo": {
-          "src": "data/features/img/souv-nougat.jpg",
-          "caption": "個包装のヌガー（糖村）",
-          "credit": "Lusfmwni（縮小あり）",
-          "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E4%B8%AD_Tai_Chung_%E6%89%8B%E4%BF%A1_gift_%E6%B3%95%E5%BC%8F%E7%89%9B%E8%BB%8B%E7%B3%96_Sugar_June_2019_SSG_01.jpg"
-        }
-      },
-      {
-        "name": "台湾茶",
-        "name_zh": "烏龍茶・東方美人・文山包種茶",
-        "desc": "烏龍茶は半発酵の茶で、台湾茶の代表。東方美人は、虫に葉をかじられた茶葉で作る、蜜のような香りの茶。文山包種茶は、軽く発酵させた、花のような香りの茶で、台北の南の文山の産。缶や小袋入りで軽く、茶葉は日本の植物防疫所のページで「緑茶・紅茶・中国茶」は検査なしで持ち込める。",
-        "photo": {
-          "src": "data/features/img/souv-baozhong.jpg",
-          "caption": "文山包種茶の茶葉（包種茶）",
-          "credit": "Richard Corner（縮小あり）",
-          "license": "CC BY-SA 3.0",
-          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Spring_pouchong_tea_leaves_on_plate.jpg"
-        }
-      },
-      {
-        "name": "カラスミ",
-        "name_zh": "烏魚子",
-        "desc": "ボラの卵巣を塩漬けにして干した物。薄く切って、そのまま、またはあぶって食べる。真空パックで売られ、持ち帰りやすい。迪化街の李日勝が専門店。",
-        "photo": {
-          "src": "data/features/img/souv-karasumi.jpg",
-          "caption": "干して並べたカラスミ",
-          "credit": "comicpie from Taiwan（縮小あり）",
-          "license": "CC BY 2.0",
-          "license_url": "https://creativecommons.org/licenses/by/2.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Mullet_roe_by_comicpie_in_Taiwan.jpg"
-        }
-      },
-      {
-        "name": "ドライマンゴー",
-        "name_zh": "芒果乾",
-        "desc": "台湾産のマンゴーを乾燥させたおやつ。個包装で配りやすい。生のマンゴーは日本に持ち込めない（下の「日本に持ち込めない物」）。",
-        "photo": {
-          "src": "data/features/img/souv-mango.jpg",
-          "caption": "ドライマンゴー",
-          "credit": "Adrian Michael（縮小あり）",
-          "license": "CC BY-SA 3.0",
-          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Dried_mangoes.jpg"
-        }
-      },
-      {
-        "name": "茶器",
-        "name_zh": "茶器",
-        "desc": "蓋碗（ふた付きの茶碗）、急須、小さな茶杯のセット。割れ物なので、店で梱包してもらい、機内持ち込みの荷物に入れる。永康街の宜龍茶器などで見られる。",
-        "photo": {
-          "src": "data/features/img/souv-teaware.jpg",
-          "caption": "蓋碗と茶器",
-          "credit": "Gary Stevens（縮小あり）",
-          "license": "CC BY 2.0",
-          "license_url": "https://creativecommons.org/licenses/by/2.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_tea_set_and_three_gaiwan.jpg"
-        }
-      },
-      {
-        "name": "悠遊カード",
-        "name_zh": "悠遊卡（EasyCard）",
-        "desc": "MRT・バス・コンビニで使える交通系ICカード。かわいい柄の限定カードは、土産として買う人もいる。",
-        "photo": {
-          "src": "data/features/img/souv-easycard.jpg",
-          "caption": "悠遊カード（EasyCard）",
-          "credit": "01x07x2022000（縮小あり）",
-          "license": "CC0",
-          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-          "source_url": "https://commons.wikimedia.org/wiki/File:EasyCard_2019.JPG"
-        }
-      },
-      {
-        "name": "インスタント麺",
-        "name_zh": "泡麵",
-        "desc": "台湾の麺メーカーのインスタント麺は、スーパーで箱買いもできる。ばらまき土産に向く。肉入りの具やスープの素が入る物は、下の「日本に持ち込めない物」を読んでから選ぶ。",
-        "photo": {
-          "src": "data/features/img/souv-noodles.jpg",
-          "caption": "箱入りのインスタント麺",
-          "credit": "Solomon203（縮小あり）",
-          "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Boxes_of_Ve_Wong_instant_noodles_at_Ichiban_Japan_20230127.jpg"
-        }
-      },
-      {
-        "name": "スーパーのばらまき土産",
-        "name_zh": "超市伴手禮",
-        "desc": "お菓子・茶葉・調味料が棚いっぱいに並ぶ。個包装の袋菓子を何種類か買って、配る数に分ける。",
-        "photo": {
-          "src": "data/features/img/souv-pxmart.jpg",
-          "caption": "全聯の売り場",
-          "credit": "Kiyoteru Awaji（縮小あり）",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:PX_Mart_Interior_(1).jpg"
-        }
-      }
-    ]
+ "id": "souvenirs",
+ "title": "お土産リスト",
+ "title_zh": "伴手禮",
+ "icon": "🎁",
+ "subtitle": "定番の土産と、買える場所、日本に持ち込めない物",
+ "area": "台北",
+ "center": [
+  25.0478,
+  121.517
+ ],
+ "zoom": 12,
+ "updated": "2026-12-15",
+ "lead": "台湾の土産は、パイナップルケーキ・ヌガー・台湾茶が定番。配る物はスーパーで、自分用の茶や茶器は迪化街や永康街で買う。帰国前に、日本に持ち込めない物だけは先に読んでおく。",
+ "sections": [
+  {
+   "title": "どこで買えるか",
+   "body": "- **スーパー（樂家康・全聯）:** 袋菓子・インスタント麺・茶葉が安く並ぶ。ばらまき土産はここで一度に買える\n> 樂家康と全聯は、よく行っていたスーパー。お土産もそろう。\n- **菓子の名店:** パイナップルケーキは微熱山丘・佳德・犁記。ヌガーは糖村\n> 糖村のお菓子は、いちばん美味しいと思った。台湾土産ならここ。\n- **迪化街:** 乾物・茶・カラスミの問屋街。カラスミ専門の李日勝がある。[迪化街の特集](#feature=dihua)\n- **永康街:** 茶器と雑貨の店が並ぶ。[永康街の特集](#feature=yongkang)",
+   "picks": [
+    "lp-lejiakang",
+    "lp-pxmart",
+    "tw002",
+    "tw3013",
+    "tw3008",
+    "classic-yongkang",
+    "uv111"
+   ]
   },
-  "refs": [
-    {
-      "title": "動物検疫所：肉製品などのおみやげについて",
-      "url": "https://www.maff.go.jp/aqs/tetuzuki/product/aq2.html"
-    },
-    {
-      "title": "動物検疫所：輸入禁止地域と物",
-      "url": "https://www.maff.go.jp/aqs/hou/43.html"
-    },
-    {
-      "title": "植物防疫所：台湾からの持ち込み",
-      "url": "https://www.maff.go.jp/pps/j/search/ikuni/tw.html"
-    },
-    {
-      "title": "植物防疫所：旅行者（携行品）",
-      "url": "https://www.maff.go.jp/pps/j/trip/keikouhin.html"
+  {
+   "title": "日本に持ち込めない物・持ち込める物",
+   "body": "- **肉製品（ビーフジャーキー・豚肉の加工品・肉まん・ソーセージなど）:** 動物検疫所のページに、おみやげや個人消費用であっても、輸出国の政府機関が発行する検査証明書のないものは日本へ持ち込めないとある。真空パックでも、加熱済みでも、少量でも同じ（[動物検疫所：肉製品などのおみやげ](https://www.maff.go.jp/aqs/tetuzuki/product/aq2.html)、[よくある質問](https://www.maff.go.jp/aqs/tetuzuki/qanda/souvenir.html)）\n- **台湾の肉製品:** 動物検疫所の輸入禁止地域の表（2026年7月22日更新）で、牛・豚の肉製品を輸入できる地域の一覧に台湾は載っておらず、その他の地域は輸入禁止の扱い（[輸入禁止地域と物](https://www.maff.go.jp/aqs/hou/43.html)）。肉入りの月餅や、肉の具が入るインスタント麺は買わない\n- **罰則:** 違法な持ち込みには、300万円以下の罰金または3年以下の拘禁刑とある（動物検疫所の同ページ）\n- **果物（生）:** 植物防疫所の台湾の案内で、マンゴーは持ち込めず、パイナップルは検査証明書と入国時の検査が必要。かんきつ類・バナナ・ライチ・ドラゴンフルーツなども持ち込めない（[植物防疫所：台湾からの持ち込み](https://www.maff.go.jp/pps/j/search/ikuni/tw.html)）\n- **茶葉:** 同じページで「緑茶・紅茶・中国茶」は検査なしで持ち込めるとある\n- **カラスミ:** 動物検疫所のよくある質問に、魚の干物は動物検疫の対象ではないとある\n- **植物・土・種:** 植物は税関検査の前に植物検疫カウンターへ寄る（[植物防疫所：旅行者（携行品）](https://www.maff.go.jp/pps/j/trip/keikouhin.html)）"
+  }
+ ],
+ "pins": [],
+ "glossary": {
+  "title": "お土産図鑑",
+  "items": [
+   {
+    "name": "パイナップルケーキ",
+    "name_zh": "鳳梨酥",
+    "desc": "バター生地でパイナップルあんを包んだ、ひと口サイズの焼き菓子。台湾土産の定番。名店は微熱山丘、佳德（佳德糕餅）、犁記（台北犁記）。店ごとに酸味の強さや生地のしっとり感が違うので、店で試食できる所は食べ比べる。",
+    "photo": {
+     "src": "data/features/img/souv-pineapple.jpg",
+     "caption": "パイナップルケーキ",
+     "credit": "Fumikas Sagisavas（縮小あり）",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Pineapple_cake_bricks.jpg"
     }
-  ],
-  "photos": []
+   },
+   {
+    "name": "ヌガー",
+    "name_zh": "牛軋糖",
+    "desc": "ミルク味の柔らかいキャンディ。ナッツやクランベリー入りがある。個包装で配りやすい。糖村（Sugar & Spice）が名店。",
+    "photo": {
+     "src": "data/features/img/souv-nougat.jpg",
+     "caption": "個包装のヌガー（糖村）",
+     "credit": "Lusfmwni（縮小あり）",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E4%B8%AD_Tai_Chung_%E6%89%8B%E4%BF%A1_gift_%E6%B3%95%E5%BC%8F%E7%89%9B%E8%BB%8B%E7%B3%96_Sugar_June_2019_SSG_01.jpg"
+    }
+   },
+   {
+    "name": "台湾茶",
+    "name_zh": "烏龍茶・東方美人・文山包種茶",
+    "desc": "烏龍茶は半発酵の茶で、台湾茶の代表。東方美人は、虫に葉をかじられた茶葉で作る、蜜のような香りの茶。文山包種茶は、軽く発酵させた、花のような香りの茶で、台北の南の文山の産。缶や小袋入りで軽く、茶葉は日本の植物防疫所のページで「緑茶・紅茶・中国茶」は検査なしで持ち込める。",
+    "photo": {
+     "src": "data/features/img/souv-baozhong.jpg",
+     "caption": "文山包種茶の茶葉（包種茶）",
+     "credit": "Richard Corner（縮小あり）",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Spring_pouchong_tea_leaves_on_plate.jpg"
+    }
+   },
+   {
+    "name": "カラスミ",
+    "name_zh": "烏魚子",
+    "desc": "ボラの卵巣を塩漬けにして干した物。薄く切って、そのまま、またはあぶって食べる。真空パックで売られ、持ち帰りやすい。迪化街の李日勝が専門店。",
+    "photo": {
+     "src": "data/features/img/souv-karasumi.jpg",
+     "caption": "干して並べたカラスミ",
+     "credit": "comicpie from Taiwan（縮小あり）",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Mullet_roe_by_comicpie_in_Taiwan.jpg"
+    }
+   },
+   {
+    "name": "ドライマンゴー",
+    "name_zh": "芒果乾",
+    "desc": "台湾産のマンゴーを乾燥させたおやつ。個包装で配りやすい。生のマンゴーは日本に持ち込めない（下の「日本に持ち込めない物」）。",
+    "photo": {
+     "src": "data/features/img/souv-mango.jpg",
+     "caption": "ドライマンゴー",
+     "credit": "Adrian Michael（縮小あり）",
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Dried_mangoes.jpg"
+    }
+   },
+   {
+    "name": "茶器",
+    "name_zh": "茶器",
+    "desc": "蓋碗（ふた付きの茶碗）、急須、小さな茶杯のセット。割れ物なので、店で梱包してもらい、機内持ち込みの荷物に入れる。永康街の宜龍茶器などで見られる。",
+    "photo": {
+     "src": "data/features/img/souv-teaware.jpg",
+     "caption": "蓋碗と茶器",
+     "credit": "Gary Stevens（縮小あり）",
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_tea_set_and_three_gaiwan.jpg"
+    }
+   },
+   {
+    "name": "悠遊カード",
+    "name_zh": "悠遊卡（EasyCard）",
+    "desc": "MRT・バス・コンビニで使える交通系ICカード。かわいい柄の限定カードは、土産として買う人もいる。",
+    "photo": {
+     "src": "data/features/img/souv-easycard.jpg",
+     "caption": "悠遊カード（EasyCard）",
+     "credit": "01x07x2022000（縮小あり）",
+     "license": "CC0",
+     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "source_url": "https://commons.wikimedia.org/wiki/File:EasyCard_2019.JPG"
+    }
+   },
+   {
+    "name": "インスタント麺",
+    "name_zh": "泡麵",
+    "desc": "台湾の麺メーカーのインスタント麺は、スーパーで箱買いもできる。ばらまき土産に向く。肉入りの具やスープの素が入る物は、下の「日本に持ち込めない物」を読んでから選ぶ。",
+    "photo": {
+     "src": "data/features/img/souv-noodles.jpg",
+     "caption": "箱入りのインスタント麺",
+     "credit": "Solomon203（縮小あり）",
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Boxes_of_Ve_Wong_instant_noodles_at_Ichiban_Japan_20230127.jpg"
+    }
+   },
+   {
+    "name": "スーパーのばらまき土産",
+    "name_zh": "超市伴手禮",
+    "desc": "お菓子・茶葉・調味料が棚いっぱいに並ぶ。個包装の袋菓子を何種類か買って、配る数に分ける。",
+    "photo": {
+     "src": "data/features/img/souv-pxmart.jpg",
+     "caption": "全聯の売り場",
+     "credit": "Kiyoteru Awaji（縮小あり）",
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "source_url": "https://commons.wikimedia.org/wiki/File:PX_Mart_Interior_(1).jpg"
+    }
+   }
+  ]
+ },
+ "refs": [
+  {
+   "title": "動物検疫所：肉製品などのおみやげについて",
+   "url": "https://www.maff.go.jp/aqs/tetuzuki/product/aq2.html"
+  },
+  {
+   "title": "動物検疫所：輸入禁止地域と物",
+   "url": "https://www.maff.go.jp/aqs/hou/43.html"
+  },
+  {
+   "title": "植物防疫所：台湾からの持ち込み",
+   "url": "https://www.maff.go.jp/pps/j/search/ikuni/tw.html"
+  },
+  {
+   "title": "植物防疫所：旅行者（携行品）",
+   "url": "https://www.maff.go.jp/pps/j/trip/keikouhin.html"
+  }
+ ],
+ "photos": []
 }
