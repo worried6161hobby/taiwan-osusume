@@ -45,7 +45,7 @@
     },
     {
      "text": "TWAC は入国7日前から登録できる",
-     "detail": "福岡分処ページ（2026.6.16更新）は7日前から。外務省ページ・移民署の旧発表は3日前で食い違う。直前に公式で確認。",
+     "detail": "公式（移民署）は2026年7月15日から、台湾に着く前の7日以内に登録できる（以前は3日前）。直前に公式で確認。",
      "source": "https://www.roc-taiwan.org/jpfuk_ja/post/17456.html",
      "source_title": "台北駐大阪経済文化弁事処福岡分処「TWAC（オンライン入国カード）」",
      "tags": [
@@ -108,7 +108,7 @@
     },
     {
      "text": "悠遊カードはコンビニ・MRT駅で買える",
-     "detail": "普通卡は120元（残高は別）。7-ELEVEN・全家・萊爾富・OK、MRT各駅の旅客詢問処など。",
+     "detail": "普通卡の値段は売り場の表示で確かめる（残高は別）。7-ELEVEN・全家・萊爾富・OK、MRT各駅の旅客詢問処など。",
      "source": "https://www.easycard.com.tw/easycard?cls=1515395053&id=1507272299",
      "source_title": "悠遊カード公式「普通卡」",
      "tags": [
@@ -197,7 +197,7 @@
     },
     {
      "text": "豚肉製品は初回でも20万元・未納なら入国拒否",
-     "detail": "アフリカ豚熱の疫区産の例。外国人は罰金未納だと入国を拒否され得る（2024年6月発表）。",
+     "detail": "2025年に542人が20万元の罰金を科された。台湾は2026年4月にアフリカ豚熱の非疫区に戻ったが、摘発は続く。外国人は罰金未納だと入国を拒否され得る。",
      "source": "https://www.moa.gov.tw/ws.php?id=2515537",
      "source_title": "台湾 農業部（関務署発表の転載）",
      "tags": [
@@ -245,8 +245,8 @@
      ]
     },
     {
-     "text": "空港MRT直達車は5駅のみ停車",
-     "detail": "直達車は台北駅(A1)・A3・A8・A12(第1)・A13(第2)に停車。所要時間・運賃は公式サイトで見られる。",
+     "text": "空港MRT直達車は通常は5駅に停車",
+     "detail": "直達車は台北駅(A1)・A3・A8・A12(第1)・A13(第2)に停車（時間帯によってはA18・A21にも停まる）。所要時間・運賃は公式サイトで見られる。",
      "source": "https://www.tymetro.com.tw/tymetro-new/en/_pages/travel-guide/timetable.php/1000",
      "source_title": "桃園捷運 Passenger Guide（台北駅）",
      "tags": [
@@ -439,7 +439,7 @@
     },
     {
      "text": "免税還付：同一日・同一店で2,000元以上",
-     "detail": "90日以内に台湾から持ち出す。出国前に申請する。対象店のみ。",
+     "detail": "90日以内に台湾から持ち出す。出国前に申請する。対象店のみ。金額は財政部の案内（出発前に再確認）。",
      "source": "https://www.mof.gov.tw/eng/singlehtml/f48d641f159a4866b1d31c0916fbcc71?cntId=32bc7af09c4840d1a781991c4f753851",
      "source_title": "台湾 財政部 Tax Refund for Foreign Tourists",
      "tags": [
