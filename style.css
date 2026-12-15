@@ -55,6 +55,7 @@ button{font-family:inherit;color:inherit}
 .ic-shopping-bag{--m:url(icons/shopping-bag.svg)}
 .ic-sliders-horizontal{--m:url(icons/sliders-horizontal.svg)}
 .ic-sparkles{--m:url(icons/sparkles.svg)}
+.ic-flame{--m:url(icons/flame.svg)}
 .ic-stamp{--m:url(icons/stamp.svg)}
 .ic-star{--m:url(icons/star.svg)}
 .ic-star-fill{--m:url(icons/star-fill.svg)}
@@ -94,7 +95,7 @@ body.scrolled .chrome{margin-top:calc(-1 * var(--chrome-h,0px))}
 .q{width:100%;font-family:inherit;font-size:var(--t2);padding:var(--s2) var(--s3) var(--s2) 40px;border-radius:var(--r);border:1px solid var(--edge);background:var(--surface);color:var(--ink);min-height:44px;-webkit-appearance:none;appearance:none}
 .q::placeholder{color:var(--sub);opacity:1}
 .seg{display:flex;margin-bottom:var(--s2);border:1px solid var(--edge);border-radius:var(--r);overflow:hidden;background:var(--surface)}
-.seg button{position:relative;flex:1;min-width:0;min-height:40px;border:0;border-left:1px solid var(--edge);background:transparent;font-size:var(--t1);font-weight:600;color:var(--ink);padding:0 var(--s2)}
+.seg button{white-space:nowrap;position:relative;flex:1;min-width:0;min-height:40px;border:0;border-left:1px solid var(--edge);background:transparent;font-size:var(--t1);font-weight:600;color:var(--ink);padding:0 var(--s2)}
 .seg button:first-child{border-left:0}
 .seg button.on{background:var(--tea);color:var(--white)}
 .fbtn{flex:none;display:flex;align-items:center;gap:var(--s1);min-height:44px;padding:0 var(--s3);border:1px solid var(--edge);border-radius:var(--r);background:var(--surface);font-size:var(--t1);font-weight:600}
@@ -152,6 +153,7 @@ main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column;mi
 .seal{display:inline-flex;align-items:center;gap:var(--s1);font-family:var(--serif);font-weight:700;font-size:var(--t0);color:var(--shu);border:1.5px solid var(--shu);border-radius:var(--s1);padding:0 var(--s2);line-height:1.6}
 .seal .ic{font-size:var(--t0)}
 .seal.ok{color:var(--tea);border-color:var(--tea)}
+.seal.pick{color:var(--white);background:var(--shu)}
 .seal.dim{color:var(--sub);border:1.5px dashed var(--sub)}
 .voice{margin:var(--s3) 0 0;padding:0 0 0 var(--s3);border-left:2px solid var(--shu);font-size:var(--t1);line-height:1.8;overflow-wrap:anywhere}
 .card .voice.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -204,6 +206,8 @@ main{flex:1;position:relative;min-height:0;display:flex;flex-direction:column;mi
 
 .pin-heart{position:absolute;right:-7px;top:-8px;background:var(--white);border-radius:50%;width:16px;height:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px var(--shadow)}
 .pin-heart .ic{width:10px;height:10px;background:var(--shu)}
+.pin-pick{position:absolute;left:-7px;top:-8px;background:var(--shu);color:var(--white);border-radius:50%;width:16px;height:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1.5px var(--white)}
+.pin-pick .ic{width:10px;height:10px}
 .pin-ok{position:absolute;right:-6px;bottom:-6px;width:16px;height:16px;border-radius:50%;background:var(--tea);color:var(--white);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1.5px var(--white)}
 .pin-ok .ic{width:10px;height:10px}
 .pin-lb{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:2px;max-width:132px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:var(--t0);line-height:1.2;font-weight:600;color:var(--ink);pointer-events:none;text-shadow:-1px -1px 0 var(--white),1px -1px 0 var(--white),-1px 1px 0 var(--white),1px 1px 0 var(--white),0 0 3px var(--white)}

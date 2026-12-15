@@ -227,7 +227,7 @@
         (state.kind === 'すべて' || p.kind === state.kind) &&
         matchQ(p) &&
         (state.area === 'すべて' || p.area === state.area) &&
-        (state.seen === 'all' || (state.seen === 'visited' ? !!p.visited : !p.visited)) &&
+        (state.seen === 'all' || (state.seen === 'pick' ? !!p.line_pick : state.seen === 'visited' ? !!p.visited : !p.visited)) &&
         (!state.min || (hasStar(p) && (+p.stars || 0) >= state.min));
     }).sort(byStars);
   }
@@ -408,6 +408,7 @@
     }
     body.appendChild(meta);
     var marks = el('div', 'marks');
+    if (p.line_pick) marks.appendChild(seal('pick', 'flame', 'イチオシ'));
     if (p.visited) marks.appendChild(seal('ok', 'check', '行った'));
     else marks.appendChild(seal('dim', 'bookmark', '気になる'));
     if ((+p.stars || 0) >= 5 || p.fav) marks.appendChild(seal('', 'stamp', 'お墨付き'));
@@ -520,6 +521,7 @@
       html: '<div class="pin-w"><div class="pin ' + cls +
         '">' + icHtml(catIc(p.category)) + '</div>' +
         (p.fav ? '<span class="pin-heart">' + icHtml('heart') + '</span>' : '') +
+        (p.line_pick ? '<span class="pin-pick">' + icHtml('flame') + '</span>' : '') +
         (p.visited ? '<span class="pin-ok">' + icHtml('check') + '</span>' : '') +
         '<span class="pin-lb l' + s + '">' + esc(p.name) + '</span></div>',
       iconSize: [size, size],
