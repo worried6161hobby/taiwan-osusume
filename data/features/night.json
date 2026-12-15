@@ -1,0 +1,165 @@
+{
+ "id": "night",
+ "title": "夜とお酒",
+ "title_zh": "夜生活",
+ "subtitle": "お酒の買い方から熱炒・クラブ・バーまで。夜の台北の過ごし方",
+ "icon": "🍻",
+ "area": "台北",
+ "center": [
+  25.045,
+  121.54
+ ],
+ "zoom": 12,
+ "updated": "2026-12-15",
+ "sections": [
+  {
+   "title": "まず知っておく：お酒の値段",
+   "body": "- 店で飲むお酒は高い。バーでは1杯200元以上と考えておく\n- 日本の居酒屋のような飲み方はせず、2杯くらいを楽しむのが無難\n> 多くの人はコンビニやスーパーで買って、部屋で飲む。夜市・熱炒・ほかの飲食店も、お酒やタピオカを持ち込める店が多かった\n- 夜の安全（スリ・飲んで路上で寝ない など）は[ガイド](#guide)"
+  },
+  {
+   "title": "お酒の調達とスーパー",
+   "body": "- **樂家康（Uni-PROSPERiTY）:** 旧カルフール（家樂福）の超市。統一グループが2026年7月1日に看板を変えた（[SETN・udn などの報道](https://udn.com/news/story/7241/9596668)）。お土産もそろう\n- **全聯福利中心（Pxmart）:** 台湾の大手スーパー。お酒も土産もそろう\n> この2つによく行っていた\n- **コンビニ（セブン・ファミマ）:** 台湾のかわいい缶のお酒が買える\n> パイナップルの台湾ビールが大好きだが、置かない店が増えた気がする"
+  },
+  {
+   "title": "居酒屋系：熱炒",
+   "body": "- 熱炒は台湾式の居酒屋。台湾料理をみんなでシェアする\n- ビールなら「18天」がおすすめ。賞味期限が18日しかない生ビール。台湾ビールは好みが分かれるが、味は濃くなく飲みやすい\n- 日本語メニューもあるおいしい店は、中山駅の近くに固まっている。現金のみの店が多い"
+  },
+  {
+   "title": "クラブ",
+   "body": "- 台湾は安全なので、行きたければ行ける。入口でパスポートの**原本**を見せる（免許証はだめな店が多い）\n- **WAVE Club Taipei:** 101のすぐ隣。22時〜翌4時。水・木・日は女性無料（オープンバー）、男性は0:30前なら400元・以降700元。火は23時前、金土は23:30前まで女性無料（[公式の料金ページ](https://www.wavetaipei.tw/promotion)）\n- **RUFF NIGHT CLUB TAIPEI:** 暗めのヒップホップ系。料金と無料の時間は日によって変わるので、行く日に店の公式 SNS で確かめる"
+  },
+  {
+   "title": "クラブまでいかない夜（101周辺）",
+   "body": "- **台北101:** 地下鉄で簡単に行けて迷わない。展望台は600元（約3000円）で、まあまあするが夜景はきれい。2027年1月18日に91階の屋外展望台が改装オープンし、通常券は800元になる（[民報](https://www.peoplenews.tw/articles/economic-news/72261)）。12月の出発なら600元\n- **Sleep No More Café ／ Fake Sober Taipei:** 2軒とも松壽路にある。この2軒の前に人だかりができる。K-POP が多い\n> 近くのファミマでお酒を買って、音に乗ると相当気持ちいい\n- **Maji Square:** 外国人も多く、本当に楽しい。クラブではなく、スーパーでお酒を買って騒ぐ形。近くに泊まるならあり"
+  },
+  {
+   "title": "バー",
+   "body": "- バーが固まったエリアがあるわけではない。「台北 酒吧」で検索し、メニューと評価を見て決める\n> いつもそうやって適当に入っていた\n- **東区（忠孝敦化駅のあたり）・大安:** 台湾の若い人がおしゃれに飲むのはこのあたり。本命。アジアのベストバーに選ばれる店もある。あとは101周辺のルーフトップバー\n  - Draft Land、OMAR Bistro（童裏心柑仔店。かわいい店）\n- **西門の紅楼の裏:** 外のテラスにバーがずらっと並ぶ。いちばん入りやすく、夜中2時ごろまで。LGBTQ フレンドリーな街で、誰でも入れる。台北駅や西門に泊まるならここが行きやすい\n- **林森北路:** 日本人が多いバー街。店員が日本人の店や、台湾在住の日本人向けの店もある。接待を伴う店も混ざるので、旅行者にはそれほど勧めない。台湾でいちばん安いバーはここにあった"
+  }
+ ],
+ "pins": [
+  {
+   "name": "樂家康（西門）",
+   "name_zh": "樂家康 Uni-PROSPERiTY",
+   "icon": "🛒",
+   "lat": 25.0376995,
+   "lng": 121.5062259,
+   "note": "旧カルフール。お酒もお土産もそろうスーパー",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%A8%82%E5%AE%B6%E5%BA%B7%20Uni-PROSPERiTY%20%E8%A5%BF%E9%96%80"
+  },
+  {
+   "name": "全聯福利中心（Pxmart）",
+   "name_zh": "全聯福利中心",
+   "icon": "🛒",
+   "lat": 25.0349881,
+   "lng": 121.4998885,
+   "note": "お酒とお土産。部屋飲み用",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%85%A8%E8%81%AF%E7%A6%8F%E5%88%A9%E4%B8%AD%E5%BF%83%20Pxmart"
+  },
+  {
+   "name": "33区熱炒生猛海鮮",
+   "name_zh": "33區熱炒生猛海鮮",
+   "icon": "🍺",
+   "lat": 25.0485871,
+   "lng": 121.5273772,
+   "note": "熱炒。中山駅の近くに固まる店のひとつ。現金のみの店が多い",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=33%E5%8D%80%E7%86%B1%E7%82%92%E7%94%9F%E7%8C%9B%E6%B5%B7%E9%AE%AE"
+  },
+  {
+   "name": "鮮定味生猛活海鮮",
+   "name_zh": "鮮定味生猛活海鮮",
+   "icon": "🍺",
+   "lat": 25.0486323,
+   "lng": 121.5275615,
+   "note": "熱炒。33区の隣。生ビールの18天をたのむ",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E9%AE%AE%E5%AE%9A%E5%91%B3%E7%94%9F%E7%8C%9B%E6%B4%BB%E6%B5%B7%E9%AE%AE"
+  },
+  {
+   "name": "WAVE Club Taipei",
+   "name_zh": "WAVE CLUB Taipei",
+   "icon": "💃",
+   "lat": 25.035076,
+   "lng": 121.5660353,
+   "note": "101の隣のクラブ。水・木・日は女性無料",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=WAVE%20CLUB%20Taipei"
+  },
+  {
+   "name": "RUFF NIGHT CLUB TAIPEI",
+   "name_zh": "RUFF NIGHT CLUB TAIPEI",
+   "icon": "🎧",
+   "lat": 25.0353615,
+   "lng": 121.566755,
+   "note": "暗めのヒップホップ系クラブ。パスポート原本",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=RUFF%20NIGHT%20CLUB%20TAIPEI"
+  },
+  {
+   "name": "台北101",
+   "name_zh": "台北101",
+   "icon": "🏙️",
+   "lat": 25.0338352,
+   "lng": 121.5644995,
+   "note": "展望台は600元（約3000円）。夜景がきれい",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97101"
+  },
+  {
+   "name": "Sleep No More Café",
+   "name_zh": "Sleep No More Café",
+   "icon": "🎶",
+   "lat": 25.0352985,
+   "lng": 121.5677192,
+   "note": "前に人だかり。K-POP が多い",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Sleep%20No%20More%20Caf%C3%A9"
+  },
+  {
+   "name": "Fake Sober Taipei",
+   "name_zh": "Fake Sober Taipei",
+   "icon": "🎶",
+   "lat": 25.0352052,
+   "lng": 121.5674503,
+   "note": "前に人だかり。近くのファミマでお酒を買う",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Fake%20Sober%20Taipei"
+  },
+  {
+   "name": "Maji Square",
+   "name_zh": "MAJI MAJI 集食行樂",
+   "icon": "🎪",
+   "lat": 25.0697435,
+   "lng": 121.5221519,
+   "note": "スーパーでお酒を買って騒ぐ場所。外国人も多い",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=MAJI%20MAJI%20%E9%9B%86%E9%A3%9F%E8%A1%8C%E6%A8%82"
+  },
+  {
+   "name": "Draft Land",
+   "name_zh": "Draft Land",
+   "icon": "🍸",
+   "lat": 25.0409777,
+   "lng": 121.5540448,
+   "note": "東区のバー。忠孝敦化駅のあたり",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=Draft%20Land%20%E5%8F%B0%E5%8C%97"
+  },
+  {
+   "name": "OMAR Bistro",
+   "name_zh": "OMAR Bistro 童裏心柑仔店",
+   "icon": "🍸",
+   "lat": 25.0425816,
+   "lng": 121.5531894,
+   "note": "かわいいバー。東区",
+   "gmaps_url": "https://www.google.com/maps/search/?api=1&query=OMAR%20Bistro%20%E5%8F%B0%E5%8C%97"
+  }
+ ],
+ "refs": [
+  {
+   "title": "WAVE Club Taipei「PROMOTION」",
+   "url": "https://www.wavetaipei.tw/promotion"
+  },
+  {
+   "title": "udn「家樂福は萬家福・樂家康へ」",
+   "url": "https://udn.com/news/story/7241/9596668"
+  },
+  {
+   "title": "民報「台北101 観景台 門票800元」",
+   "url": "https://www.peoplenews.tw/articles/economic-news/72261"
+  }
+ ],
+ "photos": []
+}
