@@ -1,0 +1,125 @@
+{
+  "id": "drinks",
+  "title": "台湾で飲んでみて！お酒リスト",
+  "title_zh": "台灣酒",
+  "subtitle": "コンビニ・スーパーで買える台湾のお酒。ビール、高粱酒、ウイスキー、かわいい缶まで",
+  "icon": "🍶",
+  "area": "台北",
+  "center": [25.0363, 121.503],
+  "zoom": 14,
+  "updated": "2026-12-15",
+  "lead": "台湾のお酒は、**コンビニかスーパーで買って部屋や外で飲む**のが気楽で安い。店で飲むと1杯200元以上になるバーもあるので、まず買う側から試すのがおすすめ。\n下の図鑑は、台湾ビール（金牌・經典・18天・果実系）、金門高粱酒、台湾のウイスキー KAVALAN、かわいい缶のお酒の順。買い方と、日本へ持ち帰れる量は「買い方と注意」にまとめた。夜の過ごし方は [夜とお酒](#feature=night) へ。",
+  "sections": [
+    {
+      "title": "買い方と注意",
+      "body": "## 年齢と飲み方\n- **台湾では18歳未満は飲酒禁止**。酒を売る店は「未満十八歲者，禁止飲酒」と店の出入口に掲げる決まり（菸酒管理法）。\n- 20歳未満の人は、日本へ持ち帰る酒の免税が使えない（下の「日本へ持ち帰る量」）。\n- 飲みすぎない。慣れない土地で酔うと、道に迷う・財布を落とす・翌朝の予定が崩れるの原因になる。1杯ごとに水を挟む。\n- 高粱酒（58度）のような強い酒は、ビールのつもりで一気に飲まない。\n- 飲んだ後に運転はしない。\n\n## どこで買えるか\n- **コンビニ（セブン・ファミマ）**：台湾ビール、18天、かわいい缶のお酒。\n- **全聯福利中心**：台湾の大手スーパー。お酒もお土産もそろう。\n- **樂家康**：旧カルフール。お酒の棚が広い。\n- 店ごとの場所は下の地図のピン。お酒だけでなく夜の遊び方も [夜とお酒](#feature=night) にある。\n\n## 日本へ持ち帰る量\n- 日本の税関では、**20歳以上の人は酒類を1本760ml換算で3本まで免税**。別送品と合わせて数える。\n- **20歳未満は酒類の免税がない**。\n- 免税の量を超えると税金がかかる。割れ物なので、機内預けならタオルや服でくるむ。\n- 決まりは変わるので、帰国の前に税関の公式ページ（下の出典）を見る。"
+    },
+    {
+      "title": "まず何から飲む？",
+      "body": "- ビールが好きなら、**金牌**を1缶買ってみる。\n- 生ビールが飲みたい日は**18天**。熱炒で頼むのがおすすめ。\n- ちょっと変わった物を試したい人は、**果実系のビール**や**かわいい缶**。\n- 度数の強い物に挑戦したい人は**金門高粱酒**。\n- お土産にするなら**KAVALAN**のウイスキー。\n> コンビニやスーパーでお酒を買って、部屋で飲む人が多い。夜市や熱炒、ほかの飲食店もお酒やタピオカを持ち込める店が多かった\n> 台湾ビールは好みが分かれるけど、味は濃くなくて飲みやすい部類だと思う\n> パイナップルの台湾ビールが大好きだけど、置かない店が増えた気がする。見つけたら買っておいて"
+    }
+  ],
+  "glossary": {
+    "title": "台湾のお酒図鑑",
+    "items": [
+      {
+        "name": "台湾ビール 金牌",
+        "name_zh": "台灣啤酒 金牌",
+        "desc": "台湾で一番よく見るビール。缶と瓶がある。味は濃くなく、軽く飲みやすい。コンビニ・スーパー・夜市まで、たいていどこにでもある。台湾ビールを試すならまずこれ。",
+        "photo": {
+          "src": "data/features/img/drinks-beer-gold.jpg",
+          "caption": "金牌の缶",
+          "credit": "Bertrouf（縮小あり）",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Gold_Medal_Taiwan_Beer_aluminium_can_20130930.jpg"
+        }
+      },
+      {
+        "name": "台湾ビール 經典",
+        "name_zh": "台灣啤酒 經典",
+        "desc": "輸入の麦芽と台湾米を使った、どっしりした味の昔ながらの台湾ビール。緑のラベルの瓶が目印。揚げ豆腐など、台湾の濃い味の料理と合う。",
+        "photo": {
+          "src": "data/features/img/drinks-beer-classic.jpg",
+          "caption": "經典の瓶と揚げ豆腐",
+          "credit": "Lirrel boyman（縮小あり）",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Taiwan_Beer_Classic_and_egg_tofu_20230416.jpg"
+        }
+      },
+      {
+        "name": "18天（生ビール）",
+        "name_zh": "18天 台灣生啤酒",
+        "desc": "賞味期限がたった18日の生ビール。冷蔵で売られていて、冷えたまま飲む。コンビニの冷蔵ケースで探す。熱炒で頼むのもおすすめ。"
+      },
+      {
+        "name": "果実系の台湾ビール",
+        "name_zh": "台灣啤酒 水果風味",
+        "desc": "パイナップルなど、果物の味を足した台湾ビール。台湾の酒造会社は国産のパイナップルを使ったビールづくりを発表していて、ほかにも果菜風味の小麦ビールなど新しい味が出ている。出る期間や置く店は限られていて、見つけたらラッキー。"
+      },
+      {
+        "name": "金門高粱酒",
+        "name_zh": "金門高粱酒",
+        "desc": "金門島の酒造所がつくる、コーリャン（高粱）の蒸留酒。無色透明で、58度の物がよく知られている。強いので、小さなグラスで少しずつ、料理と一緒に飲む。割る・氷を入れるなどして度数を下げてもよい。スーパーの酒売り場で探す。",
+        "photo": {
+          "src": "data/features/img/drinks-kaoliang.jpg",
+          "caption": "58度の金門高粱酒",
+          "credit": "Gilsinan（English Wikipedia）（切り抜き・縮小あり）",
+          "license": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kaoliang.jpg"
+        }
+      },
+      {
+        "name": "KAVALAN ウイスキー",
+        "name_zh": "噶瑪蘭 威士忌",
+        "desc": "宜蘭の蒸留所がつくる台湾のウイスキー。国際的な大会で世界一に選ばれたこともある。種類も値段の幅も大きいので、買う前に店で値札を見る。お土産やお酒好きの人への贈り物向き。",
+        "photo": {
+          "src": "data/features/img/drinks-kavalan.jpg",
+          "caption": "展示ケースの KAVALAN ソリスト",
+          "credit": "ironypoisoning（縮小あり）",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kavalan_single_malt.jpg"
+        }
+      },
+      {
+        "name": "かわいい缶のお酒",
+        "name_zh": "微醺・調酒（缶）",
+        "desc": "コンビニで買える、果実の味やきれいな色の缶チューハイ・缶カクテル。夏はコンビニ各社が果実味の新しい缶を出して競う。見た目がかわいいので、旅の写真にもなる。度数と容量を缶の表示で見てから買う。"
+      }
+    ]
+  },
+  "pins": [
+    {
+      "name": "樂家康（西門）",
+      "name_zh": "樂家康 Uni-PROSPERiTY",
+      "icon": "🛒",
+      "lat": 25.0376995,
+      "lng": 121.5062259,
+      "note": "旧カルフール。お酒もお土産もそろうスーパー",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E6%A8%82%E5%AE%B6%E5%BA%B7%20Uni-PROSPERiTY%20%E8%A5%BF%E9%96%80"
+    },
+    {
+      "name": "全聯福利中心（Pxmart）",
+      "name_zh": "全聯福利中心",
+      "icon": "🛒",
+      "lat": 25.0349881,
+      "lng": 121.4998885,
+      "note": "お酒とお土産。部屋飲み用",
+      "gmaps_url": "https://www.google.com/maps/search/?api=1&query=%E5%85%A8%E8%81%AF%E7%A6%8F%E5%88%A9%E4%B8%AD%E5%BF%83%20Pxmart"
+    }
+  ],
+  "refs": [
+    { "title": "全国法規資料庫「菸酒管理法」第35条（未満十八歲者，禁止飲酒の表示）", "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0330011" },
+    { "title": "税関「海外旅行者の免税範囲」（酒類3本・20歳未満は免税なし）", "url": "https://www.customs.go.jp/kaigairyoko/menzei.htm" },
+    { "title": "税関 カスタムスアンサー 7105「海外旅行者の携帯品の免税範囲」", "url": "https://www.customs.go.jp/tetsuzuki/c-answer/keitaibetsuso/7105_jr.htm" },
+    { "title": "關鍵評論網「台灣啤酒の経典・金牌・爽啤・18天の違い」", "url": "https://www.thenewslens.com/article/184751" },
+    { "title": "食尚玩家「18天台灣生啤酒」", "url": "https://supertaste.tvbs.com.tw/food/325733" },
+    { "title": "公視「台酒が鳳梨國家隊に参加」", "url": "https://news.pts.org.tw/article/515284" },
+    { "title": "聯合新聞網「台啤 果菜小麥啤酒」", "url": "https://udn.com/news/story/7270/9729178" },
+    { "title": "聯合新聞網「超商の夏のお酒競争」", "url": "https://udn.com/news/story/7270/9646719" },
+    { "title": "聯合新聞網「噶瑪蘭威士忌 IWC 世界冠軍」", "url": "https://udn.com/news/story/7270/9658646" }
+  ]
+}
