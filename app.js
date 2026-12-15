@@ -655,7 +655,7 @@
       var d = L.DomUtil.create('div', 'leaflet-bar loc-bar');
       var a = L.DomUtil.create('a', 'loc-btn', d);
       a.href = '#'; a.setAttribute('role', 'button'); a.title = '現在地'; a.setAttribute('aria-label', '現在地と近くのおすすめ');
-      a.appendChild(ic('crosshair'));
+      a.appendChild(ic('navigation'));
       L.DomEvent.on(a, 'click', function (e) { L.DomEvent.preventDefault(e); locateMe(); });
       L.DomEvent.disableClickPropagation(d);
       return d;
