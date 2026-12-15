@@ -44,6 +44,8 @@ button{font-family:inherit;color:inherit}
 .ic-lamp-ceiling{--m:url(icons/lamp-ceiling.svg)}
 .ic-landmark{--m:url(icons/landmark.svg)}
 .ic-locate-fixed{--m:url(icons/locate-fixed.svg)}
+.ic-crosshair{--m:url(icons/crosshair.svg)}
+.ic-signpost{--m:url(icons/signpost.svg)}
 .ic-list{--m:url(icons/list.svg)}
 .ic-map{--m:url(icons/map.svg)}
 .ic-map-pin{--m:url(icons/map-pin.svg)}
@@ -507,3 +509,7 @@ span.ph-a{color:var(--sub);text-decoration:none}
 .f-gl-ic{min-width:44px;min-height:44px;justify-content:center;text-decoration:none;margin-left:var(--s1);vertical-align:middle}
 .f-pin.pk{background:var(--shu);color:var(--white)}
 .f-pin-n{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;border-radius:999px;background:var(--shu);color:var(--white);font-size:var(--t0);font-weight:700;margin-right:var(--s2);vertical-align:middle}
+
+/* ワープなど下から出るパネルの × を、中身より前に出して必ず押せるようにする */
+.warp-panel .sheet-close,.near-panel .sheet-close,.sheet .sheet-close{z-index:5}
+.warp-panel>.sheet-close,.near-panel>.sheet-close{position:sticky;top:0;margin:calc(-1 * var(--s3)) calc(-1 * var(--s2)) 0 auto;background:var(--surface);border-radius:50%}

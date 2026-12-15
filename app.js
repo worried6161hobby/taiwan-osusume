@@ -644,7 +644,7 @@
         });
       });
       var wp = L.DomUtil.create('a', 'mc', d);
-      wp.href = '#'; wp.appendChild(ic('navigation')); wp.appendChild(document.createTextNode('ワープ'));
+      wp.href = '#'; wp.appendChild(ic('signpost')); wp.appendChild(document.createTextNode('ワープ'));
       L.DomEvent.on(wp, 'click', function (e) { L.DomEvent.preventDefault(e); if (spots.length) openWarp(); });
       L.DomEvent.disableClickPropagation(d);
       return d;
@@ -655,7 +655,7 @@
       var d = L.DomUtil.create('div', 'leaflet-bar loc-bar');
       var a = L.DomUtil.create('a', 'loc-btn', d);
       a.href = '#'; a.setAttribute('role', 'button'); a.title = '現在地'; a.setAttribute('aria-label', '現在地と近くのおすすめ');
-      a.appendChild(ic('locate-fixed'));
+      a.appendChild(ic('crosshair'));
       L.DomEvent.on(a, 'click', function (e) { L.DomEvent.preventDefault(e); locateMe(); });
       L.DomEvent.disableClickPropagation(d);
       return d;
@@ -870,7 +870,10 @@
       showUser(pos, acc);
       var items = nearList(pos);
       // 台湾の外など、近くに何も無い時は地図を動かさない
-      if (items.length) { map.setView(pos, 15, { animate: false }); map.panBy(isWide() ? [-170, 0] : [0, 130], { animate: false }); }
+      // どこにいても（台湾の外でも）現在地へ寄せて、歩いて周りが見える縮尺まで拡大する
+      if (state.view !== 'map') showMap(true);
+      map.once('moveend', function () { map.panBy(isWide() ? [-170, 0] : [0, 130], { animate: true }); });
+      map.flyTo(pos, 16, { duration: 0.8 });
       renderNear(items);
     }, function (e) {
       locBusy = false;
